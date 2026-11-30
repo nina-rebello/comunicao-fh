@@ -79,6 +79,7 @@ def main(video, versao, teste=None):
     vel = e.get("velocidade", 1)  # ex.: 1.2 (Nina, 16/11): acelera o vídeo pronto, imagem e som juntos
     # limpeza da voz (Nina, 23/11: "mais alto e mais claro, tirando os chiados"): corta o grave, tira o chiado,
     # dá presença e nivela em -14 LUFS. Fica no estado em `audio_limpeza` ("padrao" ou uma cadeia de filtros).
+    # Desde 30/11 a Nina não quer o áudio tratado ("eu ajusto sozinha"): deixe `audio_limpeza` vazio.
     limp = e.get("audio_limpeza")
     if limp == "padrao":
         limp = LIMPEZA_PADRAO

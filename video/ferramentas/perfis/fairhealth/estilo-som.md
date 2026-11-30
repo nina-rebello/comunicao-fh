@@ -13,4 +13,4 @@ Tendência, não regra.
   acendendo; pop no número final e em cada pílula; pop + whoosh leve + sino no selo do fechamento.
   Punch de câmera sem som.
 - Música de fundo: fica com a Nina, no CapCut ou no Instagram.
-- Voz final: em torno de -14 LUFS (o mesmo das refs), conferir no primeiro vídeo.
+- Voz: original, sem limpeza nem nivelamento (Nina, 30/11: "eu ajusto sozinha"). Efeitos sonoros só se ela pedir.

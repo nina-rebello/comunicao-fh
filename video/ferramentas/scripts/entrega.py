@@ -34,13 +34,9 @@ def main(video, versao):
     os.makedirs(destino)
     previa = os.path.join(origem, f"{video}_previa_{vv}.mp4")
     final = os.path.join(destino, f"{video}_final_{vv}.mp4")
-    # passo 1: medir
-    err = ff("-i", previa, "-af", f"loudnorm=I={ALVO_I}:TP={ALVO_TP}:LRA=11:print_format=json", "-f", "null", "-").stderr
-    m = json.loads(err[err.rindex("{"):err.rindex("}") + 1])
-    # passo 2: aplicar com o que foi medido
-    af = (f"loudnorm=I={ALVO_I}:TP={ALVO_TP}:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
-          f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']},aresample=48000")
-    ff("-i", previa, "-c:v", "copy", "-af", af, "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-movflags", "+faststart", final)
+    # Áudio original (Nina, 30/11: "o áudio não quero que mexa mais em nenhum vídeo, eu ajusto sozinha"):
+    # o final só copia a prévia; o loudness é medido para o LEIA.txt, sem nivelar.
+    ff("-i", previa, "-c", "copy", "-movflags", "+faststart", final)
     err = ff("-i", final, "-af", "ebur128=peak=true", "-f", "null", "-").stderr
     i_final = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", err)[-1])
     tp_final = float(re.findall(r"Peak:\s+(-?[\d.]+) dBFS", err)[-1])
@@ -55,7 +51,7 @@ def main(video, versao):
     leia = f"""{video} · entrega final {vv} · gerada pelo fluxo de edição (edit-entrega)
 
 PARA POSTAR
-  {video}_final_{vv}.mp4  1080x1920, 30 fps, voz + efeitos em {i_final:.1f} LUFS (pico {tp_final:.1f} dBTP). Sem música:
+  {video}_final_{vv}.mp4  1080x1920, 30 fps, áudio original, sem tratamento ({i_final:.1f} LUFS, pico {tp_final:.1f} dBTP). Sem música:
   a música de fundo fica com você, no CapCut ou no Instagram.
 
 PEÇAS PARA AJUSTAR NO CAPCUT (todas com a duração do vídeo e começando em 0:00: arraste cada uma para uma
