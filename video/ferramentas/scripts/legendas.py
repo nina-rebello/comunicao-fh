@@ -3,7 +3,8 @@
 legendas.py <video>
 
 Lê transcricao_palavras.json e o bloco `plano.legendas` do estado:
-  {"palavras_chave": [tempo_inicio, ...], "ocultar": [[ini, fim], ...], "correcoes": {"tempo": "palavra"}}
+  {"palavras_chave": [tempo_inicio, ...], "ocultar": [[ini, fim], ...], "correcoes": {"tempo": "palavra"},
+   "topo": 1240}  (topo: altura da linha em px; desça quando o rosto estiver mais baixo no quadro, ex.: IMG_2272)
 Escreve _CLAUDE/<video>/motion/legendas/index.html (fundo transparente, duração do vídeo aparado).
 A linha inteira aparece apagada e cada palavra acende quando é dita (ofício §5); a palavra-chave ganha
 marca-texto Tiffany e punch leve.
@@ -96,7 +97,7 @@ def main(video):
 * {{ margin: 0; padding: 0; box-sizing: border-box; }}
 html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: transparent; }}
 #root {{ position: relative; width: 1080px; height: 1920px; font-family: "Nunito", sans-serif; }}
-.bloco {{ position: absolute; left: 0; top: 1240px; width: 1080px; display: flex; justify-content: center; }}
+.bloco {{ position: absolute; left: 0; top: {int(cfg.get("topo", 1240))}px; width: 1080px; display: flex; justify-content: center; }}
 .linha {{ color: #FFFFFF; font-weight: 800; font-size: 62px; line-height: 1; letter-spacing: -.005em;
   padding: 16px 20px 20px; white-space: nowrap; opacity: 0;
   text-shadow: 0 2px 4px rgba(13, 24, 22, .6), 0 4px 22px rgba(13, 24, 22, .5); }}
