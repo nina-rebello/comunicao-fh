@@ -56,8 +56,8 @@ PARA POSTAR
 
 PEÇAS PARA AJUSTAR NO CAPCUT (todas com a duração do vídeo e começando em 0:00: arraste cada uma para uma
 faixa no começo da linha do tempo)
-  apresentadora_{vv}.mp4  a Marília com a câmera aplicada, com a voz original (mais baixa: use "Normalizar
-                          volume" do CapCut ou suba uns 15 dB)
+  apresentadora_{vv}.mp4  a Marília com a câmera aplicada, com a voz original
+                          (o mesmo áudio do vídeo final)
   sfx_{vv}.wav            os efeitos sonoros, já no tempo certo
   {"  ".join(camadas) if camadas else "animações e legendas: chegam depois do teste do CapCut (fundo verde ou transparente),"}
   {"" if camadas else "                          que está em teste_capcut/. O vídeo final acima já tem tudo."}
