@@ -464,36 +464,45 @@ Salve este post para levar na próxima conversa com o CFO.
    ('Rodapé', 'Fonte: relatório do Escritório do Cuidado de uma indústria química atendida (01/01 a 23/11/2026), com indicadores baseados no modelo Quintuple Aim (IHI). O RH recebe só indicadores do grupo, agregados e anonimizados: nunca o que cada pessoa contou.', '', '', 'Nome do cliente só com autorização.'),
   ]),
 
- dict(id='S01', data=D(30), semana=5, bloco='7 · Causas', eixo='Notícias + Institucional', fmt=REEL,
-  titulo='A felicidade no trabalho pode ser medida',
-  status='Cortes conferidos (23/11). Podcast, corte 1; sai na segunda, 30/11 (decisão da Nina, 23/11), no lugar do carrossel de demissão', resp='Nina (edição com /editar)',
-  fio='Vem de: 27/11, o relatório do case. Leva para: 02/12, o reel "Dezembro chegou".',
-  arquivos='instagram/posts/seminario-mirix-reel/ (legenda.txt, README). Cortes brutos no Mac: Calude Editing/Vídeos Brutos/Seminario_Mirix_cortes_brutos (prefixo S01_).',
-  sub='Cortes do Seminário Internacional Mirix com Fernando Brancaccio e Dr. Ronald Maia Filho',
-  inspiracao='Cortes do vídeo de 30 min do seminário (YouTube, BH Ao Vivo).',
-  cta='Mande este reel para quem cuida de gente na sua empresa',
-  fonte='Vídeo do seminário (BH Ao Vivo, YouTube y72CI2hTDpg, 29:54), transcrito palavra por palavra em 23/11. Minutos conferidos no vídeo: "Às vezes uma conversa resolve" em 03:27,9 (Dr. Ronald, conferir ouvindo) e "Não é eu contra você. É nós juntos" em 10:25,1 (Fernando). Cortes brutos em Calude Editing/Vídeos Brutos/Seminario_Mirix_cortes_brutos (prefixo S01_). Matéria de 21/11/2026.',
-  validar='Autorização de BH Ao Vivo e da Mirix para reaproveitar trechos. Ok de Fernando e Dr. Ronald. Número do CRM do Dr. Ronald para a tela (CFM; não está no repositório). Atrás do Dr. Ronald aparece a tela com o logo MIRIX: deslocar o recorte, desfocar ou cobrir. Não usar: burnout de 2012 (08:34–09:02), índice 73,9 (13:13–13:58), telas e vinhetas da Mirix (ex.: 21:30–21:39).',
+ dict(id='D00', data=D(30), semana=5, bloco='7 · Causas', eixo='Cultura', fmt=REEL,
+  titulo='Dezembro chegou: a corrida das metas também adoece',
+  sub='Uma prática de 1 minuto para o fim de ano e o convite para cuidar antes de 2027',
+  status='Publicado em 30/11 (vídeo editado na sessão do Mac; legenda de instagram/posts/dezembro-chegou/legenda.txt)', resp='Nina · psicóloga ou Dr. Ronald (prática de 1 minuto)',
+  espec=ESP_REEL + ' Tipografia animada com contagem de 1 minuto.',
+  gancho='Dezembro chegou. E a corrida das metas também.',
+  objetivo='Abrir dezembro com uma prática simples de 1 minuto para o time e o convite para a empresa cuidar antes de 2027.',
+  portras='O fim de ano aperta todo mundo. Uma pausa pequena não resolve tudo, mas lembra que o cuidado cabe no dia.',
+  persona='Colaboradores; RH; Lideranças',
+  fio='Vem de: 27/11, o relatório do case. Leva para: 02/12, o corte 1 do podcast.',
+  visual='Tipografia animada sobre Tiffany e verde, com um círculo que se fecha em 60 segundos durante a prática. Sem pessoas em cena.',
+  material='Canva (animação de texto), trilha calma, sem locução ou com voz em off.',
+  cta='Comente CUIDADO (como funciona o Escritório do Cuidado)',
+  stories='Contagem regressiva para 2027 e a pergunta "O que você quer levar de cuidado para o ano que vem?".',
+  fonte='Prática de respiração e pausa: conteúdo educativo do guia "Saúde mental: o cuidado no dia a dia" (referencias.md). Sem número.',
+  validar='A psicóloga ou o Dr. Ronald valida a prática (sem promessa de efeito). Sem número sem fonte.',
+  arquivos='instagram/posts/dezembro-chegou/ (legenda.txt). O vídeo está no Mac (Vídeos Prontos).',
+  legenda='''Dezembro aperta o time inteiro ao mesmo tempo. E o cuidado com a saúde costuma ficar para janeiro.
+
+Fechamento, entregas, metas, confraternização e férias para organizar, tudo no mesmo mês. É quando o cansaço do ano aparece e quando fica mais fácil adiar a consulta, o exame e a conversa que estava pendente.
+
+Dá para começar antes. Três cuidados que cabem no fim de ano:
+1. Rever prazos e prioridades com as lideranças, para que nem tudo vença na mesma semana.
+2. Olhar quem acumulou mais carga no ano e abrir espaço para conversar.
+3. Planejar a saúde corporativa de 2027 com dados do time, e não por suposição.
+
+O acesso também pesa. Sem tempo, o cuidado vira "depois", e o depois quase sempre vira o ano seguinte. Por isso o Escritório do Cuidado fica dentro da empresa, com médico, psicólogo e assistente social por perto. Cada pessoa é atendida e recebe um plano pela Medicina do Estilo de Vida, com medições por bioimpedância e smartwatch, ao longo dos 4 meses do programa.
+
+Comente CUIDADO e enviamos na DM como funciona o Escritório do Cuidado.
+
+#fairhealth #saudecorporativa #rh #gestaodepessoas #bemestarnotrabalho''',
   roteiro=[
-   ('0 a 3 s', 'A felicidade no trabalho pode ser medida.', 'Corte do Fernando: 23:40,6–23:44,0 ("Não se melhora aquilo que não se mede.")', 'Recorte 9:16 no Fernando (plano dos dois convidados), título em Nunito 800 com a palavra-chave em pílula Tiffany. Nome do Fernando na tela.', 'Gancho. Não há fala literal "a felicidade pode ser medida"; a mais próxima ("Mensurável, é mensurável", 11:19) é plano aberto com a tela MIRIX.'),
-   ('3 a 12 s', 'Percepção vira indicador. Indicador vira decisão.', 'Corte do Fernando: 26:44,3–26:52,7 ("Se eu medi uma percepção (...) olha, precisamos melhorar aqui.")', 'Mesmo recorte, texto na tela.', ''),
-   ('12 a 22 s', 'Decisão compartilhada: entender o que importa para a pessoa.', 'Corte do Dr. Ronald: 21:22,3–21:29,3 ("Cada vez mais a gente usa uma estratégia que se chama decisão compartilhada.") + 03:27,9–03:29,0 ("Às vezes uma conversa resolve.")', 'Recorte 9:16 no Dr. Ronald; nome e CRM na tela; cobrir ou desfocar a tela MIRIX ao fundo.', 'Ouvir 03:27,9 para confirmar que a frase é dele.'),
-   ('22 a 30 s', 'Não é eu contra você, nós juntos.', 'Corte do Fernando: 10:21,9–10:27,8 ("Com o gestor, com a marca, exatamente isso. Não é eu contra você. É nós juntos.")', 'Frase na tela em Nunito, só ela.', ''),
-   ('30 a 38 s', 'No Escritório do Cuidado, tudo começa pela pergunta: o que importa para você?\nMande para quem cuida de gente na sua empresa.', 'Corte do Dr. Ronald: 21:00,9–21:11,7 ("Tanto no Escritório do Paciente como no Escritório do Cuidado, nós fazemos uma pergunta (...) o que importa para você.")', 'O vídeo passa para o fundo Tiffany com o logo no fim.', 'Chamada única.'),
-   (VIS, 'Reel 9:16, cerca de 37 s, legendas sempre. Recorte vertical do plano dos dois convidados (cada um cabe inteiro em 607 × 1080, ampliado 1,78 vez), com o nome de cada pessoa em Tiffany e Nunito, como nos reels editados. Áudio limpo, normalizar para -14 LUFS. Sem logos da Mirix na tela, a menos que autorizado.', '', '', ''),
-  ],
-  legenda='''Felicidade no trabalho se mede, e o que se mede vira decisão.
-
-Não se melhora aquilo que não se mede. Quando a percepção de cada pessoa vira indicador, o gestor deixa de decidir por opinião e passa a perguntar como melhorar. No Seminário Internacional Mirix, em Belo Horizonte, o Fernando Brancaccio e o Dr. Ronald Maia Filho mostraram que o caminho começa por uma pergunta: o que importa para você?
-
-É essa pergunta que abre cada atendimento no Escritório do Cuidado. O plano é feito com a pessoa, pela Medicina do Estilo de Vida, com bioimpedância e smartwatch ao longo dos 4 meses do programa, e o RH recebe só indicadores do grupo, anonimizados.
-
-Trechos do vídeo do BH Ao Vivo.
-
-Mande este reel para quem cuida de gente na sua empresa.
-
-#fairhealth #saudecorporativa #felicidadenotrabalho #escritoriodocuidado #gestaodepessoas''',
-  palavras='felicidade no trabalho,Seminário Internacional Mirix,indicadores'),
+   ('0 a 3 s', 'Dezembro chegou.\nE a corrida das metas também.', '', 'Duas linhas, ritmo rápido.', 'Gancho.'),
+   ('3 a 8 s', 'Fechamento. Entrega. Confraternização. Férias para organizar.', '', 'Palavras em sequência, aceleradas.', ''),
+   ('8 a 12 s', 'Antes de seguir: 1 minuto.', '', 'O ritmo desacelera; aparece um círculo.', 'Virada.'),
+   ('12 a 22 s', 'Pare. Solte os ombros.\nRespire devagar, cinco vezes.', '', 'O círculo se fecha devagar.', 'Prática validada pela psicóloga.'),
+   ('22 a 26 s', 'Escolha uma coisa que importa hoje.', '', 'Frase única.', ''),
+   ('26 a 30 s', 'Para a empresa: cuidar antes de 2027 começar.\nComente CUIDADO', '', 'Logo sobre Tiffany.', ''),
+  ]),
 ]
 
 PENDENCIAS = [
@@ -510,7 +519,6 @@ PENDENCIAS = [
     ('N11', 'Fotos dos slides 1 a 4, corte para 8 slides e conferência dos números do Mapa da Felicidade.', 'Nina', 'Aberta'),
     ('Guardado', 'Carrossel sobre pedido de demissão (sem data desde 23/11): achar e conferir a pesquisa dos motivos (percentuais, ano, amostra). Revisão do Dr. Ronald (NR-01).', 'Comunicação e Dr. Ronald', 'Aberta'),
     ('Todos', 'Legendas novas (04/11 em diante) passam pela ig-caption e pela ig-human antes de publicar; fotos com licença e origem confirmadas.', 'Comunicação', 'Aberta'),
-   ('S01', 'Minutos dos cortes conferidos (23/11). Falta: autorização de BH Ao Vivo e Mirix para reaproveitar trechos; ok de Fernando e Dr. Ronald; número do CRM do Dr. Ronald para a tela.', 'Nina', 'Aberta'),
 ]
 
 DATAS = [
@@ -519,7 +527,7 @@ DATAS = [
     (D(15), 'Proclamação da República (domingo)'),
     (D(20), 'Consciência Negra (feriado): o post da semana vai para quinta, 19/11'),
     (D(27), 'Black Friday: sem linguagem de promoção'),
-    (D(30), 'Novembro Azul o mês todo; 30/11 (segunda) abre a passagem para dezembro com o corte 1 do podcast, e o reel "Dezembro chegou" vai para quarta, 02/12'),
+    (D(30), 'Novembro Azul o mês todo; 30/11 (segunda) abre a passagem para dezembro com o reel "Dezembro chegou" (publicado), e o corte 1 do podcast vai para quarta, 02/12'),
 ]
 
 # Guardados (fora do calendário). Em 23/11 o 30/11 passou a ser o corte 1 do podcast (S01) e o carrossel sobre pedido

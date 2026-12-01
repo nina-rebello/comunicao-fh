@@ -25,8 +25,8 @@ const POSTS = [
     "Não é preguiça nem falta de compromisso. A resposta começa com a pergunta que quase ninguém faz: o que importa para você?", "Comente CUIDADO"],
   [27, "foto", 6, "P", "Cases", "Case: o relatório do Escritório do Cuidado", "Como ler o relatório do Escritório do Cuidado",
     "Post único em forma de relatório: adesão de 92,7%, retorno de 96,1% e 210 atendimentos numa indústria química, de janeiro a novembro, e como levar ao CFO e ao RH", "Salve para a conversa com o CFO"],
-  [30, "reel", 7, "I", "Notícias", "Podcast: a felicidade no trabalho pode ser medida", "A felicidade no trabalho pode ser medida",
-    "Podcast, corte 1: trechos do Seminário Mirix com Fernando Brancaccio e Dr. Ronald Maia Filho", "Mande para quem cuida de gente"],
+  [30, "reel", 7, "E", "Cultura", "Dezembro chegou (publicado)", "Dezembro chegou: o cuidado não precisa esperar janeiro",
+    "Três cuidados para o fim de ano e o Escritório do Cuidado dentro da empresa", "Comente CUIDADO"],
 ];
 const LINKEDIN = [
   [25, "imagem", "Confiança", "Cases", "O primeiro resultado é adesão", "O primeiro resultado é adesão: como ler o relatório do Escritório do Cuidado",
@@ -38,7 +38,7 @@ const SEMANAS = [
   { n: 2, ini: 9, fim: 13, rotulo: "09 a 13/11", desc: "Confiança. Resultados reais, a ciência por trás do cuidado e o convite para o RH." },
   { n: 3, ini: 16, fim: 20, rotulo: "16 a 19/11", desc: "Atualidade. Novembro Azul, NR-01 e a voz de quem é cuidado: temas do momento que levam ao Escritório do Cuidado. Sexta, 20/11, é feriado." },
   { n: 4, ini: 23, fim: 27, rotulo: "23 a 27/11", desc: "Atualidade e decisão. Quem cuida do RH, a desconexão dos jovens e o relatório de uma indústria química atendida, no Instagram e no LinkedIn." },
-  { n: 5, ini: 30, fim: 30, rotulo: "30/11", desc: "Passagem para dezembro, com o RH fechando o orçamento de 2027: o primeiro corte do podcast do Seminário Mirix. O reel \"Dezembro chegou\" vai para quarta, 02/12." },
+  { n: 5, ini: 30, fim: 30, rotulo: "30/11", desc: "Passagem para dezembro, com o RH fechando o orçamento de 2027: o reel \"Dezembro chegou\" (publicado). O primeiro corte do podcast vai para quarta, 02/12." },
 ];
 module.exports = {
   mes: 10, nomeMes: "Novembro", periodo: "01/11 a 30/11", sub: "Instagram: 3 por semana  ·  LinkedIn: quartas",
