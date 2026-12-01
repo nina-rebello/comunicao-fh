@@ -19,33 +19,34 @@ ESP_REEL = 'Reel 9:16 (1080 × 1920), 30 a 45 s, texto na tela desde o 1º quadr
 POSTS = [
  dict(id='S01', data=D(2), semana=1, bloco='7 · Causas', eixo='Notícias + Institucional', fmt=REEL,
   titulo='A felicidade no trabalho pode ser medida',
-  status='Cortes conferidos (23/11). Podcast, corte 1: sai em 02/12 (o "Dezembro chegou" foi publicado em 30/11; Nina, 01/12)', resp='Nina (edição com /editar)',
+  status='Editado em 01/12 (prévia v02, sem animações); sai em 02/12', resp='Nina (edição com /editar)',
   fio='Vem de: 30/11, o reel "Dezembro chegou" (publicado). Leva para: 04/12, a foto "Todo mundo precisa de alguém por perto".',
   arquivos='instagram/posts/seminario-mirix-reel/ (legenda.txt, README). Cortes brutos no Mac: Calude Editing/Vídeos Brutos/Seminario_Mirix_cortes_brutos (prefixo S01_).',
   sub='Cortes do Seminário Internacional Mirix com Fernando Brancaccio e Dr. Ronald Maia Filho',
   inspiracao='Cortes do vídeo de 30 min do seminário (YouTube, BH Ao Vivo).',
   cta='Mande este reel para quem cuida de gente na sua empresa',
   fonte='Vídeo do seminário (BH Ao Vivo, YouTube y72CI2hTDpg, 29:54), transcrito palavra por palavra em 23/11. Minutos conferidos no vídeo: "Às vezes uma conversa resolve" em 03:27,9 (Dr. Ronald, conferir ouvindo) e "Não é eu contra você. É nós juntos" em 10:25,1 (Fernando). Cortes brutos em Calude Editing/Vídeos Brutos/Seminario_Mirix_cortes_brutos (prefixo S01_). Matéria de 21/11/2026.',
-  validar='Autorização de BH Ao Vivo e da Mirix para reaproveitar trechos. Ok de Fernando e Dr. Ronald. Número do CRM do Dr. Ronald para a tela (CFM; não está no repositório). Atrás do Dr. Ronald aparece a tela com o logo MIRIX: deslocar o recorte, desfocar ou cobrir. Não usar: burnout de 2012 (08:34–09:02), índice 73,9 (13:13–13:58), telas e vinhetas da Mirix (ex.: 21:30–21:39).',
+  validar='Autorizações (BH Ao Vivo, Mirix, Fernando, Dr. Ronald) e CRM 87401: resolvidos em 01/12 (Nina). Não usar: burnout de 2012, índice 73,9.',
   roteiro=[
-   ('0 a 3 s', 'A felicidade no trabalho pode ser medida.', 'Corte do Fernando: 23:40,6–23:44,0 ("Não se melhora aquilo que não se mede.")', 'Recorte 9:16 no Fernando (plano dos dois convidados), título em Nunito 800 com a palavra-chave em pílula Tiffany. Nome do Fernando na tela.', 'Gancho. Não há fala literal "a felicidade pode ser medida"; a mais próxima ("Mensurável, é mensurável", 11:19) é plano aberto com a tela MIRIX.'),
-   ('3 a 12 s', 'Percepção vira indicador. Indicador vira decisão.', 'Corte do Fernando: 26:44,3–26:52,7 ("Se eu medi uma percepção (...) olha, precisamos melhorar aqui.")', 'Mesmo recorte, texto na tela.', ''),
-   ('12 a 22 s', 'Decisão compartilhada: entender o que importa para a pessoa.', 'Corte do Dr. Ronald: 21:22,3–21:29,3 ("Cada vez mais a gente usa uma estratégia que se chama decisão compartilhada.") + 03:27,9–03:29,0 ("Às vezes uma conversa resolve.")', 'Recorte 9:16 no Dr. Ronald; nome e CRM na tela; cobrir ou desfocar a tela MIRIX ao fundo.', 'Ouvir 03:27,9 para confirmar que a frase é dele.'),
-   ('22 a 30 s', 'Não é eu contra você, nós juntos.', 'Corte do Fernando: 10:21,9–10:27,8 ("Com o gestor, com a marca, exatamente isso. Não é eu contra você. É nós juntos.")', 'Frase na tela em Nunito, só ela.', ''),
-   ('30 a 38 s', 'No Escritório do Cuidado, tudo começa pela pergunta: o que importa para você?\nMande para quem cuida de gente na sua empresa.', 'Corte do Dr. Ronald: 21:00,9–21:11,7 ("Tanto no Escritório do Paciente como no Escritório do Cuidado, nós fazemos uma pergunta (...) o que importa para você.")', 'O vídeo passa para o fundo Tiffany com o logo no fim.', 'Chamada única.'),
-   (VIS, 'Reel 9:16, cerca de 37 s, legendas sempre. Recorte vertical do plano dos dois convidados (cada um cabe inteiro em 607 × 1080, ampliado 1,78 vez), com o nome de cada pessoa em Tiffany e Nunito, como nos reels editados. Áudio limpo, normalizar para -14 LUFS. Sem logos da Mirix na tela, a menos que autorizado.', '', '', ''),
+   ('0 a 11 s', 'Fernando Brancaccio (nome na tela)', 'Corte do Fernando: "Não se melhora aquilo que não se mede." + "Agora, se eu medir uma percepção (...) olha, precisamos melhorar aqui."', 'Recorte 9:16 no Fernando, só legenda.', ''),
+   ('11 a 18 s', 'Dr. Ronald Maia Filho · CRM 87401 (na tela)', 'Corte do Dr. Ronald: "Cada vez mais a gente usa uma estratégia que se chama decisão compartilhada." + "Às vezes uma conversa resolve."', 'Recorte 9:16 no Dr. Ronald, só legenda. A tela da Mirix aparece ao fundo (Nina, 01/12).', 'Tirada a repetição de "estratégia que".'),
+   ('18 a 22 s', '', 'Corte do Fernando: "Não é eu contra você, é nós juntos."', 'Só legenda.', ''),
+   ('22 a 33 s', '', 'Corte do Dr. Ronald: "Tanto no Escritório do Paciente como no Escritório do Cuidado, nós fazemos uma pergunta (...) o que importa para você."', 'Só legenda.', ''),
+   (VIS, 'Reel 9:16, 33 s, sem animações (Nina, 01/12: "muito poluído"): só a legenda palavra a palavra e os nomes, com o CRM do Dr. Ronald. Áudio original.', '', '', ''),
   ],
-  legenda='''Felicidade no trabalho se mede, e o que se mede vira decisão.
+  legenda='''A fairhealth esteve no Seminário Internacional Mirix, em BH. Um dos temas: a felicidade no trabalho pode ser medida.
 
-Não se melhora aquilo que não se mede. Quando a percepção de cada pessoa vira indicador, o gestor deixa de decidir por opinião e passa a perguntar como melhorar. No Seminário Internacional Mirix, em Belo Horizonte, o Fernando Brancaccio e o Dr. Ronald Maia Filho mostraram que o caminho começa por uma pergunta: o que importa para você?
+No dia 5 de novembro, nosso fundador, Fernando Brancaccio, e o Dr. Ronald Maia Filho (CRM 87401), do nosso time, participaram da conversa sobre o cuidado com as pessoas nas empresas.
 
-É essa pergunta que abre cada atendimento no Escritório do Cuidado. O plano é feito com a pessoa, pela Medicina do Estilo de Vida, com bioimpedância e smartwatch ao longo dos 4 meses do programa, e o RH recebe só indicadores do grupo, anonimizados.
+O Fernando falou de indicadores. Quando a percepção de cada pessoa vira dado do grupo, a empresa para de decidir por opinião e passa a saber onde melhorar.
+
+O Dr. Ronald falou de decisão compartilhada. O cuidado começa por uma pergunta simples, feita ao paciente e ao colaborador: o que importa para você?
 
 Trechos do vídeo do BH Ao Vivo.
 
 Mande este reel para quem cuida de gente na sua empresa.
 
-#fairhealth #saudecorporativa #felicidadenotrabalho #escritoriodocuidado #gestaodepessoas''',
+#fairhealth #saudecorporativa #felicidadenotrabalho #gestaodepessoas #bemestarnotrabalho''',
   palavras='felicidade no trabalho,Seminário Internacional Mirix,indicadores'),
  dict(id='D02', data=D(4), semana=1, bloco='7 · Causas', eixo='Produto', fmt=FOTO,
   titulo='Todo mundo precisa de alguém por perto',

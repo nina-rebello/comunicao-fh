@@ -26,6 +26,16 @@ conferidos em 23/11. A edição é feita na sessão local (Mac da Nina), com `/e
   microfone do Fernando fica (Nina, 01/12).
 - Na tela: "Dr. Ronald Maia Filho · CRM 87401" (só CRM, sem estado; Nina, 01/12). Áudio original, sem tratamento.
 
+## v02 (01/12, Nina)
+
+- Sem animações ("muito poluído"): só a legenda e os nomes, com o CRM do Dr. Ronald. Sem desfoque: a marca Mirix
+  pode aparecer. Tirada a repetição de "estratégia que" (o Dr. Ronald repete a palavra depois de uma pausa).
+- Prévia em `Vídeos Prontos/S01_mirix/v02/` (33,4 s). A v01 (com animações e desfoque) fica em `motion/versoes/` e
+  `montagem/versoes/`.
+- Legenda nova: a fairhealth no seminário e um dos temas (felicidade no trabalho medida), em vez dos trechos picados.
+  caption.py: 3/3 termos, primeira linha com 116 caracteres; o aviso de "sem chamada" é o falso positivo de "Mande".
+  ig-human 55,8 (REVIEW pelo VOICE, como nos outros posts em português).
+
 ## Pendências
 
 - Resolvidas em 01/12 (Nina): autorização de BH Ao Vivo e da Mirix e ok de Fernando e Dr. Ronald ("já temos
