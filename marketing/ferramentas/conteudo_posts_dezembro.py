@@ -360,7 +360,7 @@ Quer ver como funciona na sua empresa? Comente CUIDADO.
 POSTS.sort(key=lambda p: p['data'])
 
 PENDENCIAS = [
- ('S01', 'Minutos dos cortes conferidos (23/11). Falta: autorização de BH Ao Vivo e Mirix para reaproveitar trechos; ok de Fernando e Dr. Ronald; número do CRM do Dr. Ronald para a tela.', 'Nina', 'Aberta'),
+ ('S01', 'Resolvida em 01/12 (Nina): autorizações de BH Ao Vivo, Mirix, Fernando e Dr. Ronald; CRM do Dr. Ronald na tela: CRM 87401. Reel editado (prévia v01).', 'Nina', 'Resolvida'),
  ('D02, D11', 'Fotos de banco com licença comercial (aérea de duas pessoas em poltronas; perfil olhando para o céu).', 'Nina', 'Aberta'),
  ('D03, D05', 'Quais dados o smartwatch e a bioimpedância registram. Foto da capa do sono, com dados de exemplo marcados.', 'Dr. Ronald e fairdata', 'Aberta'),
  ('D04, D10', 'Vídeos da Marília: data de gravação, nome e CRM dela na tela (CFM). Revisão do roteiro do sono pelo Dr. Ronald.', 'Dra. Marília, Dr. Ronald e Nina', 'Aberta'),

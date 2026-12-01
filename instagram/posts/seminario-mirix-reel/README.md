@@ -17,9 +17,17 @@ conferidos em 23/11. A edição é feita na sessão local (Mac da Nina), com `/e
   Internacional Mirix, indicadores": 3/3 termos; o aviso de "sem chamada" é o falso positivo de "Mande") e ig-human
   (`detect.py` 56,8, REVIEW pelo VOICE, como nos outros posts).
 
-## Pendências (do cronograma)
+## Edição (01/12)
 
-- Autorização de BH Ao Vivo e da Mirix para reaproveitar trechos; ok de Fernando e Dr. Ronald.
-- Número do CRM do Dr. Ronald para a tela (e para a legenda, que cita o nome dele).
-- Tela com o logo MIRIX atrás do Dr. Ronald: deslocar o recorte, desfocar ou cobrir.
+- Montagem de 6 trechos (34,8 s de fala + 2,8 s de fechamento), editada com `/editar` no Mac: projeto
+  `Calude Editing/_CLAUDE/S01_mirix/` (montagem em `montagem/montar.sh`), prévia em `Vídeos Prontos/S01_mirix/v01/`.
+- Fora da montagem: "total e falava," no começo do trecho a e "Com o gestor, com a marca, é exatamente isso." no trecho e.
+- Tela com o logo MIRIX atrás do Dr. Ronald: desfocada (máscara de pessoa do macOS), ele fica nítido. O "MIRIX" no
+  microfone do Fernando fica (Nina, 01/12).
+- Na tela: "Dr. Ronald Maia Filho · CRM 87401" (só CRM, sem estado; Nina, 01/12). Áudio original, sem tratamento.
+
+## Pendências
+
+- Resolvidas em 01/12 (Nina): autorização de BH Ao Vivo e da Mirix e ok de Fernando e Dr. Ronald ("já temos
+  autorização"); CRM do Dr. Ronald: 87401.
 - Fora do reel: burnout de 2012 (08:34–09:02), índice 73,9 (13:13–13:58), telas e vinhetas da Mirix.
