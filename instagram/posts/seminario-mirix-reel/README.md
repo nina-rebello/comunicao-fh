@@ -51,6 +51,17 @@ conferidos em 23/11. A edição é feita na sessão local (Mac da Nina), com `/e
 - Imagem: uma geração a menos de compressão (sai do vídeo original), redução leve de ruído e nitidez (hqdn3d + cas).
   O limite é o vídeo do YouTube (1080p a 1,7 Mbps), recortado em 9:16.
 
+## v04 (01/12, Nina): o Reel 1, sobre cuidado
+
+- A v03 era sobre métrica, assunto da fairdata. O corte 1 passa a ser o Reel 1 de 23/11 ("O que importa para você"),
+  refeito do vídeo original com a fala corrida: Dr. Ronald 02:42–03:34 (o nome da doença, o pai médico de família,
+  "Às vezes uma conversa resolve") e 20:58–21:30 (a pergunta "o que importa para você?" até "decisão compartilhada").
+  1min22, só o Dr. Ronald, nome com "Médico · CRM 87401" no começo. Na legenda, escondidos o "desnecessários"
+  repetido e um "argumentar" que a transcrição inventou.
+- Legenda do post nova, sobre cuidado centrado na pessoa (caption.py: 3/3 termos, primeira linha com 104
+  caracteres; ig-human 52,3, REVIEW pelo VOICE). Título no cronograma: "O que importa para você".
+- A v03 (métrica, com o Fernando) fica guardada em `montagem/versoes/montar_v03.sh` e pode virar post da fairdata.
+
 ## Pendências
 
 - Resolvidas em 01/12 (Nina): autorização de BH Ao Vivo e da Mirix e ok de Fernando e Dr. Ronald ("já temos

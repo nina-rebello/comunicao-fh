@@ -18,36 +18,32 @@ ESP_REEL = 'Reel 9:16 (1080 × 1920), 30 a 45 s, texto na tela desde o 1º quadr
 
 POSTS = [
  dict(id='S01', data=D(2), semana=1, bloco='7 · Causas', eixo='Notícias + Institucional', fmt=REEL,
-  titulo='A felicidade no trabalho pode ser medida',
-  status='Editado em 01/12 (prévia v03, falas completas, 1min38); sai em 02/12', resp='Nina (edição com /editar)',
+  titulo='O que importa para você',
+  status='Editado em 01/12 (prévia v04: o Reel 1, sobre cuidado, 1min22); sai em 02/12', resp='Nina (edição com /editar)',
   fio='Vem de: 30/11, o reel "Dezembro chegou" (publicado). Leva para: 04/12, a foto "Todo mundo precisa de alguém por perto".',
   arquivos='instagram/posts/seminario-mirix-reel/ (legenda.txt, README). Montado direto do vídeo inteiro do seminário (Calude Editing/Vídeos Brutos, YTDown...FELICIDADE...mp4), script em _CLAUDE/S01_mirix/montagem/montar.sh.',
-  sub='Cortes do Seminário Internacional Mirix com Fernando Brancaccio e Dr. Ronald Maia Filho',
+  sub='Corte do Seminário Internacional Mirix com o Dr. Ronald Maia Filho: cuidado centrado na pessoa',
   inspiracao='Cortes do vídeo de 30 min do seminário (YouTube, BH Ao Vivo).',
   cta='Mande este reel para quem cuida de gente na sua empresa',
   fonte='Vídeo do seminário (BH Ao Vivo, YouTube y72CI2hTDpg, 29:54), transcrito palavra por palavra em 23/11. Minutos conferidos no vídeo: "Às vezes uma conversa resolve" em 03:27,9 (Dr. Ronald, conferir ouvindo) e "Não é eu contra você. É nós juntos" em 10:25,1 (Fernando). Cortes brutos em Calude Editing/Vídeos Brutos/Seminario_Mirix_cortes_brutos (prefixo S01_). Matéria de 21/11/2026.',
   validar='Autorizações (BH Ao Vivo, Mirix, Fernando, Dr. Ronald) e CRM 87401: resolvidos em 01/12 (Nina). Não usar: burnout de 2012, índice 73,9.',
   roteiro=[
-   ('0 a 31 s', 'Fernando Brancaccio · Especialista em neurociência e métricas de bem-estar (na tela)', 'Fernando (23:30 a 24:02 do seminário): "Eu trabalhei na engenharia (...) qualidade total. E tem uma frase do Edwards Deming (...): não se melhora aquilo que não se mede. Agora, todo negócio precisa dessa métrica. E precisa saber como as pessoas estão. Porque no final (...) é tudo humano com humano."', 'Recorte 9:16 no Fernando, só legenda.', 'Tirada só a interjeição "Ou seja, exatamente, a gente precisa".'),
-   ('31 a 54 s', '', 'Fernando (26:36 a 26:59): "Se você não tem uma métrica, você é só uma pessoa com opinião (...) olha, precisamos melhorar aqui. O bom gestor é aquele que vai falar: e como é que a gente faz? E onde eu entro nisso?"', 'Só legenda.', ''),
-   ('54 a 84 s', 'Dr. Ronald Maia Filho · Médico · CRM 87401 (na tela)', 'Dr. Ronald (20:58 a 21:30): "E eu queria complementar (...) nós fazemos uma pergunta, tanto para o paciente como para o colaborador, que é: o que importa para você? (...) Cada vez mais a gente usa uma estratégia que se chama decisão compartilhada."', 'Recorte 9:16 no Dr. Ronald; a tela da Mirix aparece ao fundo (Nina, 01/12). Para antes da vinheta da Mirix (21:30).', 'Tirada a repetição de "estratégia que".'),
-   ('84 a 98 s', 'Fernando Brancaccio (na tela)', 'Fernando (10:14 a 10:28): "Assim como o paciente tem esse pertencimento com o médico, o colaborador precisa ter esse pertencimento com a marca (...). Não é eu contra você. É nós juntos."', 'Plano aberto, plano do entrevistador e recorte no Fernando.', ''),
-   (VIS, 'Reel 9:16, 1min38, sem animações (Nina, 01/12): só a legenda palavra a palavra e os nomes. Cada fala do começo ao fim do raciocínio (v03). Áudio original.', '', '', ''),
+   ('0 a 51 s', 'Dr. Ronald Maia Filho · Médico · CRM 87401 (na tela, no começo)', 'Dr. Ronald (02:42 a 03:34 do seminário): "Logo que me formei, eu percebi (...) profissionais da saúde chamando o paciente pelo nome da doença. Aquela pneumonia do leito 2 (...) Isso me incomodava." Leandro: "Desumaniza, né?" "Desumaniza. (...) Fui fazer medicina inspirado no meu pai, que era médico de família (...) com a malinha, nas casas das famílias. Você entra no âmago da família (...) Às vezes uma conversa resolve. Ou pelo menos a conversa não pode ser desprezada."', 'Recorte 9:16 no Dr. Ronald (4 s do plano aberto, com o Leandro), só legenda.', ''),
+   ('51 a 82 s', '', 'Dr. Ronald (20:58 a 21:30): "Tanto no Escritório do Paciente como no Escritório do Cuidado, nós fazemos uma pergunta, tanto para o paciente como para o colaborador: o que importa para você? Esse é o cerne do cuidado centrado na pessoa. E por muito tempo a gente decidiu pelas pessoas. Hoje em dia, não. Cada vez mais a gente usa uma estratégia que se chama decisão compartilhada."', 'Recorte 9:16 no Dr. Ronald; a tela da Mirix aparece ao fundo. Para antes da vinheta da Mirix (21:30).', 'Tirada a repetição de "estratégia que".'),
+   (VIS, 'Reel 9:16, 1min22, sem animações: só a legenda palavra a palavra e o nome com o CRM. Fala corrida, direto do vídeo original (v04). Áudio original.', '', '', ''),
   ],
-  legenda='''A fairhealth esteve no Seminário Internacional Mirix, em BH. Um dos temas: a felicidade no trabalho pode ser medida.
+  legenda='''A fairhealth esteve no Seminário Internacional Mirix, em BH. Um dos temas: o cuidado centrado na pessoa.
 
-No dia 5 de novembro, nosso fundador, Fernando Brancaccio, e o Dr. Ronald Maia Filho (CRM 87401), do nosso time, participaram da conversa sobre o cuidado com as pessoas nas empresas.
+No dia 5 de novembro, o Dr. Ronald Maia Filho (CRM 87401), do nosso time, contou de onde vem esse olhar. Recém-formado, ele via profissionais chamando o paciente pelo nome da doença. O pai, médico de família, tinha ensinado outra coisa: entrar na casa, conhecer a família, conversar.
 
-O Fernando falou de indicadores. Quando a percepção de cada pessoa vira dado do grupo, a empresa para de decidir por opinião e passa a saber onde melhorar.
-
-O Dr. Ronald falou de decisão compartilhada. O cuidado começa por uma pergunta simples, feita ao paciente e ao colaborador: o que importa para você?
+Esse olhar está no Escritório do Paciente, nos hospitais, e no Escritório do Cuidado, nas empresas. Nos dois, a conversa começa pela mesma pergunta, feita ao paciente e ao colaborador: o que importa para você?
 
 Trechos do vídeo do BH Ao Vivo.
 
 Mande este reel para quem cuida de gente na sua empresa.
 
-#fairhealth #saudecorporativa #felicidadenotrabalho #gestaodepessoas #bemestarnotrabalho''',
-  palavras='felicidade no trabalho,Seminário Internacional Mirix,indicadores'),
+#fairhealth #saudecorporativa #cuidadocentradonapessoa #escritoriodocuidado #bemestarnotrabalho''',
+  palavras='cuidado centrado na pessoa,Escritório do Cuidado,Seminário Internacional Mirix'),
  dict(id='D02', data=D(4), semana=1, bloco='7 · Causas', eixo='Produto', fmt=FOTO,
   titulo='Todo mundo precisa de alguém por perto',
   sub='Escuta, clareza e um plano possível, dentro da empresa',
