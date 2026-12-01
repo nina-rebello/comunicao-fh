@@ -62,6 +62,14 @@ conferidos em 23/11. A edição é feita na sessão local (Mac da Nina), com `/e
   caracteres; ig-human 52,3, REVIEW pelo VOICE). Título no cronograma: "O que importa para você".
 - A v03 (métrica, com o Fernando) fica guardada em `montagem/versoes/montar_v03.sh` e pode virar post da fairdata.
 
+## v05 (01/12, Nina: "corte esses aah")
+
+- Cortadas as hesitações do Dr. Ronald: "ahn" depois de "me formei", "que o... ééé... que" antes de "você
+  encontrava", "ah" antes de "profissionais", o "Eu..." que fica no ar antes do "Desumaniza, né?", o "né" depois de
+  "formação", o "desnecessários" repetido e o "Eee" arrastado no começo do segundo trecho e antes de "Hoje em dia,
+  não". 1min12. Cada emenda tem 20 ms de fade no áudio só para não estalar; o volume e o som não mudam.
+- São cortes no meio do mesmo plano (jump cut): a imagem dá um pequeno salto em cada um.
+
 ## Pendências
 
 - Resolvidas em 01/12 (Nina): autorização de BH Ao Vivo e da Mirix e ok de Fernando e Dr. Ronald ("já temos
