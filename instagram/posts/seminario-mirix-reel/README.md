@@ -36,6 +36,21 @@ conferidos em 23/11. A edição é feita na sessão local (Mac da Nina), com `/e
   caption.py: 3/3 termos, primeira linha com 116 caracteres; o aviso de "sem chamada" é o falso positivo de "Mande".
   ig-human 55,8 (REVIEW pelo VOICE, como nos outros posts em português).
 
+## v03 (01/12, Nina)
+
+- "Todas as falas estão cortadas": remontado direto do vídeo inteiro do seminário, não mais dos trechinhos de 1 a 8 s.
+  Cada fala vai do começo ao fim do raciocínio (1min38):
+  Fernando 23:30–24:02 (engenharia, Deming, "não se melhora aquilo que não se mede", "é tudo humano com humano");
+  Fernando 26:36–26:59 ("pessoa com opinião" até "E onde eu entro nisso?");
+  Dr. Ronald 20:58–21:30 ("o que importa para você" até "decisão compartilhada", antes da vinheta da Mirix);
+  Fernando 10:14–10:28 (pertencimento, "Não é eu contra você. É nós juntos.").
+  Saíram "Às vezes uma conversa resolve" (fora de contexto) e os cortes no meio das frases.
+- Nomes com a apresentação do seminário: "Fernando Brancaccio · Especialista em neurociência e métricas de bem-estar"
+  e "Dr. Ronald Maia Filho · Médico · CRM 87401". A apresentadora diz "médico pediatra", mas anunciar especialidade
+  pede o RQE (CFM); sem o RQE, fica "Médico".
+- Imagem: uma geração a menos de compressão (sai do vídeo original), redução leve de ruído e nitidez (hqdn3d + cas).
+  O limite é o vídeo do YouTube (1080p a 1,7 Mbps), recortado em 9:16.
+
 ## Pendências
 
 - Resolvidas em 01/12 (Nina): autorização de BH Ao Vivo e da Mirix e ok de Fernando e Dr. Ronald ("já temos

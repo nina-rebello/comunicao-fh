@@ -19,20 +19,20 @@ ESP_REEL = 'Reel 9:16 (1080 × 1920), 30 a 45 s, texto na tela desde o 1º quadr
 POSTS = [
  dict(id='S01', data=D(2), semana=1, bloco='7 · Causas', eixo='Notícias + Institucional', fmt=REEL,
   titulo='A felicidade no trabalho pode ser medida',
-  status='Editado em 01/12 (prévia v02, sem animações); sai em 02/12', resp='Nina (edição com /editar)',
+  status='Editado em 01/12 (prévia v03, falas completas, 1min38); sai em 02/12', resp='Nina (edição com /editar)',
   fio='Vem de: 30/11, o reel "Dezembro chegou" (publicado). Leva para: 04/12, a foto "Todo mundo precisa de alguém por perto".',
-  arquivos='instagram/posts/seminario-mirix-reel/ (legenda.txt, README). Cortes brutos no Mac: Calude Editing/Vídeos Brutos/Seminario_Mirix_cortes_brutos (prefixo S01_).',
+  arquivos='instagram/posts/seminario-mirix-reel/ (legenda.txt, README). Montado direto do vídeo inteiro do seminário (Calude Editing/Vídeos Brutos, YTDown...FELICIDADE...mp4), script em _CLAUDE/S01_mirix/montagem/montar.sh.',
   sub='Cortes do Seminário Internacional Mirix com Fernando Brancaccio e Dr. Ronald Maia Filho',
   inspiracao='Cortes do vídeo de 30 min do seminário (YouTube, BH Ao Vivo).',
   cta='Mande este reel para quem cuida de gente na sua empresa',
   fonte='Vídeo do seminário (BH Ao Vivo, YouTube y72CI2hTDpg, 29:54), transcrito palavra por palavra em 23/11. Minutos conferidos no vídeo: "Às vezes uma conversa resolve" em 03:27,9 (Dr. Ronald, conferir ouvindo) e "Não é eu contra você. É nós juntos" em 10:25,1 (Fernando). Cortes brutos em Calude Editing/Vídeos Brutos/Seminario_Mirix_cortes_brutos (prefixo S01_). Matéria de 21/11/2026.',
   validar='Autorizações (BH Ao Vivo, Mirix, Fernando, Dr. Ronald) e CRM 87401: resolvidos em 01/12 (Nina). Não usar: burnout de 2012, índice 73,9.',
   roteiro=[
-   ('0 a 11 s', 'Fernando Brancaccio (nome na tela)', 'Corte do Fernando: "Não se melhora aquilo que não se mede." + "Agora, se eu medir uma percepção (...) olha, precisamos melhorar aqui."', 'Recorte 9:16 no Fernando, só legenda.', ''),
-   ('11 a 18 s', 'Dr. Ronald Maia Filho · CRM 87401 (na tela)', 'Corte do Dr. Ronald: "Cada vez mais a gente usa uma estratégia que se chama decisão compartilhada." + "Às vezes uma conversa resolve."', 'Recorte 9:16 no Dr. Ronald, só legenda. A tela da Mirix aparece ao fundo (Nina, 01/12).', 'Tirada a repetição de "estratégia que".'),
-   ('18 a 22 s', '', 'Corte do Fernando: "Não é eu contra você, é nós juntos."', 'Só legenda.', ''),
-   ('22 a 33 s', '', 'Corte do Dr. Ronald: "Tanto no Escritório do Paciente como no Escritório do Cuidado, nós fazemos uma pergunta (...) o que importa para você."', 'Só legenda.', ''),
-   (VIS, 'Reel 9:16, 33 s, sem animações (Nina, 01/12: "muito poluído"): só a legenda palavra a palavra e os nomes, com o CRM do Dr. Ronald. Áudio original.', '', '', ''),
+   ('0 a 31 s', 'Fernando Brancaccio · Especialista em neurociência e métricas de bem-estar (na tela)', 'Fernando (23:30 a 24:02 do seminário): "Eu trabalhei na engenharia (...) qualidade total. E tem uma frase do Edwards Deming (...): não se melhora aquilo que não se mede. Agora, todo negócio precisa dessa métrica. E precisa saber como as pessoas estão. Porque no final (...) é tudo humano com humano."', 'Recorte 9:16 no Fernando, só legenda.', 'Tirada só a interjeição "Ou seja, exatamente, a gente precisa".'),
+   ('31 a 54 s', '', 'Fernando (26:36 a 26:59): "Se você não tem uma métrica, você é só uma pessoa com opinião (...) olha, precisamos melhorar aqui. O bom gestor é aquele que vai falar: e como é que a gente faz? E onde eu entro nisso?"', 'Só legenda.', ''),
+   ('54 a 84 s', 'Dr. Ronald Maia Filho · Médico · CRM 87401 (na tela)', 'Dr. Ronald (20:58 a 21:30): "E eu queria complementar (...) nós fazemos uma pergunta, tanto para o paciente como para o colaborador, que é: o que importa para você? (...) Cada vez mais a gente usa uma estratégia que se chama decisão compartilhada."', 'Recorte 9:16 no Dr. Ronald; a tela da Mirix aparece ao fundo (Nina, 01/12). Para antes da vinheta da Mirix (21:30).', 'Tirada a repetição de "estratégia que".'),
+   ('84 a 98 s', 'Fernando Brancaccio (na tela)', 'Fernando (10:14 a 10:28): "Assim como o paciente tem esse pertencimento com o médico, o colaborador precisa ter esse pertencimento com a marca (...). Não é eu contra você. É nós juntos."', 'Plano aberto, plano do entrevistador e recorte no Fernando.', ''),
+   (VIS, 'Reel 9:16, 1min38, sem animações (Nina, 01/12): só a legenda palavra a palavra e os nomes. Cada fala do começo ao fim do raciocínio (v03). Áudio original.', '', '', ''),
   ],
   legenda='''A fairhealth esteve no Seminário Internacional Mirix, em BH. Um dos temas: a felicidade no trabalho pode ser medida.
 
