@@ -70,6 +70,15 @@ conferidos em 23/11. A edição é feita na sessão local (Mac da Nina), com `/e
   não". 1min12. Cada emenda tem 20 ms de fade no áudio só para não estalar; o volume e o som não mudam.
 - São cortes no meio do mesmo plano (jump cut): a imagem dá um pequeno salto em cada um.
 
+## v06 (01/12, Nina): capa e fechamento
+
+- Capa como na v01, com o título "O que importa para você?" e a pílula Tiffany em "importa" (pulso em 0,9 s). A
+  legenda palavra a palavra começa quando a capa sai (2,3 s).
+- Nome "Dr. Ronald Maia Filho · Médico · CRM 87401" logo depois da capa.
+- Fechamento como na v01: o Tiffany abre em círculo, logo, "Mande para quem cuida de gente na sua empresa",
+  @FAIRHEALTH.BR e "Trechos: BH Ao Vivo · Seminário Internacional Mirix". Para caber, o vídeo ganhou 2,8 s de quadro
+  parado e silêncio no fim (1min15).
+
 ## Pendências
 
 - Resolvidas em 01/12 (Nina): autorização de BH Ao Vivo e da Mirix e ok de Fernando e Dr. Ronald ("já temos
