@@ -19,7 +19,7 @@ ESP_REEL = 'Reel 9:16 (1080 × 1920), 30 a 45 s, texto na tela desde o 1º quadr
 POSTS = [
  dict(id='S01', data=D(2), semana=1, bloco='7 · Causas', eixo='Notícias + Institucional', fmt=REEL,
   titulo='A pergunta que muda o cuidado',
-  status='Editado em 01/12 (prévia v07: o Reel 1, sobre cuidado, capa "A pergunta que muda o cuidado", 1min15); sai em 02/12', resp='Nina (edição com /editar)',
+  status='Entregue em 02/12 (final_v07: o Reel 1, sobre cuidado, capa "A pergunta que muda o cuidado", 1min15); sai em 02/12', resp='Nina (edição com /editar)',
   fio='Vem de: 30/11, o reel "Dezembro chegou" (publicado). Leva para: 04/12, a foto "Todo mundo precisa de alguém por perto".',
   arquivos='instagram/posts/seminario-mirix-reel/ (legenda.txt, README). Montado direto do vídeo inteiro do seminário (Calude Editing/Vídeos Brutos, YTDown...FELICIDADE...mp4), script em _CLAUDE/S01_mirix/montagem/montar.sh.',
   sub='Corte do Seminário Internacional Mirix com o Dr. Ronald Maia Filho: cuidado centrado na pessoa',

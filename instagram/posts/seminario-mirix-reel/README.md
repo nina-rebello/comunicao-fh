@@ -90,3 +90,8 @@ conferidos em 23/11. A edição é feita na sessão local (Mac da Nina), com `/e
 - Resolvidas em 01/12 (Nina): autorização de BH Ao Vivo e da Mirix e ok de Fernando e Dr. Ronald ("já temos
   autorização"); CRM do Dr. Ronald: 87401.
 - Fora do reel: burnout de 2012 (08:34–09:02), índice 73,9 (13:13–13:58), telas e vinhetas da Mirix.
+
+## Entrega (02/12)
+
+- Aprovada a v07. Final em `Vídeos Prontos/S01_mirix/final_v07/` (2251 frames, 1080x1920, 30 fps, áudio original,
+  -23,6 LUFS medido e não ajustado), com a legenda.txt. Sem câmera e sem efeitos sonoros.
