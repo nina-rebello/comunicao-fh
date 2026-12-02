@@ -79,6 +79,12 @@ conferidos em 23/11. A edição é feita na sessão local (Mac da Nina), com `/e
   @FAIRHEALTH.BR e "Trechos: BH Ao Vivo · Seminário Internacional Mirix". Para caber, o vídeo ganhou 2,8 s de quadro
   parado e silêncio no fim (1min15).
 
+## v07 (02/12, Nina): título mais informativo
+
+- Capa: "A pergunta / que muda / o cuidado", em três linhas, com a pílula Tiffany em "muda". Diz o assunto e deixa a
+  curiosidade que a fala do Dr. Ronald responde ("o que importa para você?"). Título no cronograma atualizado.
+- O resto é igual à v06 (legendas, nome, fechamento, áudio original).
+
 ## Pendências
 
 - Resolvidas em 01/12 (Nina): autorização de BH Ao Vivo e da Mirix e ok de Fernando e Dr. Ronald ("já temos
