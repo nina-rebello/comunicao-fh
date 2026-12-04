@@ -47,19 +47,21 @@ Mande este reel para quem cuida de gente na sua empresa.
  dict(id='D02', data=D(4), semana=1, bloco='7 · Causas', eixo='Produto', fmt=FOTO,
   titulo='Todo mundo precisa de alguém por perto',
   sub='Escuta, clareza e um plano possível, dentro da empresa',
-  inspiracao='Post "Everyone needs someone in their corner" (Reality With PSJ): foto aérea de duas pessoas em poltronas, creme, verde e terracota.',
+  inspiracao='Estética da referência da Arketype (estúdio de interiores): linha de texto pequena no alto, ilustração em traço no meio e texto corrido embaixo (Nina, 04/12). O desenho da referência não entra: a ilustração é nossa.',
+  status='Arte para aprovação (04/12)',
+  arquivos='instagram/posts/alguem-por-perto/ (slides.html, ilustracao.svg, png/, previa.png, legenda.txt, canva.html, README)',
   cta='Mande esta imagem para quem cuida das pessoas na sua empresa',
   fonte='Sem número. Descrição do Escritório do Cuidado conforme o site da fairjob (referencias.md).',
-  validar='Foto de banco com licença comercial (vista de cima, duas pessoas conversando, poltronas e piso claro). Nenhum colaborador atendido.',
+  validar='Ilustração nossa (sem direitos de terceiros). Nenhum colaborador atendido.',
   roteiro=[
-   ('Imagem única 4:5', 'Todo mundo precisa de alguém por perto.\nEscuta, clareza e um plano possível, dentro da empresa.\nEscuta · Clareza · Plano', '', '', 'Sem telefone nem @ de outra marca.'),
-   (VIS, 'Foto aérea de duas pessoas conversando em poltronas, piso claro, uma planta na mesinha. Aspas grandes em Tiffany claro no alto, título em Raleway 800 verde-azulado escuro (#2F6B64), as três palavras no canto de baixo, uma em Tiffany. Logo fairhealth no canto, sem rodapé de contato. Cuidar para o verde das poltronas combinar com o verde da marca.', '', '', ''),
+   ('Imagem única 4:5', 'fairhealth · Escritório do Cuidado · @fairhealth.br (linha no alto)\nIlustração: duas pessoas em poltronas, frente a frente, com a mesinha e a planta no meio\nTodo mundo precisa de alguém por perto. No trabalho também.\nAlguém para escutar sem pressa, ajudar a enxergar com clareza o que pesa e montar um plano que caiba na rotina.\nÉ isso que o Escritório do Cuidado leva para dentro da empresa: médico, psicólogo e assistente social, presencial ou remoto, e um plano individual de cuidado com base na Medicina do Estilo de Vida, com bioimpedância e smartwatch para acompanhar a rotina.\nEscuta · Clareza · Plano (linha no rodapé)', '', '', ''),
+   (VIS, 'Fundo papel quente (#F7F3EC), traço e texto no verde escuro da marca, poltronas em Tiffany. Só Raleway. Ilustração nossa, em traço, na estética da referência (sem o desenho dela).', '', '', ''),
   ],
   legenda='''Todo mundo precisa de alguém por perto. No trabalho também.
 
 Alguém para escutar sem pressa, ajudar a enxergar com clareza o que pesa e montar um plano que caiba na rotina.
 
-É isso que o Escritório do Cuidado leva para dentro da empresa: médico, psicólogo e assistente social, presencial ou remoto, e um plano individual de cuidado com base na Medicina do Estilo de Vida.
+É isso que o Escritório do Cuidado leva para dentro da empresa: médico, psicólogo e assistente social, presencial ou remoto, e um plano individual de cuidado com base na Medicina do Estilo de Vida, com bioimpedância e smartwatch para acompanhar a rotina.
 
 Mande esta imagem para quem cuida das pessoas na sua empresa.
 

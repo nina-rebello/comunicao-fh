@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" fill="none" stroke="#1F3A36" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Ilustração original da fairhealth (04/12): duas pessoas em poltronas, frente a frente, com a mesinha do Escritório
+       do Cuidado no meio. Traço no verde escuro da marca (#1F3A36), poltronas em Tiffany (#9FC5BD), calças no verde #2F6B64. -->
+  <path d="M60 396 L740 396" stroke="#9FC5BD" stroke-width="3"/>
+  <!-- poltrona da esquerda -->
+  <path d="M92 196 Q92 174 114 174 L128 174 Q150 174 150 196 L150 300 L92 300 Z" fill="#9FC5BD"/>
+  <path d="M92 300 L284 300 Q300 300 300 316 L300 332 L92 332 Z" fill="#9FC5BD"/>
+  <path d="M106 332 L100 392 M284 332 L290 392"/>
+  <!-- pessoa da esquerda: escuta, mão no joelho -->
+  <path d="M164 300 L292 300 Q314 300 314 322 L314 384 L298 384 L298 324 Q298 318 292 318 L164 318 Z" fill="#2F6B64"/>
+  <path d="M296 386 L326 386 Q334 386 334 392 L296 392 Z" fill="#1F3A36"/>
+  <path d="M166 302 Q158 224 176 180 Q200 166 226 180 Q244 224 240 302 Z" fill="#FFFFFF"/>
+  <circle cx="200" cy="124" r="33" fill="#FFFFFF"/>
+  <path d="M168 114 Q172 84 202 86 Q230 88 233 114 Q216 104 200 104 Q182 104 168 114 Z" fill="#1F3A36"/>
+  <path d="M206 124 Q212 120 218 124 M210 138 Q216 142 222 137"/>
+  <path d="M226 188 Q252 238 276 290"/>
+  <path d="M270 292 Q282 298 294 292"/>
+  <!-- mesinha com planta -->
+  <ellipse cx="400" cy="270" rx="40" ry="9" fill="#FFFFFF"/>
+  <path d="M400 279 L400 390 M378 392 L422 392"/>
+  <path d="M388 261 L392 238 L408 238 L412 261 Z" fill="#9FC5BD"/>
+  <path d="M400 238 Q396 212 380 200 M400 238 Q404 208 422 194 M400 238 Q400 216 400 188"/>
+  <path d="M380 200 Q372 208 384 214 Q392 208 380 200 Z M422 194 Q430 202 418 210 Q410 202 422 194 Z M400 188 Q392 178 400 170 Q408 178 400 188 Z" fill="#1F3A36"/>
+  <!-- poltrona da direita -->
+  <path d="M708 196 Q708 174 686 174 L672 174 Q650 174 650 196 L650 300 L708 300 Z" fill="#9FC5BD"/>
+  <path d="M708 300 L516 300 Q500 300 500 316 L500 332 L708 332 Z" fill="#9FC5BD"/>
+  <path d="M694 332 L700 392 M516 332 L510 392"/>
+  <!-- pessoa da direita: fala, mão no ar -->
+  <path d="M636 300 L508 300 Q486 300 486 322 L486 384 L502 384 L502 324 Q502 318 508 318 L636 318 Z" fill="#2F6B64"/>
+  <path d="M504 386 L474 386 Q466 386 466 392 L504 392 Z" fill="#1F3A36"/>
+  <path d="M634 302 Q642 224 624 180 Q600 166 574 180 Q556 224 560 302 Z" fill="#FFFFFF"/>
+  <circle cx="600" cy="124" r="33" fill="#FFFFFF"/>
+  <path d="M567 120 Q562 86 598 84 Q636 84 637 120 Q646 140 636 158 Q630 128 616 112 Q598 104 582 112 Q572 122 567 120 Z" fill="#1F3A36"/>
+  <path d="M594 124 Q588 120 582 124 M590 138 Q584 142 578 137"/>
+  <path d="M576 188 Q552 226 532 240 Q524 222 518 204"/>
+  <path d="M518 204 L512 192 M518 204 L524 190 M518 204 L508 202"/>
+</svg>
