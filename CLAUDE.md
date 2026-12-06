@@ -87,6 +87,9 @@ Novembro está em `marketing/Cronograma_Posts_03-11_a_30-11.xlsx`.
 
 - Todo carrossel começa pela skill **ig-carousel** (`.claude/skills/ig-carousel`) para a estrutura e o texto: capa
   curta, uma ideia por slide, chamada única no final.
+- **Ordem de aprovação (Nina, 06/12):** primeiro o conteúdo (o texto slide a slide e a legenda), depois a capa e só então
+  o design dos outros slides. Cada etapa espera a aprovação da Nina; não desenhar o carrossel inteiro antes de o conteúdo e
+  a capa estarem aprovados.
 - O design continua com os geradores do projeto (HTML renderizado em PNG, `instagram/ferramentas/render.mjs`) e o
   Canva, no estilo da marca (`instagram/diretrizes-criativas.md` e `instagram/carrossel.md`).
 - Quando a skill e a marca discordam, vale a marca:
