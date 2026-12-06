@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Carrossel 07/12: Seu sono virou nota no relógio</title>
+<link rel="stylesheet" href="../../marca/base.css">
+<style>
+/* 07/12 · Sono e dados. 6 slides (Nina, 06/12; a pauta tinha 8). Mesmo sistema dos carrosséis de 25/11 e 30/11 (versão
+   aprovada em 23/11): capa com foto de banco e degradê no verde da marca, slides escuros no verde do logo (#2F6B64) com o
+   Tiffany nos destaques, papel nos claros e o fecho em Tiffany.
+   Raleway em tudo; a Instrument Serif só na pergunta "o que importa para você?". Tudo em posição absoluta ou em blocos
+   simples, para o achatar.mjs levar ao Canva. */
+@font-face{font-family:"Instrument Serif";font-style:italic;src:url(../../marca/fontes/instrument-serif-latin-400-italic.woff2)}
+:root{--papel:#FBF8F3;--tinta:#161A19}
+.ed{text-align:left;align-items:stretch;justify-content:flex-start;padding:0;font-variant-numeric:lining-nums}
+.ed.papel{background:var(--papel);color:var(--tinta);--acento:var(--escuro);--ponto:#9FC5BD;--linha:rgba(0,0,0,.14)}
+.ed.verde{background:var(--escuro);color:#fff;--acento:var(--menta);--ponto:#9FC5BD;--linha:rgba(255,255,255,.22)}
+.ed.tiffany{background:#9FC5BD;color:#141B1B;--acento:#24564F;--ponto:#2F6B64;--linha:rgba(20,27,27,.16)}
+.topo{position:absolute;top:52px;left:72px;right:72px;display:flex;justify-content:space-between;font-size:22px;font-weight:500;opacity:.75}
+.m{font-weight:700;letter-spacing:-2.5px;line-height:1.04}
+.s{font-weight:500;letter-spacing:-.3px;line-height:1.32}
+.ed b{font-style:normal}
+.det{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:-1px}
+.ac{color:var(--acento)}
+.kick{font-size:28px;font-weight:700;letter-spacing:3px;text-transform:uppercase;line-height:1.1;color:var(--acento)}
+.bloco{position:absolute;left:72px;right:72px}
+.fonte{position:absolute;left:72px;right:72px;bottom:52px;font-size:20px;opacity:.75;line-height:1.35}
+.regua{border-top:2px solid var(--linha);margin:36px 0}
+.pt{position:absolute;border-radius:50%;background:var(--ponto)}
+/* grade das 9 dimensões */
+.cel{position:absolute;width:290px;height:150px;border-top:2px solid var(--linha)}
+.cel .pt{left:0;top:26px;width:16px;height:16px}
+.cel p{position:absolute;left:0;top:54px;font-size:40px;font-weight:600;letter-spacing:-.6px;line-height:1.12}
+/* lista com marcador */
+.lista{list-style:none;position:relative}
+.lista li{position:relative;padding:30px 0 30px 52px;border-bottom:2px solid var(--linha);font-size:54px;font-weight:500;letter-spacing:-.6px;line-height:1.15}
+.lista li:last-child{border:0}
+.lista li .pt{left:0;top:52px;width:20px;height:20px}
+.logo-c{border-radius:50%}
+.ed.foto{background:#2a3533;color:#fff;--acento:var(--menta);--linha:rgba(255,255,255,.22)}
+.col{position:absolute;top:470px;width:440px}
+.col .kick{margin-bottom:18px}
+.col .lista li{font-size:42px;padding:24px 0 24px 40px}
+.col .lista li .pt{top:44px;width:16px;height:16px}
+.relogio{position:absolute;right:72px;top:150px;width:330px;height:236px;border-radius:30px;background:rgba(255,255,255,.88)}
+.ed.tiffany .lista li{font-size:44px}
+</style>
+<style media="canva">
+body{background:none;margin:0}
+.slide{margin:0}
+</style></head><body>
+
+<!-- 1 · CAPA (foto de banco, Licença Unsplash; a leitura do relógio é de exemplo) -->
+<section class="slide ed foto" id="sn-01">
+  <img src="fotos/capa.jpg" alt="Mulher dormindo de lado, com a mão sob o rosto, num travesseiro claro" style="position:absolute;left:0;top:0;width:1080px;height:1350px">
+  <img src="fotos/degrade.png" alt="" style="position:absolute;left:0;top:0;width:1080px;height:1350px">
+  <div class="topo" style="color:#fff;opacity:.9"><span>fairhealth · Sono e dados</span><span>2026 //</span></div>
+  <div class="relogio"></div>
+  <p class="a" style="position:absolute;left:706px;top:176px;margin:0;font-size:20px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#2F6B64">Sono · ontem</p>
+  <p style="position:absolute;left:706px;top:208px;margin:0;font-size:84px;font-weight:800;letter-spacing:-3px;line-height:1;color:#1F3A36">7h12</p>
+  <p style="position:absolute;left:706px;top:306px;margin:0;font-size:26px;font-weight:600;color:#1F3A36">Nota do sono: <b style="font-style:normal;font-weight:800;color:#2F6B64">78</b></p>
+  <p style="position:absolute;left:706px;top:346px;margin:0;font-size:16px;font-weight:500;color:#4A5553">leitura de exemplo</p>
+  <div class="bloco" style="bottom:130px">
+    <h2 class="m" style="font-size:84px;font-weight:800;letter-spacing:-3px;line-height:1.02">Seu sono virou<br>nota no relógio.</h2>
+    <p class="m ac" style="font-size:54px;letter-spacing:-1.5px;line-height:1.1;margin-top:26px">Por que o cansaço continua?</p>
+  </div>
+</section>
+
+<!-- 2 · PROMESSA + TENDÊNCIA -->
+<section class="slide ed papel" id="sn-02">
+  <div class="topo"><span>fairhealth · Sono e dados</span><span>2026 //</span></div>
+  <div class="bloco" style="top:170px">
+    <p class="kick">A nota do relógio</p>
+    <h2 class="m" style="font-size:84px;margin-top:24px">A nota mostra como<br>você dormiu.<br><span class="ac">Não mostra por quê.</span></h2>
+  </div>
+  <div class="bloco" style="top:720px">
+    <div class="regua" style="margin:0 0 50px"></div>
+    <p class="m" style="font-size:48px;letter-spacing:-1.5px;line-height:1.16">O sleepmaxxing viralizou: aparelhos, suplementos e rotinas de vinte passos atrás da nota perfeita.</p>
+    <p class="s" style="font-size:36px;margin-top:30px">Muita coisa sem comprovação.</p>
+  </div>
+</section>
+
+<!-- 3 · O QUE O RELÓGIO VÊ E O QUE NÃO VÊ (duas colunas) -->
+<section class="slide ed verde" id="sn-03">
+  <div class="topo"><span>fairhealth · Sono e dados</span><span>2026 //</span></div>
+  <div class="bloco" style="top:170px">
+    <h2 class="m" style="font-size:76px">O que o smartwatch vê.<br><span class="ac">E o que ele não vê.</span></h2>
+  </div>
+  <div class="col" style="left:72px">
+    <p class="kick">Vê</p>
+    <ul class="lista">
+      <li><i class="pt"></i>Duração<br>do sono</li>
+      <li><i class="pt"></i>Regularidade</li>
+      <li><i class="pt"></i>Frequência<br>cardíaca</li>
+    </ul>
+  </div>
+  <div class="col" style="left:568px">
+    <p class="kick">Não vê</p>
+    <ul class="lista">
+      <li><i class="pt"></i>O prazo<br>de amanhã</li>
+      <li><i class="pt"></i>O filho pequeno</li>
+      <li><i class="pt"></i>A dor no fim<br>do dia</li>
+      <li><i class="pt"></i>A escala<br>da noite</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 4 · DO QUE O SONO DEPENDE -->
+<section class="slide ed papel" id="sn-04">
+  <div class="topo"><span>fairhealth · Sono e dados</span><span>2026 //</span></div>
+  <div class="bloco" style="top:170px">
+    <p class="kick">Sono reparador</p>
+    <h2 class="m" style="font-size:80px;margin-top:24px">O sono depende da rotina inteira.</h2>
+    <p class="s" style="font-size:42px;margin-top:44px">Horário, luz, cafeína, estresse, dor, turno e a cabeça que não desliga.</p>
+    <p class="m ac" style="font-size:52px;letter-spacing:-1.5px;line-height:1.14;margin-top:44px">Nenhum aparelho resolve isso sozinho.</p>
+  </div>
+  <div class="bloco" style="top:1110px">
+    <div class="regua" style="margin:0 0 30px"></div>
+    <p class="s" style="font-size:34px">Sono reparador é um dos pilares da Medicina do Estilo de Vida.</p>
+  </div>
+</section>
+
+<!-- 5 · ESCRITÓRIO DO CUIDADO (bioimpedância e smartwatch sempre) -->
+<section class="slide ed verde" id="sn-05">
+  <div class="topo"><span>fairhealth · Sono e dados</span><span>2026 //</span></div>
+  <div class="bloco" style="top:170px">
+    <p class="kick">No Escritório do Cuidado</p>
+    <h2 class="m" style="font-size:80px;margin-top:24px">O dado do relógio entra na consulta.</h2>
+    <p class="s" style="font-size:40px;margin-top:44px">O smartwatch e a bioimpedância, olhados com o profissional: como foram as últimas semanas. A causa define quem cuida: médico, psicólogo ou assistente social.</p>
+  </div>
+  <div class="bloco" style="top:1080px">
+    <div class="regua" style="margin:0 0 30px"></div>
+    <p class="s" style="font-size:36px">O RH não vê o sono de ninguém: recebe só indicadores do grupo, <span class="ac">anonimizados</span>.</p>
+  </div>
+</section>
+
+<!-- 6 · PARA LEVAR AO TIME + CHAMADA (salvar, sem "Comente CUIDADO") -->
+<section class="slide ed tiffany" id="sn-06">
+  <div class="topo"><span>fairhealth · Sono e dados</span><span>2026 //</span></div>
+  <div class="bloco" style="top:170px">
+    <p class="kick">Para levar ao time</p>
+    <h2 class="m" style="font-size:72px;margin-top:22px">Antes do próximo aparelho, três perguntas:</h2>
+    <ul class="lista" style="margin-top:40px">
+      <li><i class="pt"></i>O que mudou na minha rotina?</li>
+      <li><i class="pt"></i>O que me acorda ou não me<br>deixa dormir?</li>
+      <li><i class="pt"></i>Com quem posso olhar isso?</li>
+    </ul>
+    <p class="m ac" style="font-size:42px;letter-spacing:-1px;line-height:1.2;margin-top:48px">Salve este post para levar ao seu time.</p>
+  </div>
+  <img class="logo-c" src="../../marca/logo-circulo.png" alt="fairhealth" style="position:absolute;left:72px;bottom:110px;width:100px;box-shadow:0 0 0 5px #fff">
+</section>
+
+</body></html>

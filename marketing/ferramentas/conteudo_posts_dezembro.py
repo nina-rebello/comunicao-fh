@@ -72,31 +72,31 @@ Mande esta imagem para quem cuida das pessoas na sua empresa.
   titulo='Seu sono virou nota no relógio. Por que o cansaço continua?',
   sub='O que o smartwatch mostra, o que ele não mostra e onde o cuidado começa',
   inspiracao='Post "Responsible.fit" (dados de sono sobrepostos à foto de quem dorme) e a pauta sleepmaxxing guardada em carrossel-de-tendencia.md.',
-  cta='Comente CUIDADO (como funciona o Escritório do Cuidado)',
+  status='Arte para aprovação (06/12), 6 slides',
+  arquivos='instagram/posts/sono-nota/ (slides.html, png/sn-01 a sn-06, previa.png, legenda.txt, canva.html, README)',
+  cta='Salve este post para levar ao seu time (sem "Comente CUIDADO", pedido da Nina de 25/11)',
   fonte='Sono reparador como pilar da MEV (Cartilha do Escritório do Cuidado). Sleepmaxxing: tendência citada sem número. Sem dado de cliente.',
   validar='Quais dados o smartwatch de vocês registra (mesma pendência dos posts de wearables). Revisão do Dr. Ronald. Foto da capa (pessoa dormindo, banco) com os dados sobrepostos marcados como exemplo.',
   roteiro=[
-   ('Slide 1 · capa', 'Seu sono virou nota no relógio.\nPor que o cansaço continua?', '', '', 'Dados sobrepostos à foto são de exemplo.'),
-   ('Slide 2 · promessa (funciona sozinho)', 'A nota mostra como você dormiu. Ela não mostra por quê. É aí que o cuidado começa.', '', '', ''),
-   ('Slide 3 · a tendência', 'O sleepmaxxing viralizou: aparelhos, suplementos, rotinas de vinte passos e a busca por uma nota perfeita.\nMuita coisa sem comprovação. E tem gente perdendo o sono por causa da própria nota.', '', '', ''),
-   ('Slide 4 · entrega técnica', 'O sono depende de horário, luz, cafeína, estresse, dor, turno e da cabeça que não desliga.\nNenhum aparelho resolve isso sozinho. Sono reparador é um dos sete pilares da Medicina do Estilo de Vida.', '', '', ''),
-   ('Slide 5 · o que o relógio vê', 'O que o smartwatch vê: duração, regularidade, frequência cardíaca.\nO que ele não vê: o prazo, o filho pequeno, a dor no fim do dia, a escala da noite.', '', '', 'Confirmar os dados que o aparelho registra.'),
-   ('Slide 6 · salvamento', 'Antes do próximo aparelho, três perguntas:\nO que mudou na minha rotina?\nO que me acorda ou não me deixa dormir?\nCom quem posso olhar isso?', '', '', ''),
-   ('Slide 7 · produto', 'No Escritório do Cuidado, o smartwatch e a bioimpedância entram na consulta. "Acho que durmo mal" vira olhar, junto com o profissional, como foram as últimas semanas. E a causa define quem cuida: médico, psicólogo ou assistente social.', '', '', ''),
-   ('Slide 8 · RH + convite', 'O RH não vê o sono de ninguém. Recebe só indicadores do grupo, anonimizados.\nQuer ver como funciona na sua empresa? Comente CUIDADO.', '', '', 'Chamada única.'),
-   (VIS, 'Capa: foto de quem dorme com a leitura do relógio sobreposta (duração, fases do sono, recuperação), em branco fino e transparente, sobre tons escuros e quentes da foto. Atenção: fundo azul escuro só na foto, sem virar cor de destaque. Do slide 2 em diante, fundo creme e Raleway, o Tiffany nos destaques; o slide 5 em duas colunas (vê / não vê).', '', '', ''),
+   ('Slide 1 · capa', 'Seu sono virou nota no relógio.\nPor que o cansaço continua?', '', 'Foto de banco (sono-limpa.jpg) com degradê no verde da marca e um cartão de relógio: 7h12, nota 78, "leitura de exemplo".', ''),
+   ('Slide 2 · promessa', 'A nota mostra como você dormiu. Não mostra por quê.\nO sleepmaxxing viralizou: aparelhos, suplementos e rotinas de vinte passos atrás da nota perfeita. Muita coisa sem comprovação.', '', 'Papel.', ''),
+   ('Slide 3 · vê e não vê', 'O que o smartwatch vê. E o que ele não vê.\nVê: duração do sono · regularidade · frequência cardíaca\nNão vê: o prazo de amanhã · o filho pequeno · a dor no fim do dia · a escala da noite', '', 'Verde, duas colunas.', 'Confirmar os dados que o aparelho registra.'),
+   ('Slide 4 · do que o sono depende', 'O sono depende da rotina inteira.\nHorário, luz, cafeína, estresse, dor, turno e a cabeça que não desliga. Nenhum aparelho resolve isso sozinho.\nSono reparador é um dos pilares da Medicina do Estilo de Vida.', '', 'Papel.', ''),
+   ('Slide 5 · Escritório do Cuidado', 'O dado do relógio entra na consulta.\nO smartwatch e a bioimpedância, olhados com o profissional: como foram as últimas semanas. A causa define quem cuida: médico, psicólogo ou assistente social.\nO RH não vê o sono de ninguém: recebe só indicadores do grupo, anonimizados.', '', 'Verde.', ''),
+   ('Slide 6 · para levar ao time', 'Antes do próximo aparelho, três perguntas: O que mudou na minha rotina? O que me acorda ou não me deixa dormir? Com quem posso olhar isso?\nSalve este post para levar ao seu time.', '', 'Tiffany, logo com anel branco.', 'Chamada única.'),
+   (VIS, '6 slides (Nina, 06/12). Sistema aprovado em 23/11: capa com foto e degradê no verde da marca; verde, papel e fecho em Tiffany; Raleway.', '', '', ''),
   ],
   legenda='''Seu sono virou nota no relógio. Por que o cansaço continua?
 
-A nota mostra como você dormiu. Ela não mostra por quê. Prazo, filho pequeno, dor no fim do dia e a escala da noite não aparecem no aplicativo.
+A nota mostra como você dormiu. Ela não mostra por quê. O prazo de amanhã, o filho pequeno, a dor no fim do dia e a escala da noite não aparecem no aplicativo.
 
-O sleepmaxxing viralizou com aparelhos, suplementos e rotinas de vinte passos. Mas o sono depende de horário, luz, cafeína, estresse e da cabeça que não desliga, e é um dos sete pilares da Medicina do Estilo de Vida.
+O sleepmaxxing viralizou com aparelhos, suplementos e rotinas de vinte passos. Mas o sono depende de horário, luz, cafeína, estresse e da cabeça que não desliga. Sono reparador é um dos pilares da Medicina do Estilo de Vida, e nenhum aparelho resolve isso sozinho.
 
-No Escritório do Cuidado, o dado do smartwatch entra na consulta. Em vez de "acho que durmo mal", a conversa olha com a pessoa como foram as últimas semanas, e a causa define quem cuida: médico, psicólogo ou assistente social. O RH recebe só indicadores do grupo, anonimizados.
+No Escritório do Cuidado, o dado do smartwatch e a bioimpedância entram na consulta. A conversa olha com a pessoa como foram as últimas semanas, e a causa define quem cuida: médico, psicólogo ou assistente social. O RH recebe só indicadores do grupo, anonimizados.
 
-Quer ver como funciona na sua empresa? Comente CUIDADO.
+Salve este post para levar ao seu time.
 
-#fairhealth #saudecorporativa #sono #wearables #medicinadoestilodevida''',
+#fairhealth #saudecorporativa #sono #smartwatch #medicinadoestilodevida''',
   palavras='smartwatch,cansaço,sleepmaxxing'),
 
  dict(id='D04', data=D(9), semana=2, bloco='8 · Sono e dados', eixo='Cultura', fmt=REEL,
