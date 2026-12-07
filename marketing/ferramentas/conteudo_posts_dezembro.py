@@ -70,29 +70,31 @@ Mande esta imagem para quem cuida das pessoas na sua empresa.
 
  dict(id='D03', data=D(7), semana=2, bloco='8 · Sono e dados', eixo='Cultura + Produto', fmt=CARR,
   titulo='Seu sono virou nota no relógio. Por que o cansaço continua?',
-  sub='O que o smartwatch mostra, o que ele não mostra e onde o cuidado começa',
-  inspiracao='Post "Responsible.fit" (dados de sono sobrepostos à foto de quem dorme) e a pauta sleepmaxxing guardada em carrossel-de-tendencia.md.',
-  status='Arte para aprovação (06/12), 6 slides',
-  arquivos='instagram/posts/sono-nota/ (slides.html, png/sn-01 a sn-06, previa.png, legenda.txt, canva.html, README)',
+  sub='O relógio é o ponto de partida; a causa aparece no cuidado',
+  inspiracao='Capa: imagem da Nina no estilo do post "Responsible.fit" (dados de sono sobrepostos a quem dorme). Slides: referência "Therapist templates" (minimalista, creme e Tiffany). Pauta sleepmaxxing em carrossel-de-tendencia.md.',
+  status='Conteúdo v3 e capa aprovados (07/12); slides 2 a 6 em prévia para aprovação',
+  arquivos='instagram/posts/sono-nota/ (slides.html, png/sn-01 a sn-06, previa.png, legenda.txt, README). A imagem da capa fica fora do repositório.',
   cta='Salve este post para levar ao seu time (sem "Comente CUIDADO", pedido da Nina de 25/11)',
-  fonte='Sono reparador como pilar da MEV (Cartilha do Escritório do Cuidado). Sleepmaxxing: tendência citada sem número. Sem dado de cliente.',
-  validar='Quais dados o smartwatch de vocês registra (mesma pendência dos posts de wearables). Revisão do Dr. Ronald. Foto da capa (pessoa dormindo, banco) com os dados sobrepostos marcados como exemplo.',
+  fonte='Chinoy et al., Sleep, 2021 (aparelhos x polissonografia); AASM e Sleep Research Society, 2015 (7 horas ou mais); American College of Physicians, 2016 (terapia cognitivo-comportamental para insônia crônica); RAND, 2016 (só na legenda). Sem dado de cliente.',
+  validar='Revisão do Dr. Ronald (o post cita estudos médicos). Quais dados o smartwatch de vocês registra. Direitos da imagem da capa (da Nina).',
   roteiro=[
-   ('Slide 1 · capa', 'Seu sono virou nota no relógio.\nPor que o cansaço continua?', '', 'Foto de banco (sono-limpa.jpg) com degradê no verde da marca e um cartão de relógio: 7h12, nota 78, "leitura de exemplo".', ''),
-   ('Slide 2 · promessa', 'A nota mostra como você dormiu. Não mostra por quê.\nO sleepmaxxing viralizou: aparelhos, suplementos e rotinas de vinte passos atrás da nota perfeita. Muita coisa sem comprovação.', '', 'Papel.', ''),
-   ('Slide 3 · vê e não vê', 'O que o smartwatch vê. E o que ele não vê.\nVê: duração do sono · regularidade · frequência cardíaca\nNão vê: o prazo de amanhã · o filho pequeno · a dor no fim do dia · a escala da noite', '', 'Verde, duas colunas.', 'Confirmar os dados que o aparelho registra.'),
-   ('Slide 4 · do que o sono depende', 'O sono depende da rotina inteira.\nHorário, luz, cafeína, estresse, dor, turno e a cabeça que não desliga. Nenhum aparelho resolve isso sozinho.\nSono reparador é um dos pilares da Medicina do Estilo de Vida.', '', 'Papel.', ''),
-   ('Slide 5 · Escritório do Cuidado', 'O dado do relógio entra na consulta.\nO smartwatch e a bioimpedância, olhados com o profissional: como foram as últimas semanas. A causa define quem cuida: médico, psicólogo ou assistente social.\nO RH não vê o sono de ninguém: recebe só indicadores do grupo, anonimizados.', '', 'Verde.', ''),
-   ('Slide 6 · para levar ao time', 'Antes do próximo aparelho, três perguntas: O que mudou na minha rotina? O que me acorda ou não me deixa dormir? Com quem posso olhar isso?\nSalve este post para levar ao seu time.', '', 'Tiffany, logo com anel branco.', 'Chamada única.'),
-   (VIS, '6 slides (Nina, 06/12). Sistema aprovado em 23/11: capa com foto e degradê no verde da marca; verde, papel e fecho em Tiffany; Raleway.', '', '', ''),
+   ('Slide 1 · capa', 'Seu sono virou nota no relógio.\nPor que o cansaço continua?', '', 'Imagem da Nina (mulher dormindo, dados do sono na parede, sem o "ESTÁGIOS DO SONO" repetido e sem o "2,430 CAL"), sombra embaixo, título só em Raleway branco.', ''),
+   ('Slide 2', 'A nota mostra como você dormiu. Não mostra por quê.\nO sleepmaxxing viralizou: suplementos e rotinas de vinte passos atrás da nota perfeita. Muita coisa sem comprovação.', '', 'Creme, só texto.', ''),
+   ('Slide 3', 'O relógio é um bom ponto de partida.\nComparados ao exame de laboratório (a polissonografia), os aparelhos acertam bem quando a pessoa está dormindo e quando está acordada.\nFonte: Chinoy et al., Sleep, 2021.', '', 'Tiffany, com a foto da smartband e a tela do sono (8h12, nota 86).', ''),
+   ('Slide 4', 'Mas o número sozinho não mostra a causa.\nHorário · luz · cafeína · estresse · dor · turno · a cabeça que não desliga\nO dado mostra o padrão. A causa aparece na conversa.', '', 'Creme, lista em duas colunas.', ''),
+   ('Slide 5', 'A resposta está na rotina e no cuidado.\n7h: adultos precisam de 7 horas ou mais por noite, com regularidade.\n1º: para a insônia crônica, o primeiro tratamento recomendado é a terapia cognitivo-comportamental.\nFontes: AASM e Sleep Research Society, 2015; American College of Physicians, 2016.', '', 'Tiffany, dois números grandes.', ''),
+   ('Slide 6', 'No Escritório do Cuidado, o dado e o cuidado andam juntos.\nO smartwatch acompanha a rotina entre as consultas e a bioimpedância entra no atendimento. A causa define quem cuida: médico, psicólogo ou assistente social. O RH recebe só indicadores do grupo, anonimizados.\nSalve este post para levar ao seu time.', '', 'Creme, foto da sala do Escritório do Cuidado e o logo.', 'Chamada única.'),
+   (VIS, '6 slides (Nina, 06/12). Minimalista (referência "Therapist templates"), intercalando creme e Tiffany, com imagens reais; só Raleway, em dois pesos; o verde da marca só nos detalhes.', '', '', ''),
   ],
   legenda='''Seu sono virou nota no relógio. Por que o cansaço continua?
 
-A nota mostra como você dormiu. Ela não mostra por quê. O prazo de amanhã, o filho pequeno, a dor no fim do dia e a escala da noite não aparecem no aplicativo.
+A nota mostra como você dormiu. Ela não mostra por quê. E o sleepmaxxing virou moda, com suplementos e rotinas de vinte passos atrás da nota perfeita, muita coisa sem comprovação.
 
-O sleepmaxxing viralizou com aparelhos, suplementos e rotinas de vinte passos. Mas o sono depende de horário, luz, cafeína, estresse e da cabeça que não desliga. Sono reparador é um dos pilares da Medicina do Estilo de Vida, e nenhum aparelho resolve isso sozinho.
+O dado do relógio é um bom ponto de partida. Comparados ao exame de laboratório, os aparelhos acertam bem quando a pessoa está dormindo e quando está acordada (Sleep, 2021). O que o número sozinho não diz é a causa: horário, luz, cafeína, estresse, dor, turno ou a cabeça que não desliga.
 
-No Escritório do Cuidado, o dado do smartwatch e a bioimpedância entram na consulta. A conversa olha com a pessoa como foram as últimas semanas, e a causa define quem cuida: médico, psicólogo ou assistente social. O RH recebe só indicadores do grupo, anonimizados.
+A ciência aponta para a rotina e para o cuidado. Adultos precisam de 7 horas ou mais por noite, com regularidade (AASM e SRS, 2015). Para a insônia crônica, o primeiro tratamento recomendado é a terapia cognitivo-comportamental (American College of Physicians, 2016). Para a empresa, o custo aparece na produtividade: nos Estados Unidos, o sono insuficiente custa até US$ 411 bilhões por ano (RAND, 2016).
+
+No Escritório do Cuidado, o dado e o cuidado andam juntos. O smartwatch acompanha a rotina entre as consultas, a bioimpedância entra no atendimento, e a causa define quem cuida: médico, psicólogo ou assistente social. O RH recebe só indicadores do grupo, anonimizados.
 
 Salve este post para levar ao seu time.
 
@@ -361,7 +363,7 @@ POSTS.sort(key=lambda p: p['data'])
 PENDENCIAS = [
  ('S01', 'Resolvida em 01/12 (Nina): autorizações de BH Ao Vivo, Mirix, Fernando e Dr. Ronald; CRM do Dr. Ronald na tela: CRM 87401. Reel editado (prévia v01).', 'Nina', 'Resolvida'),
  ('D02, D11', 'Fotos de banco com licença comercial (aérea de duas pessoas em poltronas; perfil olhando para o céu).', 'Nina', 'Aberta'),
- ('D03, D05', 'Quais dados o smartwatch e a bioimpedância registram. Foto da capa do sono, com dados de exemplo marcados.', 'Dr. Ronald e fairdata', 'Aberta'),
+ ('D03, D05', 'Quais dados o smartwatch e a bioimpedância registram. Direitos da imagem da capa do sono (da Nina). Revisão do Dr. Ronald no D03 (cita estudos).', 'Dr. Ronald e fairdata', 'Aberta'),
  ('D04, D10', 'Vídeos da Marília: data de gravação, nome e CRM dela na tela (CFM). Revisão do roteiro do sono pelo Dr. Ronald.', 'Dra. Marília, Dr. Ronald e Nina', 'Aberta'),
  ('D06', 'Conferir o texto da OMS (CID-11) sobre burnout e a redação sobre a NR-01. Revisão médica ou da psicóloga.', 'Comunicação e Dr. Ronald', 'Aberta'),
  ('D07', 'Percentuais e fonte dos fatores da felicidade (candidata: Mapa da Felicidade Real, já usado em 25/11).', 'Comunicação', 'Aberta'),

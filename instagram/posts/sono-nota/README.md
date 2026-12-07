@@ -13,28 +13,29 @@ está. Título só em Raleway, branco, sobre uma sombra discreta embaixo: "Seu s
 "Por que o cansaço continua?" (500). A Nina pediu no máximo duas fontes e um visual mais sóbrio que a 1ª versão
 (Raleway + Instrument Serif em Tiffany + "78 nota do sono" + selo no topo). A imagem e a capa montada ficam fora do
 repositório (público), como as fotos do Pinterest da Geração Z: vão para o Canva por upload.
-A capa com a smartband real (`capa-minimal.html`, `fotos/smartband-sono.png`) ficou de reserva. O `slides.html` abaixo é a v1 (antes da ordem nova) e vai ser refeito depois
-da capa aprovada.
+A capa com a smartband real (`capa-minimal.html`) ficou de reserva.
 
-Cronograma: `D03` em `marketing/ferramentas/conteudo_posts_dezembro.py`. A pauta tinha 8 slides; a Nina pediu 6 (06/12).
+**Slides 2 a 6 (07/12, prévia para aprovação):** `slides.html` refeito no estilo minimalista da referência "Therapist
+templates", intercalando creme e Tiffany (2 creme, 3 Tiffany, 4 creme, 5 Tiffany, 6 creme), com imagens reais: a smartband
+com a tela do sono (`fotos/smartband-sono.png`, agora 8h12 e nota 86, como a capa) e a sala do Escritório do Cuidado
+(`instagram/marca/espaco/sala-atendimento-e-espera.jpg`). Só Raleway, em dois pesos; o verde da marca só nos detalhes.
+No `slides.html`, o slide 1 tem um quadro no lugar da imagem da Nina (fora do repositório); a prévia enviada à Nina usou a
+capa real. `legenda.txt` é a v3 (ig-caption 3/3 com "smartwatch, cansaço, sleepmaxxing"; ig-human 55, REVIEW pelo VOICE,
+heurística do inglês). Cronograma: `D03` em `marketing/ferramentas/conteudo_posts_dezembro.py`.
 
-- `slides.html` → `png/sn-01` a `sn-06`, `previa.png`. Sistema aprovado em 23/11 (capa com foto e degradê no verde da marca,
-  verde, papel e o fecho em Tiffany; Raleway).
-- Capa: `instagram/marca/fotos-banco/sono-limpa.jpg` (Licença Unsplash, a cópia com a estampa do lençol retocada), recortada
-  por `gerar.py` (`fotos/capa.jpg`) com o degradê em PNG (`fotos/degrade.png`). A leitura do relógio (7h12, nota 78) é de
-  exemplo e diz isso na arte.
-- Slides: 1 capa; 2 a nota não mostra por quê + sleepmaxxing; 3 o que o smartwatch vê e não vê (duas colunas); 4 o sono depende
-  da rotina inteira (pilar da MEV); 5 no Escritório do Cuidado o smartwatch e a bioimpedância entram na consulta, e o RH só
-  recebe indicadores do grupo; 6 três perguntas para levar ao time e a chamada "Salve este post para levar ao seu time".
+- Slides: 1 capa; 2 a nota não mostra por quê e o sleepmaxxing; 3 o relógio é um bom ponto de partida (Chinoy et al.,
+  Sleep, 2021); 4 o número sozinho não mostra a causa (horário, luz, cafeína, estresse, dor, turno, a cabeça que não
+  desliga); 5 a resposta está na rotina e no cuidado (7 h ou mais, AASM e SRS, 2015; terapia cognitivo-comportamental para
+  a insônia crônica, ACP, 2016); 6 no Escritório do Cuidado, smartwatch e bioimpedância, quem cuida, o RH só com
+  indicadores do grupo, e a chamada "Salve este post para levar ao seu time".
 - Sem "Comente CUIDADO" (pedido da Nina, 25/11): a chamada é salvar.
-- `canva-src.html` e `canva.html`: versão achatada para o Canva, ainda não importada.
-- `legenda.txt`: ig-caption (`caption.py` com "smartwatch, cansaço, sleepmaxxing": 3/3) e ig-human (49, REVIEW pelo VOICE,
-  heurística do inglês, como nos outros).
+- Canva: só depois da aprovação dos slides (a capa vai por upload). `canva-src.html` e `canva.html` ainda são da v1.
 
 ## Pendências
 
-- Quais dados o smartwatch de vocês registra (slide 3 ficou só com duração, regularidade e frequência cardíaca).
-- Revisão do Dr. Ronald.
+- Revisão do Dr. Ronald (o post cita estudos médicos).
+- Quais dados o smartwatch de vocês registra.
+- Direitos da imagem da capa (da Nina).
 
-Texto alternativo da capa: "Mulher dormindo de lado num travesseiro claro, com um cartão de relógio inteligente mostrando
-7h12 de sono e nota 78 (leitura de exemplo). Título: Seu sono virou nota no relógio. Por que o cansaço continua?"
+Texto alternativo da capa: "Mulher dormindo de lado sob um edredom claro; na parede, dados do sono: 8h12m, estágios do sono
+e recuperação 86. Título: Seu sono virou nota no relógio. Por que o cansaço continua?"
