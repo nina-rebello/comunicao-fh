@@ -1,0 +1,13 @@
+{
+ "sn-01": [{"sel": ".vaga", "src": "fotos-canva/vaga-sn-01.png", "alt": "FOTO capa: a imagem da Nina no tom Tiffany, por upload", "z": 0}],
+ "sn-02": [{"sel": "img.fundo", "src": "fotos/fundo-capa.jpg", "alt": "", "z": 0},
+           {"sel": "img.sombra-card", "src": "fotos/sombra-card-936x440.png", "alt": "", "z": 1}],
+ "sn-03": [{"sel": "img.fundo", "src": "fotos/fundo-tiffany.jpg", "alt": "", "z": 0}],
+ "sn-04": [{"sel": "img.fundo", "src": "fotos/fundo-papel.jpg", "alt": "", "z": 0}],
+ "sn-05": [{"sel": "img.fundo", "src": "fotos/fundo-tiffany.jpg", "alt": "", "z": 0},
+           {"sel": "img[src='fotos/sombra-card-936x320.png']", "src": "fotos/sombra-card-936x320.png", "alt": "", "z": 1},
+           {"sel": "img[src='fotos/sombra-card-936x372.png']", "src": "fotos/sombra-card-936x372.png", "alt": "", "z": 1}],
+ "sn-06": [{"sel": "img.fundo", "src": "fotos/fundo-fim.jpg", "alt": "", "z": 0},
+           {"sel": "img[src='fotos/sn-06-foto.jpg']", "src": "fotos/sn-06-foto.jpg", "alt": "Escritório do Cuidado: mesa de atendimento e sala de espera", "z": 0.3},
+           {"sel": "img[src='fotos/sombra-topo.png']", "src": "fotos/sombra-topo.png", "alt": "", "z": 0.4}]
+}

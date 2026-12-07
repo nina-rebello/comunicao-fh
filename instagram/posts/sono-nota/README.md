@@ -39,7 +39,17 @@ capa real. `legenda.txt`: ig-caption 3/3 com "smartwatch, cansaço, sleepmaxxing
   cognitivo-comportamental para a insônia crônica, ACP, 2016); 6 no Escritório do Cuidado (foto), smartwatch,
   bioimpedância, quem cuida, o RH só com indicadores do grupo, a chamada "Salve este post para levar ao seu time" e o selo.
 - Sem "Comente CUIDADO" (pedido da Nina, 25/11): a chamada é salvar.
-- Canva: só depois da aprovação dos slides (a capa vai por upload). `canva-src.html` e `canva.html` ainda são da v1.
+- **Capa no tom Tiffany (07/12, aprovada):** a imagem da Nina passou por uma correção de cor (no rascunho, fora do
+  repositório): só os tons frios (parede, edredom, travesseiro, barras da tela) vão para a paleta da marca pela luminância
+  (#1F3A36, #2F6B64, #6FA79E, #9FC5BD, #E4F2EF, com 60% da cor), a pele e o cabelo ficam, e a foto clareia (gama 0,62).
+  A sombra do título passou para o verde-escuro #1F3A36 (`fotos/sombra-capa.png`).
+- **Canva (07/12):** `canva-src.html` (achatado com `instagram/ferramentas/achatar.mjs` e `canva-vagas.json`) e
+  `canva.html` (autocontido). As sombras dos cartões e a seta viraram PNG (`gerar.py`), os rótulos estão em caixa-alta no
+  próprio texto e o fundo de cada slide vai como imagem no fundo. O slide 1 vai com um quadro liso
+  (`fotos-canva/vaga-sn-01.png`); a imagem da capa sobe para o Canva por upload privado e entra no lugar dele.
+  Para regerar: `python3 instagram/posts/sono-nota/gerar.py`, `render.mjs`, depois
+  `node instagram/ferramentas/achatar.mjs instagram/posts/sono-nota/slides.html instagram/posts/sono-nota/canva-src.html instagram/posts/sono-nota/canva-vagas.json`
+  e `node instagram/ferramentas/canva.mjs instagram/posts/sono-nota/canva-src.html instagram/posts/sono-nota/canva.html`.
 
 ## Pendências
 

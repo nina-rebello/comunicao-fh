@@ -60,6 +60,47 @@ def degrade(w, h, paradas, cor, nome):
     im.save(FOTOS / nome, optimize=True)
 
 
+def sombra_cartao(w, h):
+    """Sombra do cartão em PNG, como o box-shadow 0 24px 44px -28px rgba(20,27,27,.4) (o Canva ignora box-shadow).
+    A imagem tem 80 px de folga em volta do cartão."""
+    from PIL import ImageDraw, ImageFilter
+    f = 2
+    im = Image.new('L', ((w + 160) * f, (h + 160) * f), 0)
+    ImageDraw.Draw(im).rounded_rectangle([(80 + 28) * f, (80 + 28 + 24) * f, (80 + w - 28) * f, (80 + h - 28 + 24) * f],
+                                         radius=26 * f, fill=round(.4 * 255))
+    im = im.filter(ImageFilter.GaussianBlur(22 * f))
+    out = Image.new('RGBA', im.size, (20, 27, 27, 0))
+    out.putalpha(im)
+    out.save(FOTOS / f'sombra-card-{w}x{h}.png', optimize=True)
+
+
+def seta():
+    """A seta à mão do slide 4 (curva e ponta), em PNG 2x, no verde-escuro do texto."""
+    from PIL import ImageDraw
+    f = 8
+    im = Image.new('RGBA', (90 * f, 130 * f), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    p0, p1, p2, p3 = (34, 4), (14, 44), (22, 84), (56, 116)
+    pts = []
+    for i in range(61):
+        t = i / 60
+        x = (1 - t) ** 3 * p0[0] + 3 * (1 - t) ** 2 * t * p1[0] + 3 * (1 - t) * t ** 2 * p2[0] + t ** 3 * p3[0]
+        y = (1 - t) ** 3 * p0[1] + 3 * (1 - t) ** 2 * t * p1[1] + 3 * (1 - t) * t ** 2 * p2[1] + t ** 3 * p3[1]
+        pts.append((x * f, y * f))
+    cor, lw = (31, 58, 54, 255), round(2.6 * f)
+    d.line(pts, fill=cor, width=lw, joint='curve')
+    d.line([(34 * f, 116 * f), (58 * f, 118 * f), (56 * f, 94 * f)], fill=cor, width=lw, joint='curve')
+    for x, y in (pts[0], pts[-1], (34 * f, 116 * f), (56 * f, 94 * f), (58 * f, 118 * f)):
+        d.ellipse([x - lw / 2, y - lw / 2, x + lw / 2, y + lw / 2], fill=cor)
+    im.resize((180, 260), Image.LANCZOS).save(FOTOS / 'seta.png', optimize=True)
+
+
+def vaga_capa():
+    """Quadro liso no lugar da imagem da capa (a imagem é da Nina e entra no Canva por upload privado)."""
+    (AQUI / 'fotos-canva').mkdir(exist_ok=True)
+    Image.new('RGB', (270, 338), (43, 58, 70)).save(AQUI / 'fotos-canva' / 'vaga-sn-01.png', optimize=True)
+
+
 def marcas(nome, seed=11):
     html_p = AQUI / nome
     html = html_p.read_text(encoding='utf-8')
@@ -78,7 +119,12 @@ def marcas(nome, seed=11):
 if __name__ == '__main__':
     fundos()
     recorte_foto(RAIZ / 'instagram/marca/espaco/sala-atendimento-e-espera.jpg', 'sn-06-foto.jpg', 1080, 440, .5, .55)
-    degrade(216, 270, [(0, 0), (.58, 0), (.78, .55), (1, .78)], (10, 18, 20), 'sombra-capa.png')
+    # sombra da capa no verde-escuro da marca (a imagem da capa foi passada para o tom Tiffany, 07/12)
+    degrade(216, 270, [(0, 0), (.56, 0), (.78, .6), (1, .85)], (31, 58, 54), 'sombra-capa.png')
+    for w, h in ((936, 440), (936, 320), (936, 372)):
+        sombra_cartao(w, h)
+    seta()
+    vaga_capa()
     degrade(216, 34, [(0, .45), (1, 0)], (12, 17, 16), 'sombra-topo.png')
     marcas('slides.html')
     print('ok')
