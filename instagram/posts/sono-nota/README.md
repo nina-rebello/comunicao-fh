@@ -3,8 +3,10 @@
 **07/12, em andamento (ordem nova: conteúdo, capa, resto).** Conteúdo v3 aprovado pela Nina: storytelling em 6 slides, com o
 relógio como ponto de partida (o smartwatch é produto nosso: nada de "o aparelho erra") e estudos citados (Chinoy et al.,
 Sleep, 2021; AASM e SRS, 2015; American College of Physicians, 2016; RAND, 2016 só na legenda). Capa no estilo minimalista
-da referência "Therapist templates": `capa-minimal.html` (duas opções de fundo, Tiffany e creme), com o nosso smartwatch em
-traço (`relogio.svg` → `fotos/relogio.png`). O `slides.html` abaixo é a v1 (antes da ordem nova) e vai ser refeito depois
+da referência "Therapist templates": `capa-minimal.html`. A Nina pediu imagens reais e os slides intercalando Tiffany e
+creme (07/12): a capa (Tiffany) usa a foto da smartband (`instagram/marca/objetos/smartband.png`) com a tela trocada por
+uma tela de sono de exemplo e sem o nome da marca (`fotos/smartband-sono.png`, montada com `band2.html` no rascunho: tela
+em perspectiva por homografia). O smartwatch em traço (`relogio.svg`) ficou de reserva. O `slides.html` abaixo é a v1 (antes da ordem nova) e vai ser refeito depois
 da capa aprovada.
 
 Cronograma: `D03` em `marketing/ferramentas/conteudo_posts_dezembro.py`. A pauta tinha 8 slides; a Nina pediu 6 (06/12).
