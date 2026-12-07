@@ -15,19 +15,29 @@ está. Título só em Raleway, branco, sobre uma sombra discreta embaixo: "Seu s
 repositório (público), como as fotos do Pinterest da Geração Z: vão para o Canva por upload.
 A capa com a smartband real (`capa-minimal.html`) ficou de reserva.
 
-**Slides 2 a 6 (07/12, prévia para aprovação):** `slides.html` refeito no estilo minimalista da referência "Therapist
-templates", intercalando creme e Tiffany (2 creme, 3 Tiffany, 4 creme, 5 Tiffany, 6 creme), com imagens reais: a smartband
-com a tela do sono (`fotos/smartband-sono.png`, agora 8h12 e nota 86, como a capa) e a sala do Escritório do Cuidado
-(`instagram/marca/espaco/sala-atendimento-e-espera.jpg`). Só Raleway, em dois pesos; o verde da marca só nos detalhes.
-No `slides.html`, o slide 1 tem um quadro no lugar da imagem da Nina (fora do repositório); a prévia enviada à Nina usou a
-capa real. `legenda.txt` é a v3 (ig-caption 3/3 com "smartwatch, cansaço, sleepmaxxing"; ig-human 55, REVIEW pelo VOICE,
-heurística do inglês). Cronograma: `D03` em `marketing/ferramentas/conteudo_posts_dezembro.py`.
+**Slides 2 a 6, v3 (07/12, prévia para aprovação):** a Nina pediu para manter o padrão dos posts passados. O `slides.html`
+segue o carrossel de 18/11 (`nr01-afastamentos`): @fairhealth.br no alto, rótulos em caixa-alta, títulos em Raleway 800 no
+verde-escuro, marca-texto com textura nas frases-chave (Tiffany no creme, branco no Tiffany), cartões claros com sombra,
+etiquetas, seta à mão, fundos com granulado (copiados de 18/11) intercalando creme e Tiffany, a foto da sala no alto do
+slide 6 e o selo da marca no fim. Imagens reais: a smartband com a tela do sono (`fotos/smartband-sono.png`, 8h12 e nota 86,
+como a capa) e a sala do Escritório do Cuidado (`fotos/sn-06-foto.jpg`, de `instagram/marca/espaco/`). Só Raleway.
+`gerar.py` refaz fundos, foto, degradês em PNG e marca-textos. A v2 minimalista (sem textura) fica no histórico do git.
 
-- Slides: 1 capa; 2 a nota não mostra por quê e o sleepmaxxing; 3 o relógio é um bom ponto de partida (Chinoy et al.,
-  Sleep, 2021); 4 o número sozinho não mostra a causa (horário, luz, cafeína, estresse, dor, turno, a cabeça que não
-  desliga); 5 a resposta está na rotina e no cuidado (7 h ou mais, AASM e SRS, 2015; terapia cognitivo-comportamental para
-  a insônia crônica, ACP, 2016); 6 no Escritório do Cuidado, smartwatch e bioimpedância, quem cuida, o RH só com
-  indicadores do grupo, e a chamada "Salve este post para levar ao seu time".
+**Slide 3 reescrito (07/12):** a fairhealth não faz nem pede polissonografia (Nina), e o estudo citado (Chinoy et al.,
+Sleep, 2021) mostra que os aparelhos acertam bem o sono (sensibilidade de 0,93 ou mais) e menos a vigília (especificidade
+de 0,18 a 0,54); a maioria foi igual ou melhor que a actigrafia. Texto novo: "Num estudo com sete modelos, a maioria dos
+aparelhos de pulso reconheceu o sono tão bem quanto o equipamento usado em pesquisas. Noite após noite, o padrão aparece."
+A legenda mudou no mesmo trecho.
+
+No `slides.html`, o slide 1 tem um quadro no lugar da imagem da Nina (fora do repositório); a prévia enviada à Nina usou a
+capa real. `legenda.txt`: ig-caption 3/3 com "smartwatch, cansaço, sleepmaxxing"; ig-human 55, REVIEW pelo VOICE
+(heurística do inglês). Cronograma: `D03` em `marketing/ferramentas/conteudo_posts_dezembro.py`.
+
+- Slides: 1 capa; 2 a nota não mostra por quê e o sleepmaxxing (cartão); 3 o relógio é um bom ponto de partida (smartband;
+  Chinoy et al., 2021); 4 o número sozinho não mostra a causa (etiquetas: horário, luz, cafeína, estresse, dor, turno, a
+  cabeça que não desliga); 5 a resposta está na rotina e no cuidado (cartões 7h, AASM e SRS, 2015, e 1º, terapia
+  cognitivo-comportamental para a insônia crônica, ACP, 2016); 6 no Escritório do Cuidado (foto), smartwatch,
+  bioimpedância, quem cuida, o RH só com indicadores do grupo, a chamada "Salve este post para levar ao seu time" e o selo.
 - Sem "Comente CUIDADO" (pedido da Nina, 25/11): a chamada é salvar.
 - Canva: só depois da aprovação dos slides (a capa vai por upload). `canva-src.html` e `canva.html` ainda são da v1.
 

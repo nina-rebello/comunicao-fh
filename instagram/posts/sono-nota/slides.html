@@ -2,99 +2,150 @@
 <html lang="pt-BR"><head><meta charset="utf-8"><title>Carrossel 07/12: Seu sono virou nota no relógio</title>
 <link rel="stylesheet" href="../../marca/base.css">
 <style>
-/* 07/12 · Sono e dados, v2 (conteúdo v3 aprovado; capa com a imagem da Nina). Estilo minimalista da referência
-   "Therapist templates", como a Nina pediu (07/12): muito respiro, uma ideia por slide, intercalando creme e Tiffany,
-   com imagens reais (a smartband com a tela do sono e a sala do Escritório do Cuidado).
-   Só Raleway, em dois pesos (700 nos títulos, 500 no texto): a Nina pediu no máximo duas fontes e um visual sóbrio.
-   O verde da marca (#2F6B64) só nos detalhes. Tudo em posição absoluta, para o achatar.mjs levar ao Canva. */
-:root{--creme:#FBF8F3;--tinta:#161A19;--tif:#9FC5BD;--verde:#2F6B64}
-.ed{text-align:left;align-items:stretch;justify-content:flex-start;padding:0;font-variant-numeric:lining-nums}
-.ed.creme{background:var(--creme);color:var(--tinta);--acento:var(--verde);--ponto:var(--tif);--linha:rgba(22,26,25,.14)}
-.ed.tiffany{background:var(--tif);color:#141B1B;--acento:#1F3A36;--ponto:#2F6B64;--linha:rgba(20,27,27,.2)}
-.ed.foto{background:#1E2A33;color:#fff}
+/* 07/12 · Sono e dados, v3 (07/12). Conteúdo v3 aprovado, com o slide 3 reescrito: a fairhealth não faz nem pede
+   polissonografia, e o estudo (Chinoy et al., 2021) mostra que os aparelhos reconhecem bem o sono, não a vigília.
+   Visual no padrão do carrossel de 18/11 (nr01-afastamentos), a pedido da Nina ("veja posts passados para manter o
+   padrão"): @fairhealth.br no alto, rótulos em caixa-alta, títulos em Raleway 800 no verde-escuro, marca-texto com
+   textura nas frases-chave (Tiffany no creme, branco no Tiffany), cartões claros com sombra, fundos com granulado
+   intercalando creme e Tiffany e o selo da marca no fim. Imagens reais: a smartband com a tela do sono e a sala do
+   Escritório do Cuidado. Só Raleway. Fundos, foto e marca-textos: gerar.py. Tudo em posição fixa, para o Canva. */
+:root{--agua:#9FC5BD;--texto:#1F3A36}
+.ed{padding:0;text-align:left;align-items:stretch;justify-content:flex-start;background:#EDECE5;color:var(--texto);font-variant-numeric:lining-nums}
 .ed b{font-style:normal}
-.a{position:absolute;margin:0}
-.topo{position:absolute;left:80px;top:58px;margin:0;font-size:22px;font-weight:600;letter-spacing:.3px;opacity:.6}
-.t{font-weight:700;letter-spacing:-2.6px;line-height:1.06}
-.x{font-weight:500;letter-spacing:-.3px;line-height:1.36}
-.ac{color:var(--acento)}
-.regua{position:absolute;left:80px;width:920px;height:2px;background:var(--linha)}
-.fonte{position:absolute;left:80px;bottom:58px;margin:0;font-size:20px;font-weight:500;line-height:1.35;opacity:.72}
-.pt{position:absolute;width:16px;height:16px;border-radius:50%;background:var(--ponto)}
-.big{font-weight:700;letter-spacing:-8px;line-height:1;color:var(--acento)}
+.abs{position:absolute;margin:0}
+.fundo{position:absolute;left:0;top:0;width:1080px;height:1350px}
+.topo{position:absolute;top:56px;left:72px;margin:0;font-size:22px;font-weight:600;letter-spacing:2px;text-transform:uppercase;opacity:.7;z-index:3}
+.topo.claro{color:#fff;opacity:.95}
+.rotulo{position:absolute;margin:0;font-size:24px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:var(--escuro)}
+.tif .rotulo{color:var(--texto)}
+.tit{position:absolute;margin:0;font-weight:800;letter-spacing:-2.5px;line-height:1.02;color:var(--texto);white-space:nowrap}
+.mk{position:absolute;margin:0;font-weight:800;letter-spacing:-2.5px;line-height:1.08;white-space:nowrap;color:var(--texto);z-index:2}
+.tx{position:absolute;z-index:1}
+.txt{position:absolute;margin:0;font-size:32px;line-height:1.38;font-weight:500;color:var(--texto)}
+.txt b{font-weight:800;color:var(--escuro)}
+.tif .txt b{color:var(--texto)}
+.fonte{position:absolute;margin:0;font-size:19px;font-weight:500;line-height:1.35;color:var(--texto);opacity:.65}
+.card{position:absolute;background:#FFFEFB;border-radius:26px;box-shadow:0 24px 44px -28px rgba(20,27,27,.4)}
+.fio{position:absolute;height:2px;background:rgba(20,27,27,.12)}
+.big{position:absolute;margin:0;font-weight:800;letter-spacing:-8px;line-height:1;color:var(--escuro)}
+.dot{position:absolute;width:18px;height:18px;border-radius:50%;background:var(--agua)}
+.chips{position:absolute;left:72px;width:940px;display:flex;flex-wrap:wrap;gap:18px 16px}
+.chip{display:block;background:#fff;border-radius:44px;padding:20px 38px;font-size:44px;font-weight:700;letter-spacing:-.6px;line-height:1.1;color:var(--texto);box-shadow:0 14px 30px -22px rgba(20,27,27,.45)}
+.chip.forte{background:var(--escuro);color:#fff}
+.mao{position:absolute}
+.mao svg{display:block}
+.selo{position:absolute;width:400px;height:58px;font-size:30px;font-weight:700;line-height:58px;white-space:nowrap;color:var(--texto)}
+.selo .anel{position:absolute;left:-5px;top:-5px;width:68px;height:68px;border-radius:50%;background:#fff}
+.selo img{position:absolute;left:0;top:0;width:58px;height:58px;border-radius:50%}
+.selo span{position:absolute;left:74px;top:0}
 .vaga{position:absolute;left:0;top:0;width:1080px;height:1350px;background:#2B3A46}
-.vaga span{position:absolute;left:80px;right:80px;top:560px;font-size:26px;font-weight:600;line-height:1.4;opacity:.75}
-.sombra{position:absolute;left:0;top:0;width:1080px;height:1350px;background:linear-gradient(rgba(10,18,20,0) 58%,rgba(10,18,20,.55) 78%,rgba(10,18,20,.78))}
+.vaga span{position:absolute;left:80px;right:80px;top:560px;font-size:26px;font-weight:600;line-height:1.4;color:#fff;opacity:.75}
 </style>
 <style media="canva">
 body{background:none;margin:0}
 .slide{margin:0}
 </style></head><body>
 
-<!-- 1 · CAPA (a imagem é da Nina e fica fora do repositório público: no Canva entra por upload no lugar do quadro;
-     o "ESTÁGIOS DO SONO" repetido e o "2,430 CAL" foram retirados da imagem) -->
-<section class="slide ed foto" id="sn-01">
+<!-- 1 · CAPA (aprovada em 07/12). A imagem é da Nina e fica fora do repositório público: no Canva entra por upload no
+     lugar do quadro. Na imagem saíram o "ESTÁGIOS DO SONO" repetido e o "2,430 CAL". Título só em Raleway. -->
+<section class="slide ed" id="sn-01">
   <div class="vaga"><span>FOTO: a imagem da Nina (mulher dormindo, com os dados do sono na parede), recortada em 1080 × 1350. Fica fora do repositório e entra no Canva por upload.</span></div>
-  <div class="sombra"></div>
-  <p class="a t" style="left:72px;top:1066px;font-size:76px;letter-spacing:-2.2px;color:#fff">Seu sono virou<br>nota no relógio.</p>
-  <p class="a x" style="left:72px;top:1250px;font-size:36px;color:#fff;opacity:.85">Por que o cansaço continua?</p>
+  <img src="fotos/sombra-capa.png" class="fundo" alt="">
+  <p class="tit" style="left:72px;top:1066px;font-size:76px;font-weight:700;letter-spacing:-2.2px;line-height:1.06;color:#fff">Seu sono virou<br>nota no relógio.</p>
+  <p class="abs" style="left:72px;top:1250px;font-size:36px;font-weight:500;letter-spacing:-.3px;color:#fff;opacity:.85">Por que o cansaço continua?</p>
 </section>
 
-<!-- 2 · A NOTA NÃO MOSTRA POR QUÊ + SLEEPMAXXING (creme) -->
-<section class="slide ed creme" id="sn-02">
-  <p class="topo">fairhealth · Sono e dados</p>
-  <h2 class="a t" style="left:80px;top:280px;font-size:88px">A nota mostra<br>como você dormiu.<br><span class="ac">Não mostra por quê.</span></h2>
-  <div class="regua" style="top:720px"></div>
-  <p class="a x" style="left:80px;top:772px;font-size:44px">O sleepmaxxing viralizou: suplementos<br>e rotinas de vinte passos atrás<br>da nota perfeita.</p>
-  <p class="a t" style="left:80px;top:996px;font-size:44px;letter-spacing:-1px">Muita coisa sem comprovação.</p>
+<!-- 2 · A NOTA NÃO MOSTRA POR QUÊ (creme com brilho Tiffany): a frase-chave no marca-texto e o sleepmaxxing num cartão. -->
+<section class="slide ed" id="sn-02">
+  <img src="fotos/fundo-capa.jpg" class="fundo" alt="">
+  <p class="topo">@fairhealth.br</p>
+  <p class="rotulo" style="left:72px;top:200px">A nota do sono</p>
+  <p class="tit" style="left:68px;top:252px;font-size:86px">A nota mostra</p>
+  <p class="tit" style="left:68px;top:340px;font-size:86px">como você dormiu.</p>
+  <img src="fotos/tx-mk-n02.png" class="tx" data-tx="n02" alt="" style="left:48px;top:438px;width:839px;height:97px">
+  <p class="mk" data-mk="n02" style="left:52px;top:440px;font-size:86px"><span>&nbsp;Não mostra por quê.&nbsp;</span></p>
+  <div class="card" style="left:72px;top:700px;width:936px;height:440px"></div>
+  <p class="rotulo" style="left:120px;top:748px">A tendência</p>
+  <p class="txt" style="left:120px;top:800px;font-size:42px;font-weight:600;letter-spacing:-.6px;line-height:1.28">O sleepmaxxing viralizou: suplementos<br>e rotinas de vinte passos atrás<br>da nota perfeita.</p>
+  <div class="fio" style="left:120px;top:996px;width:840px"></div>
+  <p class="txt" style="left:120px;top:1030px;font-size:42px;font-weight:800;letter-spacing:-.8px;color:var(--escuro)">Muita coisa sem comprovação.</p>
 </section>
 
-<!-- 3 · O RELÓGIO É UM BOM PONTO DE PARTIDA (Tiffany, smartband real com a tela do sono de exemplo) -->
-<section class="slide ed tiffany" id="sn-03">
-  <p class="topo">fairhealth · Sono e dados</p>
-  <h2 class="a t" style="left:80px;top:170px;font-size:80px">O relógio é um bom<br>ponto de partida.</h2>
-  <p class="a x" style="left:80px;top:500px;font-size:34px">Comparados ao exame<br>de laboratório<br>(a polissonografia),<br>os aparelhos acertam<br>bem quando a pessoa<br>está dormindo e quando<br>está acordada.</p>
-  <img src="fotos/smartband-sono.png" alt="Smartband preta com a tela do sono: 8h12 e nota 86" style="position:absolute;left:500px;top:440px;width:560px;height:759px">
-  <p class="fonte">Fonte: Chinoy et al., Sleep, 2021.</p>
+<!-- 3 · O RELÓGIO É UM BOM PONTO DE PARTIDA (Tiffany): a smartband real com a tela do sono de exemplo (8h12, nota 86, a
+     mesma leitura da capa). Sem citar a polissonografia, que a fairhealth não faz nem pede (Nina, 07/12). O estudo
+     (Chinoy et al., Sleep, 2021): sensibilidade para o sono de 0,93 ou mais; a maioria dos aparelhos foi igual ou
+     melhor que a actigrafia, o equipamento de pulso usado em pesquisa. Na vigília acertam menos: o texto não diz isso. -->
+<section class="slide ed tif" id="sn-03">
+  <img src="fotos/fundo-tiffany.jpg" class="fundo" alt="">
+  <p class="topo">@fairhealth.br</p>
+  <p class="rotulo" style="left:72px;top:160px">O ponto de partida</p>
+  <p class="tit" style="left:68px;top:212px;font-size:80px">O relógio é um bom</p>
+  <img src="fotos/tx-mk-b-n03.png" class="tx" data-tx="b-n03" alt="" style="left:48px;top:299px;width:667px;height:90px">
+  <p class="mk" data-mk="b-n03" style="left:52px;top:300px;font-size:80px"><span>&nbsp;ponto de partida.&nbsp;</span></p>
+  <div class="abs" style="left:540px;top:500px;width:560px;height:560px;border-radius:50%;background:rgba(255,255,255,.26)"></div>
+  <img src="fotos/smartband-sono.png" alt="Smartband preta com a tela do sono: 8h12 e nota 86 (leitura de exemplo)" style="position:absolute;left:500px;top:450px;width:560px;height:759px">
+  <p class="txt" style="left:72px;top:500px;font-size:33px">Num estudo com sete<br>modelos, a maioria dos<br>aparelhos de pulso<br>reconheceu o sono<br>tão bem quanto o<br>equipamento usado<br>em pesquisas.</p>
+  <div class="fio" style="left:72px;top:860px;width:380px;background:rgba(20,27,27,.18)"></div>
+  <p class="txt" style="left:72px;top:888px;font-size:33px;font-weight:800">Noite após noite,<br>o padrão aparece.</p>
+  <p class="fonte" style="left:72px;top:1262px">Fonte: Chinoy et al., Sleep, 2021.</p>
 </section>
 
-<!-- 4 · O NÚMERO SOZINHO NÃO MOSTRA A CAUSA (creme) -->
-<section class="slide ed creme" id="sn-04">
-  <p class="topo">fairhealth · Sono e dados</p>
-  <h2 class="a t" style="left:80px;top:170px;font-size:80px">Mas o número sozinho<br>não mostra a causa.</h2>
-  <div class="regua" style="top:470px;width:440px"></div><i class="pt" style="left:80px;top:506px"></i><p class="a x" style="left:116px;top:490px;font-size:44px;font-weight:600">Horário</p>
-  <div class="regua" style="top:470px;left:560px;width:440px"></div><i class="pt" style="left:560px;top:506px"></i><p class="a x" style="left:596px;top:490px;font-size:44px;font-weight:600">Luz</p>
-  <div class="regua" style="top:590px;width:440px"></div><i class="pt" style="left:80px;top:626px"></i><p class="a x" style="left:116px;top:610px;font-size:44px;font-weight:600">Cafeína</p>
-  <div class="regua" style="top:590px;left:560px;width:440px"></div><i class="pt" style="left:560px;top:626px"></i><p class="a x" style="left:596px;top:610px;font-size:44px;font-weight:600">Estresse</p>
-  <div class="regua" style="top:710px;width:440px"></div><i class="pt" style="left:80px;top:746px"></i><p class="a x" style="left:116px;top:730px;font-size:44px;font-weight:600">Dor</p>
-  <div class="regua" style="top:710px;left:560px;width:440px"></div><i class="pt" style="left:560px;top:746px"></i><p class="a x" style="left:596px;top:730px;font-size:44px;font-weight:600">Turno</p>
-  <div class="regua" style="top:830px"></div><i class="pt" style="left:80px;top:866px"></i><p class="a x" style="left:116px;top:850px;font-size:44px;font-weight:600">A cabeça que não desliga</p>
-  <div class="regua" style="top:950px"></div>
-  <p class="a t" style="left:80px;top:1040px;font-size:56px;letter-spacing:-1.6px;line-height:1.14">O dado mostra o padrão.<br><span class="ac">A causa aparece na conversa.</span></p>
+<!-- 4 · O NÚMERO SOZINHO NÃO MOSTRA A CAUSA (papel): as causas em etiquetas e a conclusão no marca-texto. -->
+<section class="slide ed" id="sn-04">
+  <img src="fotos/fundo-papel.jpg" class="fundo" alt="">
+  <p class="topo">@fairhealth.br</p>
+  <p class="rotulo" style="left:72px;top:160px">A causa</p>
+  <p class="tit" style="left:68px;top:212px;font-size:80px">Mas o número sozinho</p>
+  <p class="tit" style="left:68px;top:294px;font-size:80px">não mostra a causa.</p>
+  <div class="chips" style="top:480px">
+    <span class="chip">Horário</span><span class="chip">Luz</span><span class="chip">Cafeína</span><span class="chip">Estresse</span>
+    <span class="chip">Dor</span><span class="chip">Turno</span><span class="chip forte">A cabeça que não desliga</span>
+  </div>
+  <div class="mao" style="left:84px;top:800px"><svg width="90" height="130" viewBox="0 0 90 130"><path d="M34 4 C 14 44, 22 84, 56 116" fill="none" stroke="#1F3A36" stroke-width="2.6" stroke-linecap="round"/><path d="M34 116 L58 118 L56 94" fill="none" stroke="#1F3A36" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <p class="tit" style="left:68px;top:960px;font-size:64px;letter-spacing:-2px">O dado mostra o padrão.</p>
+  <img src="fotos/tx-mk-n04.png" class="tx" data-tx="n04" alt="" style="left:48px;top:1040px;width:890px;height:71px">
+  <p class="mk" data-mk="n04" style="left:52px;top:1040px;font-size:64px;letter-spacing:-2px"><span>&nbsp;A causa aparece na conversa.&nbsp;</span></p>
 </section>
 
-<!-- 5 · A RESPOSTA ESTÁ NA ROTINA E NO CUIDADO (Tiffany) -->
-<section class="slide ed tiffany" id="sn-05">
-  <p class="topo">fairhealth · Sono e dados</p>
-  <h2 class="a t" style="left:80px;top:170px;font-size:80px">A resposta está na<br>rotina e no cuidado.</h2>
-  <div class="regua" style="top:470px"></div>
-  <p class="a big" style="left:72px;top:520px;font-size:190px">7h</p>
-  <p class="a x" style="left:420px;top:548px;font-size:38px">Adultos precisam de<br>7 horas ou mais por noite,<br>com regularidade.</p>
-  <div class="regua" style="top:780px"></div>
-  <p class="a big" style="left:72px;top:830px;font-size:190px">1º</p>
-  <p class="a x" style="left:420px;top:858px;font-size:38px">Para a insônia crônica,<br>o primeiro tratamento<br>recomendado é a terapia<br>cognitivo-comportamental.</p>
-  <p class="fonte">Fontes: AASM e Sleep Research Society, 2015;<br>American College of Physicians, 2016.</p>
+<!-- 5 · A RESPOSTA ESTÁ NA ROTINA E NO CUIDADO (Tiffany): dois cartões com o número grande e a fonte de cada estudo. -->
+<section class="slide ed tif" id="sn-05">
+  <img src="fotos/fundo-tiffany.jpg" class="fundo" alt="">
+  <p class="topo">@fairhealth.br</p>
+  <p class="rotulo" style="left:72px;top:160px">O que dizem os estudos</p>
+  <p class="tit" style="left:68px;top:212px;font-size:80px">A resposta está na</p>
+  <img src="fotos/tx-mk-b-n05.png" class="tx" data-tx="b-n05" alt="" style="left:48px;top:299px;width:758px;height:90px">
+  <p class="mk" data-mk="b-n05" style="left:52px;top:300px;font-size:80px"><span>&nbsp;rotina e no cuidado.&nbsp;</span></p>
+  <div class="card" style="left:72px;top:470px;width:936px;height:320px"></div>
+  <p class="big" style="left:110px;top:520px;font-size:170px">7h</p>
+  <p class="txt" style="left:420px;top:518px;font-size:38px;font-weight:600;letter-spacing:-.5px;line-height:1.3">Adultos precisam de<br>7 horas ou mais por noite,<br>com regularidade.</p>
+  <p class="fonte" style="left:420px;top:722px">AASM e Sleep Research Society, 2015.</p>
+  <div class="card" style="left:72px;top:820px;width:936px;height:372px"></div>
+  <p class="big" style="left:110px;top:872px;font-size:170px">1º</p>
+  <p class="txt" style="left:420px;top:868px;font-size:38px;font-weight:600;letter-spacing:-.5px;line-height:1.3">Para a insônia crônica,<br>o primeiro tratamento<br>recomendado é a terapia<br>cognitivo-comportamental.</p>
+  <p class="fonte" style="left:420px;top:1124px">American College of Physicians, 2016.</p>
 </section>
 
-<!-- 6 · ESCRITÓRIO DO CUIDADO + CHAMADA (creme, foto real da sala; bioimpedância e smartwatch sempre; salvar, sem "Comente") -->
-<section class="slide ed creme" id="sn-06">
-  <p class="topo">fairhealth · Sono e dados</p>
-  <img src="../../marca/espaco/sala-atendimento-e-espera.jpg" alt="Escritório do Cuidado: mesa de atendimento e, ao lado, a sala de espera com poltronas claras" style="position:absolute;left:80px;top:130px;width:920px;height:420px;object-fit:cover;object-position:50% 60%">
-  <h2 class="a t" style="left:80px;top:604px;font-size:62px;letter-spacing:-2px">No Escritório do Cuidado,<br>o dado e o cuidado<br>andam juntos.</h2>
-  <p class="a x" style="left:80px;top:830px;font-size:32px">O smartwatch acompanha a rotina entre as consultas<br>e a bioimpedância entra no atendimento.<br>A causa define quem cuida: médico, psicólogo<br>ou assistente social. O RH recebe só indicadores<br>do grupo, anonimizados.</p>
-  <div class="regua" style="top:1104px"></div>
-  <p class="a t ac" style="left:80px;top:1150px;font-size:42px;letter-spacing:-1px">Salve este post para levar ao seu time.</p>
-  <img src="../../marca/logo-circulo.png" alt="fairhealth" style="position:absolute;left:920px;top:1236px;width:80px;border-radius:50%">
+<!-- 6 · ESCRITÓRIO DO CUIDADO + CHAMADA (creme do fim): foto real da sala no alto, como o slide 4 de 18/11; as quatro
+     frases aprovadas em linhas com ponto Tiffany; bioimpedância e smartwatch sempre; salvar, sem "Comente"; selo. -->
+<section class="slide ed" id="sn-06">
+  <img src="fotos/fundo-fim.jpg" class="fundo" alt="">
+  <img src="fotos/sn-06-foto.jpg" alt="Escritório do Cuidado: mesa de atendimento e, ao lado, a sala de espera com poltronas claras" style="position:absolute;left:0;top:0;width:1080px;height:440px">
+  <img src="fotos/sombra-topo.png" class="abs" alt="" style="left:0;top:0;width:1080px;height:170px">
+  <div class="abs" style="left:52px;top:42px;width:262px;height:54px;background:#2F6B64;border-radius:10px"></div>
+  <p class="topo claro">@fairhealth.br</p>
+  <p class="rotulo" style="left:72px;top:490px">No Escritório do Cuidado</p>
+  <p class="tit" style="left:68px;top:538px;font-size:66px;letter-spacing:-2.2px">O dado e o cuidado</p>
+  <img src="fotos/tx-mk-n06.png" class="tx" data-tx="n06" alt="" style="left:48px;top:612px;width:459px;height:73px">
+  <p class="mk" data-mk="n06" style="left:52px;top:612px;font-size:66px;letter-spacing:-2.2px"><span>&nbsp;andam juntos.&nbsp;</span></p>
+  <i class="dot" style="left:72px;top:735px"></i><p class="txt" style="left:110px;top:722px;font-size:30px;font-weight:600">O smartwatch acompanha a rotina entre as consultas.</p>
+  <div class="fio" style="left:72px;top:782px;width:936px"></div>
+  <i class="dot" style="left:72px;top:813px"></i><p class="txt" style="left:110px;top:800px;font-size:30px;font-weight:600">A bioimpedância entra no atendimento.</p>
+  <div class="fio" style="left:72px;top:860px;width:936px"></div>
+  <i class="dot" style="left:72px;top:891px"></i><p class="txt" style="left:110px;top:878px;font-size:30px;font-weight:600">A causa define quem cuida: médico, psicólogo<br>ou assistente social.</p>
+  <div class="fio" style="left:72px;top:980px;width:936px"></div>
+  <i class="dot" style="left:72px;top:1011px"></i><p class="txt" style="left:110px;top:998px;font-size:30px;font-weight:600">O RH recebe só indicadores do grupo, <b>anonimizados</b>.</p>
+  <p class="txt" style="left:72px;top:1104px;font-size:42px;font-weight:800;letter-spacing:-1px;color:var(--escuro)">Salve este post para levar ao seu time.</p>
+  <div class="selo" style="left:77px;top:1220px"><div class="anel"></div><img src="../../marca/logo-circulo.png" alt=""><span>@fairhealth.br</span></div>
 </section>
 
 </body></html>

@@ -72,25 +72,25 @@ Mande esta imagem para quem cuida das pessoas na sua empresa.
   titulo='Seu sono virou nota no relógio. Por que o cansaço continua?',
   sub='O relógio é o ponto de partida; a causa aparece no cuidado',
   inspiracao='Capa: imagem da Nina no estilo do post "Responsible.fit" (dados de sono sobrepostos a quem dorme). Slides: referência "Therapist templates" (minimalista, creme e Tiffany). Pauta sleepmaxxing em carrossel-de-tendencia.md.',
-  status='Conteúdo v3 e capa aprovados (07/12); slides 2 a 6 em prévia para aprovação',
+  status='Capa aprovada (07/12); slides 2 a 6 (v3, padrão de 18/11, slide 3 reescrito) em prévia para aprovação',
   arquivos='instagram/posts/sono-nota/ (slides.html, png/sn-01 a sn-06, previa.png, legenda.txt, README). A imagem da capa fica fora do repositório.',
   cta='Salve este post para levar ao seu time (sem "Comente CUIDADO", pedido da Nina de 25/11)',
-  fonte='Chinoy et al., Sleep, 2021 (aparelhos x polissonografia); AASM e Sleep Research Society, 2015 (7 horas ou mais); American College of Physicians, 2016 (terapia cognitivo-comportamental para insônia crônica); RAND, 2016 (só na legenda). Sem dado de cliente.',
+  fonte='Chinoy et al., Sleep, 2021 (sete aparelhos de consumo: sensibilidade para o sono de 0,93 ou mais, a maioria igual ou melhor que a actigrafia; na vigília acertam menos); AASM e Sleep Research Society, 2015 (7 horas ou mais); American College of Physicians, 2016 (terapia cognitivo-comportamental para insônia crônica); RAND, 2016 (só na legenda). Sem dado de cliente.',
   validar='Revisão do Dr. Ronald (o post cita estudos médicos). Quais dados o smartwatch de vocês registra. Direitos da imagem da capa (da Nina).',
   roteiro=[
    ('Slide 1 · capa', 'Seu sono virou nota no relógio.\nPor que o cansaço continua?', '', 'Imagem da Nina (mulher dormindo, dados do sono na parede, sem o "ESTÁGIOS DO SONO" repetido e sem o "2,430 CAL"), sombra embaixo, título só em Raleway branco.', ''),
    ('Slide 2', 'A nota mostra como você dormiu. Não mostra por quê.\nO sleepmaxxing viralizou: suplementos e rotinas de vinte passos atrás da nota perfeita. Muita coisa sem comprovação.', '', 'Creme, só texto.', ''),
-   ('Slide 3', 'O relógio é um bom ponto de partida.\nComparados ao exame de laboratório (a polissonografia), os aparelhos acertam bem quando a pessoa está dormindo e quando está acordada.\nFonte: Chinoy et al., Sleep, 2021.', '', 'Tiffany, com a foto da smartband e a tela do sono (8h12, nota 86).', ''),
+   ('Slide 3', 'O relógio é um bom ponto de partida.\nNum estudo com sete modelos, a maioria dos aparelhos de pulso reconheceu o sono tão bem quanto o equipamento usado em pesquisas. Noite após noite, o padrão aparece.\nFonte: Chinoy et al., Sleep, 2021.', '', 'Tiffany, com a foto da smartband e a tela do sono (8h12, nota 86).', 'Sem citar a polissonografia: a fairhealth não faz nem pede o exame (Nina, 07/12). No estudo, os aparelhos acertam bem o sono e menos a vigília.'),
    ('Slide 4', 'Mas o número sozinho não mostra a causa.\nHorário · luz · cafeína · estresse · dor · turno · a cabeça que não desliga\nO dado mostra o padrão. A causa aparece na conversa.', '', 'Creme, lista em duas colunas.', ''),
    ('Slide 5', 'A resposta está na rotina e no cuidado.\n7h: adultos precisam de 7 horas ou mais por noite, com regularidade.\n1º: para a insônia crônica, o primeiro tratamento recomendado é a terapia cognitivo-comportamental.\nFontes: AASM e Sleep Research Society, 2015; American College of Physicians, 2016.', '', 'Tiffany, dois números grandes.', ''),
    ('Slide 6', 'No Escritório do Cuidado, o dado e o cuidado andam juntos.\nO smartwatch acompanha a rotina entre as consultas e a bioimpedância entra no atendimento. A causa define quem cuida: médico, psicólogo ou assistente social. O RH recebe só indicadores do grupo, anonimizados.\nSalve este post para levar ao seu time.', '', 'Creme, foto da sala do Escritório do Cuidado e o logo.', 'Chamada única.'),
-   (VIS, '6 slides (Nina, 06/12). Minimalista (referência "Therapist templates"), intercalando creme e Tiffany, com imagens reais; só Raleway, em dois pesos; o verde da marca só nos detalhes.', '', '', ''),
+   (VIS, '6 slides (Nina, 06/12). Padrão do carrossel de 18/11 (NR-01): @fairhealth.br, rótulos em caixa-alta, marca-texto com textura, cartões claros, fundos com granulado intercalando creme e Tiffany, selo no fim; imagens reais; só Raleway.', '', '', ''),
   ],
   legenda='''Seu sono virou nota no relógio. Por que o cansaço continua?
 
 A nota mostra como você dormiu. Ela não mostra por quê. E o sleepmaxxing virou moda, com suplementos e rotinas de vinte passos atrás da nota perfeita, muita coisa sem comprovação.
 
-O dado do relógio é um bom ponto de partida. Comparados ao exame de laboratório, os aparelhos acertam bem quando a pessoa está dormindo e quando está acordada (Sleep, 2021). O que o número sozinho não diz é a causa: horário, luz, cafeína, estresse, dor, turno ou a cabeça que não desliga.
+O dado do relógio é um bom ponto de partida. Num estudo com sete modelos, a maioria dos aparelhos de pulso reconheceu o sono tão bem quanto o equipamento usado em pesquisas (Sleep, 2021). Noite após noite, o padrão aparece. O que o número sozinho não diz é a causa: horário, luz, cafeína, estresse, dor, turno ou a cabeça que não desliga.
 
 A ciência aponta para a rotina e para o cuidado. Adultos precisam de 7 horas ou mais por noite, com regularidade (AASM e SRS, 2015). Para a insônia crônica, o primeiro tratamento recomendado é a terapia cognitivo-comportamental (American College of Physicians, 2016). Para a empresa, o custo aparece na produtividade: nos Estados Unidos, o sono insuficiente custa até US$ 411 bilhões por ano (RAND, 2016).
 
