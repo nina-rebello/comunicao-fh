@@ -1,5 +1,12 @@
 # 07/12 · Carrossel "Seu sono virou nota no relógio. Por que o cansaço continua?"
 
+**07/12, em andamento (ordem nova: conteúdo, capa, resto).** Conteúdo v3 aprovado pela Nina: storytelling em 6 slides, com o
+relógio como ponto de partida (o smartwatch é produto nosso: nada de "o aparelho erra") e estudos citados (Chinoy et al.,
+Sleep, 2021; AASM e SRS, 2015; American College of Physicians, 2016; RAND, 2016 só na legenda). Capa no estilo minimalista
+da referência "Therapist templates": `capa-minimal.html` (duas opções de fundo, Tiffany e creme), com o nosso smartwatch em
+traço (`relogio.svg` → `fotos/relogio.png`). O `slides.html` abaixo é a v1 (antes da ordem nova) e vai ser refeito depois
+da capa aprovada.
+
 Cronograma: `D03` em `marketing/ferramentas/conteudo_posts_dezembro.py`. A pauta tinha 8 slides; a Nina pediu 6 (06/12).
 
 - `slides.html` → `png/sn-01` a `sn-06`, `previa.png`. Sistema aprovado em 23/11 (capa com foto e degradê no verde da marca,

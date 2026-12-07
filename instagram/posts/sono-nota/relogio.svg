@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" fill="none" stroke="#1F3A36" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Smartwatch em traço (ilustração nossa, 07/12): pulseira, caixa, coroa, lua e as fases do sono em barras. -->
+  <path d="M138 108 L150 20 Q152 8 164 8 L236 8 Q248 8 250 20 L262 108"/>
+  <path d="M138 492 L150 580 Q152 592 164 592 L236 592 Q248 592 250 580 L262 492"/>
+  <path d="M164 40 L236 40 M160 70 L240 70 M164 560 L236 560 M160 530 L240 530" stroke-width="3" opacity=".5"/>
+  <rect x="84" y="104" width="232" height="392" rx="70" fill="#FBF8F3"/>
+  <rect x="108" y="128" width="184" height="344" rx="52" fill="#FFFFFF" stroke-width="3"/>
+  <rect x="316" y="250" width="22" height="64" rx="9" fill="#FBF8F3"/>
+  <path d="M212 168 A22 22 0 1 0 232 196 A17 17 0 1 1 212 168 Z" fill="#9FC5BD" stroke-width="4"/>
+  <g stroke="none">
+    <rect x="132" y="352" width="104" height="14" rx="7" fill="#9FC5BD"/>
+    <rect x="132" y="378" width="70" height="14" rx="7" fill="#2F6B64"/>
+    <rect x="132" y="404" width="128" height="14" rx="7" fill="#9FC5BD"/>
+    <rect x="132" y="430" width="52" height="14" rx="7" fill="#2F6B64"/>
+  </g>
+</svg>
