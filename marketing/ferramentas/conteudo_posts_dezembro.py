@@ -72,7 +72,7 @@ Mande esta imagem para quem cuida das pessoas na sua empresa.
   titulo='Seu sono virou nota no relógio. Por que o cansaço continua?',
   sub='O relógio é o ponto de partida; a causa aparece no cuidado',
   inspiracao='Capa: imagem da Nina no estilo do post "Responsible.fit" (dados de sono sobrepostos a quem dorme). Slides: referência "Therapist templates" (minimalista, creme e Tiffany). Pauta sleepmaxxing em carrossel-de-tendencia.md.',
-  status='Capa aprovada (07/12); slides 2 a 6 (v3, padrão de 18/11, slide 3 reescrito) em prévia para aprovação',
+  status='Capa aprovada (07/12); carrossel completo (v3) no Canva, design DAHdEJnbKoA, para a revisão final da Nina',
   arquivos='instagram/posts/sono-nota/ (slides.html, png/sn-01 a sn-06, previa.png, legenda.txt, README). A imagem da capa fica fora do repositório.',
   cta='Salve este post para levar ao seu time (sem "Comente CUIDADO", pedido da Nina de 25/11)',
   fonte='Chinoy et al., Sleep, 2021 (sete aparelhos de consumo: sensibilidade para o sono de 0,93 ou mais, a maioria igual ou melhor que a actigrafia; na vigília acertam menos); AASM e Sleep Research Society, 2015 (7 horas ou mais); American College of Physicians, 2016 (terapia cognitivo-comportamental para insônia crônica); RAND, 2016 (só na legenda). Sem dado de cliente.',

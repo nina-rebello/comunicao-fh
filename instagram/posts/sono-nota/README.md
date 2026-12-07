@@ -47,9 +47,13 @@ capa real. `legenda.txt`: ig-caption 3/3 com "smartwatch, cansaço, sleepmaxxing
   `canva.html` (autocontido). As sombras dos cartões e a seta viraram PNG (`gerar.py`), os rótulos estão em caixa-alta no
   próprio texto e o fundo de cada slide vai como imagem no fundo. O slide 1 vai com um quadro liso
   (`fotos-canva/vaga-sn-01.png`); a imagem da capa sobe para o Canva por upload privado e entra no lugar dele.
-  Para regerar: `python3 instagram/posts/sono-nota/gerar.py`, `render.mjs`, depois
-  `node instagram/ferramentas/achatar.mjs instagram/posts/sono-nota/slides.html instagram/posts/sono-nota/canva-src.html instagram/posts/sono-nota/canva-vagas.json`
-  e `node instagram/ferramentas/canva.mjs instagram/posts/sono-nota/canva-src.html instagram/posts/sono-nota/canva.html`.
+  Para regerar: `python3 instagram/posts/sono-nota/gerar.py`, `render.mjs` e depois
+  `python3 instagram/posts/sono-nota/gerar.py canva` (cópias leves em `fotos-canva/`, achatar e `canva.mjs`; o
+  `canva.html` fica com 2,5 MB, abaixo do limite de 10 MB do Canva).
+- **No Canva (07/12):** design "07/12 · Seu sono virou nota no relógio (carrossel)", id `DAHdEJnbKoA`,
+  importado do commit `9022daa`: https://www.canva.com/d/QZfwPMZZ9KfilsB (edição). A capa no tom Tiffany entrou por
+  upload privado no lugar do quadro da página 1. As 6 miniaturas conferidas: marcações, chips, cartões com sombra, seta e
+  selo vieram certos.
 
 ## Pendências
 
