@@ -7,11 +7,12 @@ da referência "Therapist templates": `capa-minimal.html`. A Nina pediu imagens 
 creme (07/12): a capa (Tiffany) usa a foto da smartband (`instagram/marca/objetos/smartband.png`) com a tela trocada por
 uma tela de sono de exemplo e sem o nome da marca (`fotos/smartband-sono.png`, montada com `band2.html` no rascunho: tela
 em perspectiva por homografia). O smartwatch em traço (`relogio.svg`) ficou de reserva.
-**Capa definida pela Nina (07/12):** a imagem dela, no estilo da referência Responsible.fit (mulher dormindo, dados do
-sono no ar, abajur). Ajustes feitos: o "ESTÁGIOS DO SONO" repetido e o "2,430 CAL" saíram (inpaint com OpenCV e a parede
-suavizada), entraram "78 · NOTA DO SONO" e "leitura de exemplo", e o título embaixo, sobre o cobertor ("Seu sono virou"
-em Raleway, "nota no relógio." em Instrument Serif Tiffany, "Por que o cansaço continua?"). A imagem e a capa montada
-ficam fora do repositório (público), como as fotos do Pinterest da Geração Z: vão para o Canva por upload.
+**Capa definida pela Nina (07/12, 2ª imagem):** a imagem dela (mulher ruiva dormindo, dados do sono na parede de
+madeira). Ajustes: o "ESTÁGIOS DO SONO" repetido e o "2,430 CAL" saíram (inpaint com OpenCV); o resto da tela fica como
+está. Título só em Raleway, branco, sobre uma sombra discreta embaixo: "Seu sono virou / nota no relógio." (700) e
+"Por que o cansaço continua?" (500). A Nina pediu no máximo duas fontes e um visual mais sóbrio que a 1ª versão
+(Raleway + Instrument Serif em Tiffany + "78 nota do sono" + selo no topo). A imagem e a capa montada ficam fora do
+repositório (público), como as fotos do Pinterest da Geração Z: vão para o Canva por upload.
 A capa com a smartband real (`capa-minimal.html`, `fotos/smartband-sono.png`) ficou de reserva. O `slides.html` abaixo é a v1 (antes da ordem nova) e vai ser refeito depois
 da capa aprovada.
 
