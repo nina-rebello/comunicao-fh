@@ -7,7 +7,10 @@
 - marca-textos: mede cada linha [data-mk] do slides.html (instagram/ferramentas/medir-marcas.mjs), gera a textura no
   tamanho certo e acerta a imagem <img data-tx="...">. Ids que começam com "b-" saem em branco (sobre o Tiffany).
 
-Uso: python3 instagram/posts/sono-nota/gerar.py
+Uso: python3 instagram/posts/sono-nota/gerar.py          (imagens e marca-textos)
+     python3 instagram/posts/sono-nota/gerar.py canva    (canva-src.html e canva.html, abaixo de 10 MB)
+O Canva só importa arquivos de até 10 MB: na versão do Canva, os fundos, os marca-textos e a smartband vão em cópias
+leves (fotos-canva/, em 1x), trocadas no canva-src.html depois do achatar.mjs.
 """
 import json
 import re
@@ -116,7 +119,35 @@ def marcas(nome, seed=11):
     html_p.write_text(html, encoding='utf-8')
 
 
-if __name__ == '__main__':
+def canva():
+    leve = AQUI / 'fotos-canva'
+    leve.mkdir(exist_ok=True)
+    trocas = {}
+    for f in sorted(FOTOS.iterdir()):
+        if f.name.startswith('fundo-') or f.name == 'sn-06-foto.jpg':
+            Image.open(f).convert('RGB').resize((1080, 1350) if f.name.startswith('fundo-') else (1080, 440),
+                                                Image.LANCZOS).save(leve / f.name, quality=84)
+        elif f.name.startswith('tx-mk-') or f.name == 'smartband-sono.png':
+            im = Image.open(f)
+            fator = 1.5 if f.name == 'smartband-sono.png' else 2
+            im.resize((round(im.width / fator), round(im.height / fator)), Image.LANCZOS).save(leve / f.name, optimize=True)
+        else:
+            continue
+        trocas[f'src="fotos/{f.name}"'] = f'src="fotos-canva/{f.name}"'
+    src = AQUI / 'canva-src.html'
+    subprocess.run(['node', str(RAIZ / 'instagram/ferramentas/achatar.mjs'), str(AQUI / 'slides.html'), str(src),
+                    str(AQUI / 'canva-vagas.json')], check=True)
+    html = src.read_text(encoding='utf-8')
+    for a, b in trocas.items():
+        html = html.replace(a, b)
+    src.write_text(html, encoding='utf-8')
+    subprocess.run(['node', str(RAIZ / 'instagram/ferramentas/canva.mjs'), str(src), str(AQUI / 'canva.html')], check=True)
+    print('canva.html', round((AQUI / 'canva.html').stat().st_size / 1e6, 1), 'MB')
+
+
+if __name__ == '__main__' and sys.argv[1:] == ['canva']:
+    canva()
+elif __name__ == '__main__':
     fundos()
     recorte_foto(RAIZ / 'instagram/marca/espaco/sala-atendimento-e-espera.jpg', 'sn-06-foto.jpg', 1080, 440, .5, .55)
     # sombra da capa no verde-escuro da marca (a imagem da capa foi passada para o tom Tiffany, 07/12)
