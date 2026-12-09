@@ -1,15 +1,17 @@
+@font-face{font-family:Figtree;font-weight:400;font-style:normal;src:url(../fontes/figtree-latin-400-normal.woff2)}
+@font-face{font-family:Figtree;font-weight:400;font-style:italic;src:url(../fontes/figtree-latin-400-italic.woff2)}
+@font-face{font-family:Figtree;font-weight:500;font-style:normal;src:url(../fontes/figtree-latin-500-normal.woff2)}
+@font-face{font-family:Figtree;font-weight:500;font-style:italic;src:url(../fontes/figtree-latin-500-italic.woff2)}
+@font-face{font-family:Figtree;font-weight:700;font-style:normal;src:url(../fontes/figtree-latin-700-normal.woff2)}
+@font-face{font-family:Figtree;font-weight:700;font-style:italic;src:url(../fontes/figtree-latin-700-italic.woff2)}
+@font-face{font-family:Figtree;font-weight:800;font-style:normal;src:url(../fontes/figtree-latin-800-normal.woff2)}
+@font-face{font-family:Figtree;font-weight:800;font-style:italic;src:url(../fontes/figtree-latin-800-italic.woff2)}
 @font-face{font-family:Sniglet;font-weight:400;src:url(../fontes/sniglet-latin-400-normal.woff2)}
-@font-face{font-family:"Nunito Sans";font-weight:400;font-style:normal;src:url(../fontes/nunito-sans-latin-400-normal.woff2)}
-@font-face{font-family:"Nunito Sans";font-weight:400;font-style:italic;src:url(../fontes/nunito-sans-latin-400-italic.woff2)}
-@font-face{font-family:"Nunito Sans";font-weight:700;font-style:normal;src:url(../fontes/nunito-sans-latin-700-normal.woff2)}
-@font-face{font-family:"Nunito Sans";font-weight:700;font-style:italic;src:url(../fontes/nunito-sans-latin-700-italic.woff2)}
-@font-face{font-family:"Nunito Sans";font-weight:800;font-style:normal;src:url(../fontes/nunito-sans-latin-800-normal.woff2)}
-@font-face{font-family:"Nunito Sans";font-weight:800;font-style:italic;src:url(../fontes/nunito-sans-latin-800-italic.woff2)}
 /* Brand book fairhealth: apresentação 16:9 (1920x1080), base de posts e criações. */
 :root{--tiff:#9FC5BD;--verde:#2F6B64;--texto:#1F3A36;--menta:#BFE0D9;--creme:#EDECE5;--off:#F6F8F7;--tinta:#141B1B}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#d5d8d6;font-family:"Nunito Sans",sans-serif;color:var(--texto)}
-.s{width:1920px;height:1080px;position:relative;overflow:hidden;margin:0 auto 40px;page-break-after:always;background:var(--creme)}
+body{background:#d5d8d6;font-family:Figtree,sans-serif;color:var(--texto)}
+.s{letter-spacing:.02em;width:1920px;height:1080px;position:relative;overflow:hidden;margin:0 auto 40px;page-break-after:always;background:var(--creme)}
 .s.w{background:#fff}.s.t{background:var(--tiff)}.s.v{background:var(--verde);color:#fff}
 .a{position:absolute}
 /* títulos no padrão do manual fairjob: caixa-alta, centrados, grandes */
