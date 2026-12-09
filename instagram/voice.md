@@ -60,6 +60,7 @@ português do Brasil.
   - "cura", "garantido", "100%", "zero afastamento", "milagre"
   - "mimimi", "frescura" (sobre saúde mental)
   - "funcionário" (usar sempre "colaborador")
+  - "consulta" (usar sempre "atendimento", pedido da Nina, 09/12)
   - "benefício" como sinônimo de mimo
   - "app de bem-estar" para nos descrever
 - **Palavrão:** não.
