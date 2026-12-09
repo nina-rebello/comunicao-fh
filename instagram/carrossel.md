@@ -275,3 +275,17 @@ pessoas fazem o que fazem.
 - [ ] Todo número tem fonte no slide.
 - [ ] O README diz qual métrica decide se o post deu certo.
 - [ ] O Dr. Ronald aprovou a menção médica (CFM).
+
+## Direção da Nina sobre o nível de acabamento (09/12)
+
+Referências aprovadas na estrutura: os carrosséis do dado de licenças, da NR-01, do
+DPP e da Geração Z. São os mais rebuscados (recortes de documento, fita adesiva,
+setas à mão, gráfico desenhado). Daqui para frente:
+
+- **Slides mais simples, focados na informação.** Menos ornamento, mais conteúdo.
+  Isso só funciona se a informação ou o conhecimento for bom o bastante para a
+  pessoa ficar só por ele. Se o dado não segura sozinho, o post não está pronto.
+- **Imagens de pessoas** para humanizar e quebrar o padrão visual: o cérebro
+  repara quando o ritmo muda. Foto de gente, em vez de ilustração ou banco
+  genérico, em pelo menos um slide.
+- Fonte de texto em teste: Figtree (nome da marca sempre em Sniglet Regular).
