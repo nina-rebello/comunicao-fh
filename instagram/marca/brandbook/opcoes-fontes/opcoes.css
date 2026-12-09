@@ -19,6 +19,6 @@
 @font-face{font-family:"Figtree";font-weight:800;src:url(f/figtree-latin-800-normal.woff2)}
 *{box-sizing:border-box;margin:0;padding:0}body{background:#d5d8d6;color:#1F3A36}
 .s{width:1920px;height:1080px;position:relative;overflow:hidden;margin:0 auto 40px;background:#EDECE5;page-break-after:always}
-.a{position:absolute}.fh{font-family:Sniglet,sans-serif;font-weight:400}
+.a{position:absolute}.fh{font-family:Sniglet,sans-serif;font-weight:400;letter-spacing:0!important}
 .mk{background-color:#9FC5BD;padding:0 12px;margin:0 -12px}
 .chip{position:absolute;border-radius:40px;padding:12px 30px;font-size:26px;font-weight:700;background:#9FC5BD}
