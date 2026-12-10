@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>3 sinais de esgotamento · opções de capa</title>
+<!-- Opções de capa do carrossel de 14/12 (D06), para a Nina escolher antes do resto (ordem de aprovação de 06/12).
+     Mesmo estilo do "Cuidado na rotina" (Onest, creme, Tiffany). Foto: banco Unsplash (estresse.jpg). -->
+     delas diz o que vai em cada uma. -->
+<link rel="stylesheet" href="../../marca/design-system/tokens.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#cfcfcf;font-family:var(--font-sans);color:var(--verde-tinta)}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;margin:0 auto 40px;background:var(--creme)}
+.slide.off{background:var(--off-white)}
+.slide.verde{background:var(--verde-profundo);color:var(--branco)}
+.slide.tif{background:var(--tiffany)}
+.tif .txt{color:var(--verde-tinta)}
+.tif .rot{color:var(--verde-tinta)}
+.tif .lista,.tif .lista li{border-color:rgba(31,58,54,.32)}
+.mk{background:var(--tiffany);color:var(--verde-tinta);padding:0 12px;margin:0 -12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.abs{position:absolute}
+
+/* linha de cima: marca e perfil */
+.topo{position:absolute;left:96px;right:96px;top:64px;display:flex;justify-content:space-between;align-items:baseline;color:rgba(31,58,54,.72)}
+.topo .m{font:400 30px/1 var(--font-brand)}
+.topo .p{font:500 22px/1 var(--font-sans);letter-spacing:.01em}
+.claro .topo,.verde .topo{color:rgba(255,255,255,.82)}
+
+/* tipografia */
+.tit{font:800 84px/1.0 var(--font-sans);letter-spacing:-.035em}
+.txt{font:400 36px/1.42 var(--font-sans);color:#34504b}
+.txt b{font-weight:700;color:var(--verde-tinta)}
+.ac,.txt b.ac{color:var(--verde-profundo)}
+.verde .ac,.claro .ac{color:var(--tiffany)}
+.peq{font:500 22px/1.4 var(--font-sans);color:#5d6f6b}
+.rot{font:800 20px/1 var(--font-sans);letter-spacing:.12em;text-transform:uppercase;color:var(--verde-profundo)}
+
+/* espaço de imagem (a Nina escolhe a foto) */
+.foto{position:absolute;background:#DCE0DD;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px}
+.foto .f1{font:800 20px/1.2 var(--font-sans);letter-spacing:.12em;color:#55706a}
+
+</style>
+<style>
+.num{font:800 600px/1 var(--font-sans);letter-spacing:-.06em;color:var(--verde-profundo)}
+.sub .mk,.sub .mk2{margin:0 -2px;padding:0 10px}
+.sub{font:700 46px/1.25 var(--font-sans);letter-spacing:-.015em;color:var(--verde-tinta)}
+.tif .mk2{background:var(--verde-profundo);color:var(--branco);padding:0 10px;margin:0 -2px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+</style>
+</head>
+<body>
+
+<!-- A · foto em cima, título no creme -->
+<section class="slide" id="capa-a">
+  <img class="abs" src="../../marca/fotos-banco/estresse.jpg" style="left:0;top:0;width:1080px;height:720px;object-fit:cover;object-position:50% 36%">
+  <div class="abs" style="left:0;top:0;width:1080px;height:190px;background:linear-gradient(180deg,rgba(237,236,229,.92) 0%,rgba(237,236,229,.6) 55%,rgba(237,236,229,0) 100%)"></div>
+  <div class="topo" style="color:rgba(31,58,54,.8)"><span class="m">fairhealth</span><span class="p">@fairhealth.br</span></div>
+  <h1 class="tit abs" style="left:96px;top:796px;width:900px"><span class="ac">3 sinais</span> de<br>esgotamento no<br>trabalho que a<br>OMS descreve.</h1>
+  <p class="sub abs" style="left:96px;top:1172px;width:880px">O cansaço constante <span class="mk">não é fraqueza.</span></p>
+</section>
+
+<!-- B · tipográfica, número grande -->
+<section class="slide" id="capa-b">
+  <div class="topo"><span class="m">fairhealth</span><span class="p">@fairhealth.br</span></div>
+  <p class="num abs" style="left:62px;top:150px">3</p>
+  <h1 class="tit abs" style="left:96px;top:676px;width:900px;font-size:92px">sinais de<br>esgotamento no<br>trabalho que a<br>OMS descreve.</h1>
+  <div class="abs" style="left:96px;top:1092px;width:120px;height:5px;background:var(--tiffany)"></div>
+  <p class="sub abs" style="left:96px;top:1140px;width:880px">O cansaço constante <span class="mk">não é fraqueza.</span></p>
+</section>
+
+<!-- C · tipográfica no Tiffany -->
+<section class="slide tif" id="capa-c">
+  <div class="topo"><span class="m">fairhealth</span><span class="p">@fairhealth.br</span></div>
+  <p class="num abs" style="left:62px;top:150px">3</p>
+  <h1 class="tit abs" style="left:96px;top:676px;width:900px;font-size:92px">sinais de<br>esgotamento no<br>trabalho que a<br>OMS descreve.</h1>
+  <div class="abs" style="left:96px;top:1092px;width:120px;height:5px;background:var(--verde-profundo)"></div>
+  <p class="sub abs" style="left:96px;top:1140px;width:880px">O cansaço constante <span class="mk2">não é fraqueza.</span></p>
+</section>
+
+</body>
+</html>
