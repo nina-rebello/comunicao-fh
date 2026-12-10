@@ -3,15 +3,16 @@
 Versão Instagram do LinkedIn de 09/12 (L07, texto aprovado pela Nina), condensada em 6 slides de
 1080 × 1350: o formato 4:5 serve também para o LinkedIn. Data no calendário: **a definir**.
 
-**Status (10/12):** v2 para aprovação. Retorno da Nina sobre a v1 (8 slides): mais elegância na
+**Status (10/12):** v3 para aprovação. Na v3 (Nina): tudo em fundo creme e mais Tiffany, a marca registrada: o slide 2 inteiro em Tiffany, o marca-texto Tiffany nas frases-chave (slides 3 e 5), a barra do Escritório do Cuidado em Tiffany e o fio Tiffany no slide 4.
+
+Na v2: Retorno da Nina sobre a v1 (8 slides): mais elegância na
 disposição, nem todo slide precisa de elemento gráfico (texto bem escrito basta), capa com foto de fundo
 inteira, manter o slide dos 4 meses com outro jogo de cores e reduzir para 6 slides. Os espaços de foto
 estão vazios, com a descrição da cena: a Nina escolhe as imagens. Ainda não foi para o Canva.
 
 Usa o design system (`instagram/marca/design-system/`): Onest nos textos, Sniglet só no nome da marca,
 linha de cima com a marca e o perfil, títulos grandes e justos, destaque em cor (verde-profundo no claro,
-Tiffany no escuro), fios finos em vez de cartões. Fundos creme e off-white, um slide verde de contraste (5)
-e o logo círculo no fim. Se valer a Raleway do CLAUDE.md, a troca é rápida.
+Tiffany no escuro), fios finos em vez de cartões. Fundo creme, o slide 2 em Tiffany e o logo círculo no fim. Se valer a Raleway do CLAUDE.md, a troca é rápida.
 
 Arquivos: `slides.html` (texto e layout), `png/` (artes) e `previa.png`.
 
@@ -20,7 +21,7 @@ Arquivos: `slides.html` (texto e layout), `png/` (artes) e `previa.png`.
 1. **Capa** (foto de fundo inteira, degradê verde-tinta embaixo) · Como o cuidado entra na rotina sem
    atrapalhar o trabalho. / Tudo acontece no atendimento.
    *Foto:* colaborador sendo atendido dentro da empresa, no meio do expediente; o rosto na metade de cima.
-2. **Onde e com quem** (só texto, lista com fios) · Dentro da empresa ou a distância. / Presença semanal
+2. **Onde e com quem** (fundo Tiffany, só texto, lista com fios) · Dentro da empresa ou a distância. / Presença semanal
    ou quinzenal, conforme o porte da empresa. / Quem atende: médico, psicólogo, assistente social,
    felicitologista. / Em plantões alternados.
 3. **A escuta e o plano** (foto em cima) · O atendimento começa pela escuta. / Rotina, trabalho, o que
@@ -30,10 +31,10 @@ Arquivos: `slides.html` (texto e layout), `png/` (artes) e `previa.png`.
 4. **O acompanhamento** (texto e foto vertical lado a lado) · O acompanhamento segue a cada retorno. / A
    bioimpedância entra no atendimento. / O smartwatch mostra as semanas entre um atendimento e outro.
    *Foto:* smartwatch no pulso de um colaborador (ou a bioimpedância no atendimento), vertical.
-5. **O programa e o RH** (verde; régua dos 4 meses: diagnóstico no 1º mês, Escritório do Cuidado do 1º
+5. **O programa e o RH** (creme; régua dos 4 meses: diagnóstico no 1º mês, Escritório do Cuidado do 1º
    ao 4º, mensuração no 4º) · Um programa de 4 meses. / O RH acompanha o grupo em indicadores
-   anonimizados. / Nenhum dado individual sai do atendimento. Há uma variante clara (fundo creme, barra
-   do Escritório em verde-profundo) para comparar.
+   anonimizados. / Nenhum dado individual sai do atendimento. A barra do Escritório é Tiffany; diagnóstico e
+   mensuração em verde-profundo. A última frase leva o marca-texto Tiffany.
 6. **A prova e a chamada** · Numa indústria química atendida: 92,7% dos colaboradores usaram o
    Escritório do Cuidado. 51 de 55 colaboradores ativos. Fonte: relatório do Escritório do Cuidado,
    01/01 a 23/11/2026. / Mande este post para quem cuida do time na sua empresa.
@@ -72,5 +73,4 @@ Mande este post para quem cuida do time na sua empresa.
 - **Fotos:** 3 espaços (capa de fundo inteiro, slide 3 em cima, slide 4 vertical). No banco licenciado
   (`instagram/marca/fotos-banco/`) há `conversa1.jpg` a `conversa3.jpg`, que podem servir para o slide 3. Imagens sem direitos confirmados não
   entram no repositório público: vão direto para o Canva.
-- **Slide 5:** fundo verde (atual) ou a variante clara.
 - **Fonte:** o design system novo (Onest) ou a Raleway do CLAUDE.md (16/11).
