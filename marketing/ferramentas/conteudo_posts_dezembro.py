@@ -169,7 +169,7 @@ Mande este post para quem cuida do time na sua empresa.
   palavras='saúde dos colaboradores,Escritório do Cuidado,atendimento'),
  dict(id='D06', data=D(14), semana=3, bloco='9 · Esgotamento', eixo='Notícias + Produto', fmt=CARR,
   titulo='3 sinais de esgotamento no trabalho que a OMS descreve',
-  status='Conteúdo e capa aprovados (10/12); carrossel desenhado em instagram/posts/sinais-esgotamento, em aprovação. Falta a licença da foto da capa e a revisão clínica dos slides 2 a 5',
+  status='Conteúdo e capa aprovados (10/12); carrossel desenhado em instagram/posts/sinais-esgotamento (5 slides: os três sinais numa lista só, pedido de 10/12), em aprovação. Falta a licença da foto da capa e a revisão clínica dos slides 2 e 3',
   resp='Nina',
   sub='O cansaço constante não é fraqueza',
   inspiracao='Posts "Esgotamento emocional" e "Bournout em mulheres multitarefas" ("sinal de burnout e não de fraqueza"). Da colagem, fica só a ideia do destaque na palavra: a direção de 09/12 pede slides mais simples e foto de pessoa.',
@@ -179,12 +179,10 @@ Mande este post para quem cuida do time na sua empresa.
   roteiro=[
    ('Slide 1 · capa', '3 sinais de esgotamento no trabalho que a OMS descreve.\nO cansaço constante não é fraqueza.', '', 'Foto de pessoa (banco com licença), sem rosto identificável.', ''),
    ('Slide 2 · contexto', 'Na CID-11, a OMS trata o burnout como um fenômeno ocupacional: estresse crônico no trabalho que não foi bem gerenciado.\nNão é falta de caráter, e não é fraqueza.', '', '', 'Funciona sozinho.'),
-   ('Slide 3 · exaustão', 'Exaustão\nA sensação de energia esgotada.', '', '', 'Texto da OMS.'),
-   ('Slide 4 · distância', 'Distância do trabalho\nMais distância mental do trabalho, ou negativismo e cinismo em relação a ele.', '', '', 'Texto da OMS.'),
-   ('Slide 5 · eficácia', 'Eficácia reduzida\nA pessoa passa a render menos no trabalho.', '', '', 'Texto da OMS: eficácia profissional reduzida.'),
-   ('Slide 6 · o que a liderança pode fazer', 'Rotular não ajuda. Perguntar ajuda: o que está pesando?\nExcesso de demandas, pouco controle sobre o próprio trabalho e maus relacionamentos estão entre os fatores de risco psicossocial do guia do Ministério do Trabalho para a NR-01.', '', '', 'Conferido no guia do MTE (2025), p. 8, listagem exemplificativa.'),
-   ('Slide 7 · Escritório do Cuidado + chamada', 'No Escritório do Cuidado, psicólogo, médico e assistente social escutam e acompanham cada pessoa, com bioimpedância e smartwatch no atendimento. O RH recebe só indicadores do grupo, anonimizados.\nSalve este post para a próxima conversa com a liderança.\nPrecisa de ajuda agora? CVV, 188, 24 horas.', '', '', 'Chamada única; CVV em texto pequeno.'),
-   (VIS, 'Carrossel 4:5, 7 slides, simples e focado na informação (direção de 09/12): creme, título em negrito, uma palavra-chave por slide no marca-texto Tiffany, uma foto de pessoa (banco com licença, sem rosto identificável). Sem colagem e sem rabisco.', '', '', ''),
+   ('Slide 3 · os três sinais', 'Os 3 sinais\nExaustão: a sensação de energia esgotada.\nDistância do trabalho: mais distância mental do trabalho, ou negativismo e cinismo em relação a ele.\nEficácia reduzida: a pessoa passa a render menos no trabalho.', '', '', 'Texto da OMS (eficácia profissional reduzida). Os três numa lista só (pedido da Nina, 10/12).'),
+   ('Slide 4 · o que a liderança pode fazer', 'Rotular não ajuda. Perguntar ajuda: o que está pesando?\nExcesso de demandas, pouco controle sobre o próprio trabalho e maus relacionamentos estão entre os fatores de risco psicossocial do guia do Ministério do Trabalho para a NR-01.', '', '', 'Conferido no guia do MTE (2025), p. 8, listagem exemplificativa.'),
+   ('Slide 5 · Escritório do Cuidado + chamada', 'No Escritório do Cuidado, psicólogo, médico e assistente social escutam e acompanham cada pessoa, com bioimpedância e smartwatch no atendimento. O RH recebe só indicadores do grupo, anonimizados.\nSalve este post para a próxima conversa com a liderança.\nPrecisa de ajuda agora? CVV, 188, 24 horas.', '', '', 'Chamada única; CVV em texto pequeno.'),
+   (VIS, 'Carrossel 4:5, 5 slides, simples e focado na informação (direção de 09/12): creme, título em negrito, uma palavra-chave por slide no marca-texto Tiffany, uma foto de pessoa (banco com licença, sem rosto identificável). Sem colagem e sem rabisco.', '', '', ''),
   ],
   legenda='''O cansaço constante não é fraqueza. A OMS descreve 3 sinais de esgotamento ligados ao trabalho.
 
