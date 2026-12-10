@@ -46,35 +46,34 @@ Na sua empresa, a felicidade do time é medida ou só presumida?
 
  dict(id='L07', data=D(12, 9), semana=3, bloco='Compreensão', fmt=TXT, eixo='Produto',
   titulo='Como o cuidado entra na rotina sem atrapalhar o trabalho',
-  sub='Escuta, atendimento, plano e acompanhamento, num programa de 4 meses',
+  sub='Tudo acontece no atendimento: a escuta, o plano e o acompanhamento, num programa de 4 meses',
   validar='Descrição conforme o site (jornada em 4 passos) e o programa de 4 meses (Nina, 13/11). Se o carrossel "Como funciona o cuidado na prática" (Instagram, 03/11) for refeito em quadrado, pode ir como documento em PDF.',
   roteiro=[
    (PRIM, 'Como o cuidado entra na rotina de uma empresa sem atrapalhar o trabalho?', '', '', ''),
-   (DESE, 'Quatro passos: escuta (o que importa para você?), atendimento (médico, psicólogo, assistente social e felicitologista, dentro da empresa ou a distância), plano individual pela Medicina do Estilo de Vida e acompanhamento entre um atendimento e outro, com bioimpedância e smartwatch. No programa de 4 meses: diagnóstico do grupo no 1º mês, Escritório do Cuidado do 1º ao 4º e mensuração no 4º. O RH recebe só indicadores do grupo, anonimizados.', '', '', ''),
+   (DESE, 'Tudo acontece no atendimento (Nina, 10/12: a escuta e o acompanhamento fazem parte dele, não são etapas separadas): dentro da empresa ou a distância, presença semanal ou quinzenal conforme o porte, plantões alternados de médico, psicólogo, assistente social e felicitologista. Começa pela escuta (o que importa para você?), gera o plano individual pela Medicina do Estilo de Vida e segue com o acompanhamento a cada retorno, com bioimpedância no atendimento e smartwatch entre um atendimento e outro. No programa de 4 meses: diagnóstico do grupo no 1º mês, mensuração no 4º. O RH recebe só indicadores do grupo, anonimizados.', '', '', ''),
    (CHAM, 'O que mais dificulta o cuidado com a saúde no dia a dia da sua empresa?', '', '', 'Uma chamada só.'),
    (COM, 'Sem link neste post.', '', '', ''),
-   (TIME, '"Quatro passos, e o mais importante é o primeiro: ouvir."', '', '', ''),
+   (TIME, '"Tudo acontece no atendimento, e ele começa por ouvir."', '', '', ''),
    (FONTE, 'Site da fairjob (página fairhealth) e referencias.md. Sem números.', '', '', ''),
   ],
   legenda='''Como o cuidado entra na rotina de uma empresa sem atrapalhar o trabalho?
 
-No Escritório do Cuidado, funciona assim:
+No Escritório do Cuidado, tudo acontece no atendimento: dentro da empresa ou a distância, com presença semanal ou quinzenal, conforme o porte da empresa. Médico, psicólogo, assistente social e felicitologista atendem em plantões alternados.
 
-1. Escuta. O primeiro encontro é uma conversa. Rotina, trabalho, o que pesa. E a pergunta que guia tudo: o que importa para você?
+O atendimento começa pela escuta. Rotina, trabalho, o que pesa. E a pergunta que guia tudo: o que importa para você?
 
-2. Atendimento. Médico, psicólogo, assistente social e felicitologista, dentro da empresa ou a distância, com presença semanal ou quinzenal, conforme o porte da empresa.
+Dali sai um plano individual, feito com a pessoa, com base nos 7 pilares da Medicina do Estilo de Vida, como sono, alimentação, movimento, estresse e relações.
 
-3. Plano. Cada colaborador sai com um plano individual, feito para a vida dele, com base na Medicina do Estilo de Vida: sono, alimentação, movimento, estresse, relações.
+E o acompanhamento segue a cada retorno. A bioimpedância entra no atendimento, e o smartwatch mostra como foram as semanas entre um atendimento e outro.
 
-4. Acompanhamento. A bioimpedância entra no atendimento, e o smartwatch mostra como foram as últimas semanas. O cuidado continua entre um atendimento e outro.
-
-No programa de quatro meses, isso começa por um diagnóstico do grupo no primeiro mês e termina com a mensuração dos indicadores no quarto. O RH acompanha o que muda no grupo, com indicadores anonimizados. Nenhum dado individual sai do atendimento.
+No programa de 4 meses, isso começa por um diagnóstico do grupo no 1º mês e termina com a mensuração dos indicadores no 4º. O RH acompanha o que muda no grupo, com indicadores anonimizados. Nenhum dado individual sai do atendimento.
 
 Para a empresa, o cuidado passa a acontecer no meio da rotina, e não apesar dela.
 
 O que mais dificulta o cuidado com a saúde no dia a dia da sua empresa?
 
-#fairhealth #saudecorporativa #RH'''),
+#fairhealth #saudecorporativa #RH
+'''),
 
  dict(id='L08', data=D(11, 25), semana=1, bloco='Confiança', fmt='Foto única', eixo='Cases',
   titulo='O primeiro resultado é adesão: como ler o relatório do Escritório do Cuidado',
