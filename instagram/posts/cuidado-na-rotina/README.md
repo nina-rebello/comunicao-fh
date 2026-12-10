@@ -71,7 +71,10 @@ Mande este post para quem cuida do time na sua empresa.
 ## Pendências
 
 - **Data:** em que dia entra no calendário (post extra ou no lugar de um dos já programados).
-- **Fotos:** 3 espaços (capa de fundo inteiro, slide 3 em cima, slide 4 vertical). No banco licenciado
-  (`instagram/marca/fotos-banco/`) há `conversa1.jpg` a `conversa3.jpg`, que podem servir para o slide 3. Imagens sem direitos confirmados não
-  entram no repositório público: vão direto para o Canva.
+- **Fotos (10/12):** a Nina mandou 7 opções. Escolhidas para a prévia: capa, mulher de camisa listrada sorrindo numa
+  conversa (vertical); slide 3, duas mulheres conversando num espaço com plantas e sol (horizontal); slide 4,
+  mão tocando o smartwatch (vertical). As fotos não entram no repositório: a prévia com elas fica no rascunho e,
+  no Canva, elas sobem direto para o design. Falta confirmar a origem e a licença das três. Descartadas: o
+  relógio com "Possible Hypertension" (parece foto de divulgação da Apple, e a tela fala em diagnóstico), as
+  duas imagens de IA (texto deformado na placa e no notebook) e a da mesa de contabilidade (fora do tema).
 - **Fonte:** o design system novo (Onest) ou a Raleway do CLAUDE.md (16/11).
