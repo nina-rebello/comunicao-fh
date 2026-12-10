@@ -200,7 +200,7 @@ Salve este post para a próxima conversa com a liderança.
   palavras='burnout,esgotamento,saúde mental'),
  dict(id='D07', data=D(18), semana=3, bloco='9 · Esgotamento', eixo='Cultura + Produto', fmt=CARR,
   titulo='O que influencia a felicidade dos seus colaboradores?',
-  status='Conteúdo aprovado (10/12): texto v2, sem os controles deslizantes (não há percentuais com fonte), 6 slides, chamada de mandar no lugar do "Comente CUIDADO". Capa em aprovação: três opções em instagram/posts/felicidade-colaboradores/capas.html',
+  status='Conteúdo aprovado (10/12): texto v2, sem os controles deslizantes (não há percentuais com fonte), 6 slides, chamada de mandar no lugar do "Comente CUIDADO". Capa A aprovada (10/12); carrossel desenhado em instagram/posts/felicidade-colaboradores, em aprovação',
   resp='Nina',
   sub='Sono, relações, propósito e contas: o que pesa e quem cuida de cada parte',
   inspiracao='Print "O que influencia sua saúde financeira" + legenda da Nina: "o que influencia a felicidade de seus colaboradores". Os controles deslizantes saíram: sem percentuais com fonte, ficariam sem posição.',
