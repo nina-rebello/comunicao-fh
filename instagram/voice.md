@@ -135,6 +135,9 @@ As skills nunca inventam números. Quando faltar um dado, o roteiro sai com
     de 55 ativos), 210 atendimentos (94,3% presenciais), 96,1% de retorno (49 de 51 com 2 ou mais atendimentos), 48
     smartbands ("smartwatch" nos posts); por tipo, médico 75,2%, psicológico 18,6%, felicitológico 3,8%, serviço social
     2,4%. O nome Chemitec só com autorização dos sócios (decisão de 30/10).
+    **Atenção (Nina, 10/12):** a empresa tem 90 colaboradores, não 55. Os "55 ativos" do relatório não são o quadro
+    total. Não escrever "92,7% dos colaboradores" nem "quase todo o time" até saber qual é a base dos 55. O 96,1% de
+    retorno (49 de 51 pessoas atendidas) e os 210 atendimentos não dependem dessa base.
 - **Estudos externos (números oficiais, do Executive Summary): sempre citar
   a fonte.**
   - −28% de absenteísmo (Harvard Business Review, 2022)

@@ -35,9 +35,10 @@ Arquivos: `slides.html` (texto e layout), `png/` (artes) e `previa.png`.
    ao 4º, mensuração no 4º) · Um programa de 4 meses. / O RH acompanha o grupo em indicadores
    anonimizados. / Nenhum dado individual sai do atendimento. A barra do Escritório é Tiffany; diagnóstico e
    mensuração em verde-profundo. A última frase leva o marca-texto Tiffany.
-6. **A prova e a chamada** · Numa indústria química atendida: 92,7% dos colaboradores usaram o
-   Escritório do Cuidado. 51 de 55 colaboradores ativos. Fonte: relatório do Escritório do Cuidado,
-   01/01 a 23/11/2026. / Mande este post para quem cuida do time na sua empresa.
+6. **A prova e a chamada** · Numa indústria química atendida: 96,1% das pessoas atendidas voltaram para
+   dois ou mais atendimentos. 49 de 51 pessoas atendidas. Fonte: relatório do Escritório do Cuidado,
+   01/01 a 23/11/2026. (Até a v3 era o 92,7% de adesão, "51 de 55 ativos": saiu porque a empresa tem 90
+   colaboradores, segundo a Nina, e "dos colaboradores" dava a entender a empresa toda.) / Mande este post para quem cuida do time na sua empresa.
 
 Saíram da v1: a frase "A principal barreira ao cuidado é o tempo e o acesso" (sem fonte), as tags dos 7
 pilares, a linha dos retornos e a pergunta "O que mais dificulta o cuidado..." (fica na legenda do
@@ -60,7 +61,7 @@ Dali sai um plano individual, feito com a pessoa, com base nos 7 pilares da Medi
 
 No programa de 4 meses, o diagnóstico do grupo vem no 1º mês e a mensuração dos indicadores, no 4º. O RH acompanha o grupo com indicadores anonimizados. Nenhum dado individual sai do atendimento.
 
-Numa indústria química atendida, 92,7% dos colaboradores usaram o Escritório do Cuidado (51 de 55 ativos, relatório do Escritório do Cuidado, 01/01 a 23/11/2026).
+Numa indústria química atendida, 96,1% das pessoas atendidas voltaram para dois ou mais atendimentos (49 de 51, relatório do Escritório do Cuidado, 01/01 a 23/11/2026).
 
 Mande este post para quem cuida do time na sua empresa.
 
