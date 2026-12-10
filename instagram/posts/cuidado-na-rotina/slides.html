@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Cuidado na rotina · carrossel</title>
+<!-- Modelo de conteúdo (10/12): texto aprovado do LinkedIn de 09/12 em formato Instagram.
+     Design system da fairhealth (Onest; Sniglet só no nome da marca). As molduras .foto são espaços em
+     branco para a Nina escolher as imagens; a descrição dentro delas diz o que vai em cada uma. -->
+<link rel="stylesheet" href="../../marca/design-system/tokens.css">
+<link rel="stylesheet" href="../../marca/design-system/components/bundle.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#cfcfcf;font-family:var(--font-sans);color:var(--verde-tinta)}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;margin:0 auto 40px;background:var(--creme)}
+.slide.off{background:var(--off-white)}
+.slide.tif{background:var(--tiffany)}
+.slide.verde{background:var(--verde-profundo);color:var(--branco)}
+
+/* tipografia do carrossel (a escala do design system, ampliada para a tela do celular) */
+.rot{position:absolute;left:88px;top:96px;font:800 22px/1.2 var(--font-sans);letter-spacing:.1em;text-transform:uppercase;color:var(--verde-profundo)}
+.verde .rot{color:var(--menta)}
+.tif .rot{color:var(--verde-tinta)}
+.tit{font:800 72px/1.06 var(--font-sans);letter-spacing:-.01em}
+.sub{font:700 38px/1.25 var(--font-sans)}
+.txt{font:400 34px/1.42 var(--font-sans)}
+.txt b{font-weight:700}
+.peq{font:500 22px/1.4 var(--font-sans);color:var(--text-muted)}
+.abs{position:absolute}
+.mk{background:var(--tiffany);padding:0 12px;margin:0 -12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.verde .mk{color:var(--verde-tinta)}
+
+/* assinatura */
+.marca-rod{position:absolute;left:88px;bottom:64px;font:400 34px/1 var(--font-brand);color:var(--verde-tinta)}
+.verde .marca-rod{color:var(--branco)}
+
+/* espaço de foto (em branco, para a Nina) */
+.foto{position:absolute;background:var(--branco);border:3px dashed rgba(31,58,54,.28);border-radius:var(--radius-lg);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px}
+.foto.sangra{border-radius:0;border-left:0;border-right:0;border-top:0}
+.foto .f1{font:800 20px/1.2 var(--font-sans);letter-spacing:.12em;color:var(--verde-profundo);opacity:.7}
+.foto .f2{font:500 24px/1.4 var(--font-sans);color:var(--text-muted);margin-top:12px;max-width:620px}
+
+/* tags maiores, para a tela do celular */
+.tags{position:absolute;display:flex;flex-wrap:wrap;gap:16px}
+.tg{display:inline-flex;align-items:center;height:68px;padding:0 30px;border-radius:var(--radius-pill);font:700 28px/1 var(--font-sans);white-space:nowrap}
+.tg.cont{border:2.5px solid var(--verde-tinta)}
+.tg.bra{background:var(--branco);color:var(--verde-tinta)}
+.tg.tif{background:var(--tiffany);color:var(--verde-tinta)}
+.tg.ver{background:var(--verde-profundo);color:var(--branco)}
+</style>
+</head>
+<body>
+
+<!-- 1 · CAPA -->
+<section class="slide" id="s01">
+  <p class="rot">Escritório do Cuidado</p>
+  <h1 class="tit abs" style="left:88px;top:150px;width:940px;font-size:80px">Como o cuidado entra<br>na rotina sem<br><span class="mk">atrapalhar o trabalho.</span></h1>
+  <p class="sub abs" style="left:88px;top:466px;width:904px">Tudo acontece no atendimento.</p>
+  <div class="foto" style="left:88px;top:584px;width:904px;height:616px">
+    <p class="f1">FOTO</p>
+    <p class="f2">Colaborador sendo atendido dentro da empresa, no meio do expediente. Pessoa real, luz natural.</p>
+  </div>
+  <p class="marca-rod" style="bottom:56px">fairhealth</p>
+</section>
+
+<!-- 2 · POR QUE DENTRO DA EMPRESA -->
+<section class="slide off" id="s02">
+  <p class="rot">Por que dentro da empresa</p>
+  <h2 class="tit abs" style="left:88px;top:150px;width:904px">A principal barreira ao cuidado é o tempo e o acesso.</h2>
+  <div class="fh-card fh-card--branco abs" style="left:88px;top:430px;width:904px;padding:48px 56px 44px">
+    <p class="rotulo" style="font-size:20px;color:var(--verde-profundo)">NUMA INDÚSTRIA QUÍMICA ATENDIDA</p>
+    <p class="numero" style="color:var(--verde-profundo);margin-top:16px;font-size:136px">92,7%</p>
+    <p class="txt" style="margin-top:16px;width:760px">dos colaboradores usaram o <b>Escritório do Cuidado</b>.</p>
+    <div id="grade" style="display:grid;grid-template-columns:repeat(11,40px);gap:18px 26px;margin-top:36px"></div>
+    <p class="peq" style="margin-top:28px;width:760px">51 de 55 colaboradores ativos. Fonte: relatório do Escritório do Cuidado, 01/01 a 23/11/2026.</p>
+  </div>
+  <p class="marca-rod">fairhealth</p>
+</section>
+
+<!-- 3 · ONDE E COM QUEM -->
+<section class="slide" id="s03">
+  <p class="rot">Onde e com quem</p>
+  <h2 class="tit abs" style="left:88px;top:150px;width:904px">Dentro da empresa <br>ou a distância.</h2>
+  <p class="txt abs" style="left:88px;top:340px;width:860px">Presença semanal ou quinzenal, conforme o porte da empresa.</p>
+  <p class="rotulo abs" style="left:88px;top:490px;font-size:20px;color:var(--verde-profundo)">QUEM ATENDE</p>
+  <div class="tags" style="left:88px;top:540px;width:930px;gap:14px 12px">
+    <span class="tg ver">Médico</span>
+    <span class="tg tif">Psicólogo</span>
+    <span class="tg tif">Assistente social</span>
+    <span class="tg tif">Felicitologista</span>
+  </div>
+  <p class="txt abs" style="left:88px;top:636px;width:860px">Em plantões alternados.</p>
+  <div class="foto" style="left:88px;top:744px;width:904px;height:456px">
+    <p class="f1">FOTO</p>
+    <p class="f2">O time de atendimento na empresa (ou um plantão acontecendo numa sala da própria empresa).</p>
+  </div>
+  <p class="marca-rod">fairhealth</p>
+</section>
+
+<!-- 4 · A ESCUTA -->
+<section class="slide off" id="s04">
+  <div class="foto sangra" style="left:0;top:0;width:1080px;height:640px">
+    <p class="f1">FOTO</p>
+    <p class="f2">Duas pessoas conversando num atendimento: o rosto de quem ouve. Pessoas reais, sem jaleco de consultório.</p>
+  </div>
+  <p class="rot" style="top:704px">A escuta</p>
+  <h2 class="tit abs" style="left:88px;top:752px;width:904px">O atendimento começa pela escuta.</h2>
+  <p class="txt abs" style="left:88px;top:928px;width:880px">Rotina, trabalho, o que pesa. E a pergunta que guia tudo:</p>
+  <p class="sub abs" style="left:88px;top:1060px;font-size:50px;font-weight:800"><span class="mk fh-mk--pilula" style="padding:2px 22px;margin:0 -22px">o que importa para você?</span></p>
+  <p class="marca-rod">fairhealth</p>
+</section>
+
+<!-- 5 · O PLANO -->
+<section class="slide tif" id="s05">
+  <p class="rot">O plano</p>
+  <h2 class="tit abs" style="left:88px;top:150px;width:904px">Dali sai um plano individual, feito com a pessoa.</h2>
+  <p class="txt abs" style="left:88px;top:430px;width:880px">A base são os <b>7 pilares da Medicina do Estilo de Vida</b>.</p>
+  <div class="tags" style="left:88px;top:580px;width:930px;gap:22px 16px">
+    <span class="tg bra" style="height:80px;font-size:32px;padding:0 34px">Alimentação saudável</span>
+    <span class="tg bra" style="height:80px;font-size:32px;padding:0 34px">Movimento</span>
+    <span class="tg bra" style="height:80px;font-size:32px;padding:0 34px">Sono de qualidade</span>
+    <span class="tg bra" style="height:80px;font-size:32px;padding:0 34px">Gerenciamento de estresse</span>
+    <span class="tg bra" style="height:80px;font-size:32px;padding:0 34px">Manejo de vícios</span>
+    <span class="tg bra" style="height:80px;font-size:32px;padding:0 34px">Relacionamentos</span>
+    <span class="tg bra" style="height:80px;font-size:32px;padding:0 34px">Espiritualidade e propósito</span>
+  </div>
+  <p class="marca-rod">fairhealth</p>
+</section>
+
+<!-- 6 · O ACOMPANHAMENTO -->
+<section class="slide off" id="s06">
+  <p class="rot">O acompanhamento</p>
+  <h2 class="tit abs" style="left:88px;top:150px;width:904px">O acompanhamento segue a cada retorno.</h2>
+  <!-- linha dos retornos: pontos = atendimentos; trilha tiffany = semanas no smartwatch -->
+  <svg class="abs" style="left:88px;top:370px" width="904" height="250" viewBox="0 0 904 250">
+    <line x1="24" y1="150" x2="880" y2="150" stroke="#9FC5BD" stroke-width="10" stroke-linecap="round"/>
+    <g fill="#2F6B64"><circle cx="24" cy="150" r="24"/><circle cx="309" cy="150" r="24"/><circle cx="594" cy="150" r="24"/><circle cx="880" cy="150" r="24"/></g>
+    <g fill="#F6F8F7"><circle cx="24" cy="150" r="9"/><circle cx="309" cy="150" r="9"/><circle cx="594" cy="150" r="9"/><circle cx="880" cy="150" r="9"/></g>
+  </svg>
+  <span class="tg ver abs" style="left:88px;top:420px;height:60px;font-size:24px;padding:0 24px">bioimpedância</span>
+  <span class="tg tif abs" style="left:460px;top:420px;height:60px;font-size:24px;padding:0 24px">smartwatch</span>
+  <p class="peq abs" style="left:88px;top:578px;color:var(--verde-profundo);font-weight:700">atendimento</p>
+  <p class="peq abs" style="left:397px;top:578px;transform:translateX(-50%);color:var(--verde-profundo);font-weight:700">retorno</p>
+  <p class="peq abs" style="left:682px;top:578px;transform:translateX(-50%);color:var(--verde-profundo);font-weight:700">retorno</p>
+  <p class="peq abs" style="left:968px;top:578px;transform:translateX(-50%);color:var(--verde-profundo);font-weight:700">retorno</p>
+  <p class="txt abs" style="left:88px;top:676px;width:880px">A <b>bioimpedância</b> entra no atendimento. O <b>smartwatch</b> mostra as semanas entre um atendimento e outro.</p>
+  <div class="foto" style="left:88px;top:880px;width:904px;height:340px">
+    <p class="f1">FOTO</p>
+    <p class="f2">Smartwatch no pulso de um colaborador, no trabalho (ou a bioimpedância no atendimento).</p>
+  </div>
+  <p class="marca-rod" style="display:none">fairhealth</p>
+</section>
+
+<!-- 7 · O PROGRAMA E O RH -->
+<section class="slide verde" id="s07">
+  <p class="rot">O programa e o RH</p>
+  <h2 class="tit abs" style="left:88px;top:150px;width:904px">Um programa de 4 meses.</h2>
+  <!-- régua dos 4 meses -->
+  <div class="abs" style="left:88px;top:300px;width:904px">
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);font:700 24px/1 var(--font-sans);color:var(--menta)">
+      <span>1º mês</span><span>2º mês</span><span>3º mês</span><span>4º mês</span>
+    </div>
+    <div style="position:relative;height:300px;margin-top:20px;border-top:2px solid rgba(255,255,255,.35)">
+      <div style="position:absolute;left:226px;top:0;bottom:0;border-left:2px dashed rgba(255,255,255,.18)"></div>
+      <div style="position:absolute;left:452px;top:0;bottom:0;border-left:2px dashed rgba(255,255,255,.18)"></div>
+      <div style="position:absolute;left:678px;top:0;bottom:0;border-left:2px dashed rgba(255,255,255,.18)"></div>
+      <div style="position:absolute;left:0;top:30px;width:214px;height:68px;border-radius:999px;background:var(--branco);color:var(--verde-tinta);font:700 24px/68px var(--font-sans);padding-left:26px">Diagnóstico</div>
+      <div style="position:absolute;left:0;top:116px;width:904px;height:68px;border-radius:999px;background:var(--tiffany);color:var(--verde-tinta);font:700 26px/68px var(--font-sans);padding-left:26px">Escritório do Cuidado</div>
+      <div style="position:absolute;left:690px;top:202px;width:214px;height:68px;border-radius:999px;background:var(--branco);color:var(--verde-tinta);font:700 24px/68px var(--font-sans);padding-left:26px">Mensuração</div>
+    </div>
+  </div>
+  <p class="txt abs" style="left:88px;top:720px;width:880px;color:var(--branco)">Diagnóstico do grupo no 1º mês, Escritório do Cuidado do 1º ao 4º, mensuração no 4º.</p>
+  <p class="txt abs" style="left:88px;top:880px;width:880px;color:var(--branco)">O RH acompanha o grupo em indicadores anonimizados.</p>
+  <p class="sub abs" style="left:88px;top:1000px;width:904px;font-size:44px;font-weight:800;line-height:1.3"><span class="mk">Nenhum dado individual</span><br><span class="mk">sai do atendimento.</span></p>
+  <p class="marca-rod">fairhealth</p>
+</section>
+
+<!-- 8 · CHAMADA -->
+<section class="slide" id="s08">
+  <h2 class="tit abs" style="left:88px;top:150px;width:904px">O que mais dificulta o cuidado com a saúde no dia a dia da sua empresa?</h2>
+  <div class="abs" style="left:88px;top:600px;width:120px;height:6px;background:var(--verde-profundo)"></div>
+  <p class="sub abs" style="left:88px;top:650px;width:860px;font-size:42px">Mande este post para quem cuida do time na sua empresa.</p>
+  <img class="abs" src="../../marca/design-system/assets/Logos/logo-circulo.png" alt="fairhealth" style="left:448px;top:1000px;width:184px;height:auto">
+</section>
+
+<script>
+// grade de 55 pontos: 51 contados (tiffany), 4 não contados (menta-clara)
+const g = document.getElementById('grade');
+for (let i = 0; i < 55; i++) {
+  const d = document.createElement('span');
+  d.style.cssText = 'width:40px;height:40px;border-radius:50%;background:' + (i < 51 ? 'var(--tiffany)' : 'var(--menta-clara)');
+  g.appendChild(d);
+}
+</script>
+</body>
+</html>
