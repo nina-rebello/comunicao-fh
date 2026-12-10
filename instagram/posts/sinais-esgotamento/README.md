@@ -6,7 +6,9 @@ Instagram, domingo 14/12, carrossel de 7 slides. O texto e a legenda estão em
 ## Status
 
 - Conteúdo aprovado pela Nina em 10/12, com a chamada "Salve este post" no slide 7.
-- Capa em aprovação (10/12): três opções em `capas.html`. Os outros slides só são desenhados depois que a capa for aprovada.
+- Capa (10/12): a Nina pediu foto inteira no fundo (opção D de `capas.html`). Foto escolhida: a que ela mandou, da mulher na
+  cadeira do escritório com uma pasta no rosto. Origem e licença a confirmar; por isso a foto não está no repositório.
+  Os outros slides só são desenhados depois que a capa for aprovada.
 - Falta a revisão clínica dos slides 2 a 5 (Dr. Ronald ou a psicóloga).
 
 ## Opções de capa
@@ -15,7 +17,8 @@ Instagram, domingo 14/12, carrossel de 7 slides. O texto e a legenda estão em
 | --- | --- |
 | A | Foto em cima (`fotos-banco/estresse.jpg`, Unsplash, pessoa coberta de post-its, sem rosto) e título no creme. |
 | B | Tipográfica: "3" grande em verde-profundo, título, fio Tiffany, "não é fraqueza" no marca-texto Tiffany. Fundo creme. |
-| C | A mesma da B no fundo Tiffany, com o marca-texto em verde-profundo e letra branca. Sugerida. |
+| C | A mesma da B no fundo Tiffany, com o marca-texto em verde-profundo e letra branca. |
+| D | Foto inteira no fundo, título e "não é fraqueza" no alto, sobre o fundo branco da foto. Escolha da Nina. |
 
 Inspiração: os posts "Esgotamento emocional" e "Bournout em mulheres multitarefas" (`instagram/inspiracoes-dezembro.md`).
 Deles ficam o destaque na palavra e a frase "o cansaço constante não é fraqueza". O azul do marca-texto vira Tiffany, e a
