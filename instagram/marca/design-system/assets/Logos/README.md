@@ -1,0 +1,1 @@
+Logos da família fairjob. `logo-circulo.png` é o logo principal da fairhealth e `logo-coracao.png` a versão coração, com fundo transparente; os logos de fairdata, fairedu e fairtrust servem para mostrar o ecossistema. São imagens coloridas (não são de uma só tinta). Os arquivos têm resolução baixa: use em tamanhos pequenos e peça o vetor para impressão ou telas grandes.

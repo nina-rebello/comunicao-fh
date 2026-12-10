@@ -1,0 +1,56 @@
+/* fairhealth — generated from tokens.json */
+:root, [data-theme="light"] {
+  --tiffany: #9FC5BD;
+  --verde-profundo: #2F6B64;
+  --verde-tinta: #1F3A36;
+  --menta: #BFE0D9;
+  --menta-clara: #DDEFEA;
+  --lente: #5FA89A;
+  --creme: #EDECE5;
+  --off-white: #F6F8F7;
+  --branco: #FFFFFF;
+  --surface: var(--branco);
+  --text: var(--verde-tinta);
+  --text-muted: #52645f;
+  --accent: var(--tiffany);
+  --on-accent: var(--verde-tinta);
+  --detail: var(--verde-profundo);
+  --shadow-card: 0 14px 40px rgba(31,58,54,0.14);
+}
+[data-theme="verde"] {
+  --surface: var(--verde-profundo);
+  --text: var(--branco);
+  --text-muted: #dceeea;
+  --accent: var(--tiffany);
+  --on-accent: var(--verde-tinta);
+  --detail: var(--menta);
+}
+:root {
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-6: 48px;
+  --space-8: 64px;
+  --space-12: 96px;
+  --radius-none: 0;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+  --font-brand: "Sniglet", "Onest", system-ui, sans-serif;
+  --font-sans: "Onest", system-ui, sans-serif;
+}
+.marca { font-family: var(--font-brand); font-size: 64px; line-height: 1; font-weight: 400; }
+.display { font-family: var(--font-sans); font-size: 76px; line-height: 1.06; font-weight: 800; }
+.titulo { font-family: var(--font-sans); font-size: 56px; line-height: 1.1; font-weight: 800; }
+.subtitulo { font-family: var(--font-sans); font-size: 32px; line-height: 1.25; font-weight: 700; }
+.corpo { font-family: var(--font-sans); font-size: 24px; line-height: 1.45; font-weight: 400; }
+.legenda { font-family: var(--font-sans); font-size: 18px; line-height: 1.4; font-weight: 500; }
+.rotulo { font-family: var(--font-sans); font-size: 16px; line-height: 1.2; font-weight: 800; letter-spacing: 0.1em; }
+.numero { font-family: var(--font-sans); font-size: 150px; line-height: 1; font-weight: 800; }
+@font-face { font-family: "Sniglet"; src: url("fonts/sniglet-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Onest"; src: url("fonts/onest-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Onest"; src: url("fonts/onest-latin-500-normal.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Onest"; src: url("fonts/onest-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Onest"; src: url("fonts/onest-latin-800-normal.woff2") format("woff2"); font-weight: 800; font-style: normal; font-display: swap; }

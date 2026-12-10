@@ -13,7 +13,8 @@ da marca) e `voice.md` (como falamos, o que não se diz e como traduzir o posici
 | Escrever no tom da marca e saber o que pode ou não ser dito | `voice.md` |
 | Contar a história e explicar o Escritório do Cuidado | `essencia.md` |
 | Criar as peças (visual, modelos, formatos e margens) | `diretrizes-criativas.md` |
-| Apresentar a marca e usar como base de todo post (brand book consolidado, 19 slides) | `marca/brandbook/brandbook.html` e `marca/brandbook/fairhealth-brandbook.pdf` (gerar com `node instagram/marca/brandbook/render.mjs`) |
+| Apresentar a marca e usar como base de todo post (brand book consolidado, 12 slides) | `marca/brandbook/brandbook.html` e `marca/brandbook/fairhealth-brandbook.pdf` (gerar com `node instagram/marca/brandbook/render.mjs`) |
+| Consultar valores, elementos gráficos, logos e fontes da marca (design system) | `marca/design-system/` (comece por `README.md`) |
 | Ver a identidade visual (brand book com modelos e exemplos de uso) | `marca/identidade-visual-v6.html` (atual: v1 + foto em faixa + tiffany no detalhe + Luz tiffany + aba Elementos gráficos), `marca/identidade-visual-v5.html`, `marca/identidade-visual-v4.html`, `marca/identidade-visual-v3.html`, `marca/identidade-visual.html` (v1) e `marca/identidade-visual-v2.html` (recusada) · https://claude.ai/artifact/DgAhEQ2eVjEwbBHBj2JGof |
 | Consultar o Design System e o mood board da marca (privado, no claude.ai) | https://claude.ai/artifact/RMM23SD9UBeFiuXWh78pn8 |
 | Pedir ao Claude o Design System (prompt pronto) | `prompt-design-system.md` |

@@ -1,0 +1,16 @@
+.fh-tag{display:inline-flex;align-items:center;height:56px;padding:0 var(--space-3);border-radius:var(--radius-pill);font:700 22px/1 var(--font-sans);white-space:nowrap}
+.fh-tag--tiffany{background:var(--tiffany);color:var(--verde-tinta)}
+.fh-tag--verde{background:var(--verde-profundo);color:var(--branco)}
+.fh-tag--contorno{border:2px solid var(--verde-tinta);color:var(--verde-tinta);background:transparent}
+.fh-mk{background:var(--tiffany);color:var(--verde-tinta);padding:0 12px;margin:0 -12px;border-radius:var(--radius-none)}
+.fh-mk--pilula{border-radius:var(--radius-pill);padding:0 18px;margin:0 -18px}
+.fh-card{box-sizing:border-box;width:360px;padding:var(--space-4);border-radius:var(--radius-lg);font-family:var(--font-sans)}
+.fh-card--branco{background:var(--branco);color:var(--verde-tinta);box-shadow:var(--shadow-card)}
+.fh-card--tiffany{background:var(--tiffany);color:var(--verde-tinta)}
+.fh-card--verde{background:var(--verde-profundo);color:var(--branco)}
+.fh-card__t{font:800 26px/1.15 var(--font-sans);margin-bottom:var(--space-2)}
+.fh-card__n{font:800 88px/1 var(--font-sans)}
+.fh-card--branco .fh-card__n{color:var(--verde-profundo)}.fh-card--tiffany .fh-card__n{color:var(--verde-tinta)}.fh-card--verde .fh-card__n{color:var(--menta)}
+.fh-card__u{font-size:44px}
+.fh-card__d{font:500 20px/1.4 var(--font-sans);margin-top:var(--space-1)}
+.fh-card__f{font:500 15px/1.3 var(--font-sans);opacity:.75;margin-top:var(--space-3)}
