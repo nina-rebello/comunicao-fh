@@ -18,7 +18,8 @@ body{background:#d5d8d6;font-family:Onest,sans-serif;color:var(--texto)}
 .tx{position:absolute;font-size:30px;line-height:1.45;font-weight:500}
 .tx b{font-weight:800}
 .ser{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400}
-.mk{background-color:#9FC5BD;color:#1F3A36;padding:0 12px;margin:0 -12px;border-radius:9px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.mk{background-color:#9FC5BD;color:#1F3A36;padding:0 12px;margin:0 -12px;}
+.mk.p{border-radius:999px;padding:0 18px;margin:0 -18px}
 .sw{position:absolute;width:300px;height:520px;border-radius:6px}
 .sw i{position:absolute;right:22px;bottom:20px;font-style:normal;font-size:22px;font-weight:600}
 .cp{position:absolute;font-size:22px;line-height:1.45;font-weight:500;padding-left:18px;border-left:2px solid var(--texto)}
