@@ -89,6 +89,12 @@ Dezembro está em `marketing/Cronograma_Reels_02-12_a_30-12.xlsx`. A planilha do
   do chefe médico, via Nina, 12/11). O nome é "smartwatch"; o "por 48 horas" não está no site e não entra.
 - O verificador não reconhece chamadas em português ("link da bio"); o aviso de "sem chamada" nesse caso é falso.
 
+## LinkedIn (pedido da Nina, 10/12)
+
+O LinkedIn não tem post novo. Toda segunda a página publica a adaptação do **principal post do Instagram** (o que mais tiver a
+ver com RH e liderança), em documento PDF e com a legenda adaptada (`linkedin/README.md`). Não escreva conteúdo que exista só no
+LinkedIn. Texto que sobrar vai para `marketing/ferramentas/banco_janeiro.py` (conteúdo guardado para o mês seguinte).
+
 ## Carrosséis (pedido da Nina, 20/10)
 
 - Todo carrossel começa pela skill **ig-carousel** (`.claude/skills/ig-carousel`) para a estrutura e o texto: capa

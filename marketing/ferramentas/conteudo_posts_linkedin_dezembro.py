@@ -11,9 +11,14 @@ import datetime as dt
 
 D = lambda m, d: dt.date(2026, m, d)
 TXT = 'Texto'
+DOC = 'Documento PDF'
+ORIG = 'Origem (post do Instagram)'
 PRIM, DESE, CHAM, COM, TIME, FONTE = ('Primeira linha (antes do "ver mais")', 'Desenvolvimento', 'Chamada (pergunta final)',
                                        'Primeiro comentário (da página, logo depois de publicar)', 'Para o time compartilhar', 'Fontes')
 H3 = '#fairhealth #saudecorporativa #gestaodepessoas'
+# 10/12 (Nina): o LinkedIn de segunda NÃO tem post novo. Toda segunda adapta o principal post do Instagram (o que tiver mais a ver com RH e
+# liderança), como documento em PDF (o mesmo carrossel) com a legenda adaptada. Os textos só do LinkedIn que sobraram foram para
+# marketing/ferramentas/banco_janeiro.py.
 
 POSTS = [
  dict(id='L06', data=D(12, 2), semana=2, bloco='Atualidade', fmt=TXT, eixo='Notícias + Institucional',
@@ -104,83 +109,81 @@ Na sua empresa, qual indicador mostra hoje se o programa de saúde está sendo u
 
 #fairhealth #saudecorporativa #gestaodepessoas'''),
 
- dict(id='L11', data=D(12, 14), semana=4, bloco='Compreensão', fmt=TXT, eixo='Produto',
-  titulo='Plano individualizado: o cuidado que cabe na vida de cada colaborador',
-  sub='Como o plano nasce da escuta, como é acompanhado e o que o RH enxerga',
-  validar='Descrição conforme o site (plano individual por dimensão da MEV, acompanhamento contínuo) e o Instagram de 16/10 e 03/11. O depoimento A1 já foi usado em 03/11; formato dos depoimentos com o Dr. Ronald (CFM) segue pendente. Imagem opcional: a arte do triângulo (plano de cuidado, saúde integral, qualidade de vida) do Instagram de 16/10, refeita em quadrado. Substitui os 7 pilares (Nina, 25/11: preferiu falar do plano individualizado).',
+ dict(id='L11', data=D(12, 14), semana=3, bloco='Compreensão', fmt=DOC, eixo='Produto',
+  titulo='Como o cuidado entra na rotina sem atrapalhar o trabalho',
+  sub='O carrossel do Instagram de 11/12 como documento em PDF, com a legenda adaptada para o LinkedIn',
+  origem='Adaptação do carrossel "Cuidado na rotina" (Instagram, 11/12). Documento PDF: os mesmos 6 slides 4:5 (instagram/posts/cuidado-na-rotina/), título do documento "Como o cuidado entra na rotina sem atrapalhar o trabalho".',
+  validar='Aprovação do carrossel do Instagram (Nina). Gerar o PDF com instagram/ferramentas/pdf.mjs. O texto de 09/12 (L07) já falou do tema: a legenda de 14/12 é nova e curta, e o documento traz o visual. Dados de cliente liberados pelos sócios.',
   roteiro=[
-   (PRIM, 'Programa de saúde igual para todo mundo costuma durar pouco. O que dura é o plano que cabe na vida de cada pessoa.', '', '', ''),
-   (DESE, 'No Escritório do Cuidado, cada colaborador sai do primeiro atendimento com um plano individualizado de cuidado. Ele nasce da escuta (o que importa para você?), é combinado com a pessoa, tem a Medicina do Estilo de Vida como base e cabe na rotina real. O cuidado continua entre um atendimento e outro, com bioimpedância e smartwatch, e o plano é revisto a cada retorno (depoimento A1). Para a empresa: quem tem um plano que cabe na rotina volta, e por isso adesão é o primeiro número a olhar. O RH vê o grupo em indicadores anonimizados, nunca o plano de alguém.', '', '', ''),
-   (CHAM, 'O programa de saúde da sua empresa pergunta o que importa para cada pessoa?', '', '', 'Uma chamada só.'),
+   (ORIG, 'Adaptação do carrossel "Cuidado na rotina" (Instagram, 11/12). Documento PDF: os mesmos 6 slides 4:5 (instagram/posts/cuidado-na-rotina/), título do documento "Como o cuidado entra na rotina sem atrapalhar o trabalho".', '', '', 'LinkedIn não tem post novo: é o principal post do Instagram, adaptado.'),
+   (PRIM, 'O cuidado que dura é o que entra na rotina da empresa sem atrapalhar o trabalho.', '', '', ''),
+   (DESE, 'Tudo acontece no atendimento: dentro da empresa ou a distância, com presença semanal ou quinzenal e médico, psicólogo, assistente social e felicitologista em plantões alternados. Começa pela escuta (o que importa para você?), vira um plano individual pela MEV, e a cada retorno o acompanhamento segue, com bioimpedância no atendimento e smartwatch entre um atendimento e outro. Programa de 4 meses; o RH recebe indicadores anonimizados. Prova: 96,1% de retorno numa indústria química atendida.', '', '', ''),
+   (CHAM, 'O que mais dificulta o cuidado com a saúde no dia a dia da sua empresa?', '', '', 'Uma chamada só.'),
    (COM, 'Sem link neste post.', '', '', ''),
-   (TIME, '"Um plano que não cabe na rotina vira culpa. Um que cabe vira hábito."', '', '', 'Só se o profissional concordar com a frase.'),
-   (FONTE, 'Site da fairjob (Plano Individual do Cuidado por dimensão da MEV; acompanhamento contínuo), Instagram de 16/10 e de 03/11, depoimento A1 (instagram/depoimentos.md). Retorno de 96,1% (49 de 51 voltaram 2 vezes ou mais): relatório do Escritório do Cuidado de uma indústria química atendida, 01/01 a 23/11/2026, o mesmo do Instagram de 27/11 e do LinkedIn de 25/11. "Consulta" trocada por "atendimento" (Nina, 09/12).', '', '', ''),
+   (FONTE, 'Site da fairjob; programa de 4 meses (Nina, 13/11); relatório de uma indústria química atendida, 01/01 a 23/11/2026.', '', '', ''),
   ],
-  legenda='''Programa de saúde igual para todo mundo costuma durar pouco. O que dura é o plano que cabe na vida de cada pessoa.
+  legenda='''O cuidado que dura é o que entra na rotina da empresa sem atrapalhar o trabalho.
 
-No Escritório do Cuidado, cada colaborador sai do primeiro atendimento com um plano individualizado de cuidado. Ele nasce da escuta: a conversa começa com uma pergunta, o que importa para você?, e o plano é combinado com a pessoa, e não entregue pronto.
+No Escritório do Cuidado, tudo acontece no atendimento: dentro da empresa ou a distância, com presença semanal ou quinzenal. Médico, psicólogo, assistente social e felicitologista atendem em plantões alternados.
 
-A base é a Medicina do Estilo de Vida, com o cuidado organizado pelos 7 pilares, como sono, alimentação, movimento, estresse e relações. E o plano cabe na rotina real. Pode ser dormir 30 minutos mais cedo ou almoçar longe da mesa. Como disse uma colaboradora atendida: "Não é aquela dieta impossível de fazer. É algo pra vida."
+Ele começa pela escuta e pela pergunta que guia tudo: o que importa para você? Dali sai um plano individual, feito com a pessoa, com base nos 7 pilares da Medicina do Estilo de Vida. A cada retorno o acompanhamento continua, com a bioimpedância no atendimento e o smartwatch mostrando as semanas entre um atendimento e outro.
 
-O cuidado não termina no atendimento. A bioimpedância e o smartwatch mostram como foram as últimas semanas, e a cada retorno, ao longo dos 4 meses do programa, o plano é revisto, no caminho rumo à saúde integral e à qualidade de vida.
+No programa de 4 meses, o diagnóstico do grupo vem no 1º mês e a mensuração dos indicadores, no 4º. O RH acompanha o grupo em indicadores anonimizados, e nenhum dado individual sai do atendimento.
 
-Para a empresa, a consequência é prática: quem tem um plano que cabe na rotina volta. No relatório de uma indústria química atendida (janeiro a novembro de 2026), 96,1% de quem foi atendido voltou duas vezes ou mais. Por isso, adesão é o primeiro número que olhamos. E o RH enxerga o grupo em indicadores anonimizados, nunca o plano de ninguém.
+Numa indústria química atendida, 96,1% das pessoas atendidas voltaram para dois ou mais atendimentos (49 de 51, relatório do Escritório do Cuidado, 01/01 a 23/11/2026).
 
-O programa de saúde da sua empresa pergunta o que importa para cada pessoa?
+O que mais dificulta o cuidado com a saúde no dia a dia da sua empresa?
 
-#fairhealth #saudecorporativa #medicinadoestilodevida'''),
- dict(id='L09', data=D(12, 21), semana=5, bloco='Confiança', fmt=TXT, eixo='Produto',
-  titulo='Como levar o cuidado para a sua empresa em janeiro',
-  sub='Conversa, proposta personalizada e implementação, para quem fecha o planejamento de 2027',
-  validar='Página de contato do Escritório do Cuidado no ar até 21/12, com UTM do LinkedIn (sem diagnóstico gratuito). Semana do Natal: alcance menor. Só o que está no site: conversa, proposta personalizada, implementação. Sem preço e sem prazo além do que está no site.',
+#fairhealth #saudecorporativa #escritoriodocuidado'''),
+ dict(id='L10', data=D(12, 21), semana=4, bloco='Atualidade', fmt=DOC, eixo='Notícias + Produto',
+  titulo='O cansaço constante não é fraqueza: 3 sinais de esgotamento que a OMS descreve',
+  sub='O carrossel do Instagram de 14/12 como documento em PDF, com o olhar do gestor',
+  origem='Adaptação do carrossel "3 sinais de esgotamento no trabalho que a OMS descreve" (Instagram, 14/12), o post da semana mais ligado a RH e liderança. Documento PDF com os mesmos slides.',
+  validar='Aprovação do carrossel do Instagram (texto v2, 10/12). Texto da OMS (CID-11) e da NR-01 conferidos nos originais. Revisão do Dr. Ronald ou da psicóloga (sem rótulo de diagnóstico). Semana do Natal: alcance menor.',
   roteiro=[
-   (PRIM, 'Começar a cuidar do seu time em janeiro é mais simples do que parece.', '', '', ''),
-   (DESE, 'Três passos: uma conversa para entender o time e o que pesa hoje; uma proposta personalizada, sob medida; implementação, com onboarding e primeiros atendimentos. O programa dura 4 meses: diagnóstico do grupo no 1º mês, Escritório do Cuidado do 1º ao 4º e mensuração dos indicadores no 4º.', '', '', ''),
-   (CHAM, 'Se a saúde do time está nos planos de 2027, o link para falar com a gente está no primeiro comentário.', '', '', 'Uma chamada só (convite).'),
-   (COM, 'Para conversar com a gente sobre o Escritório do Cuidado na sua empresa: https://www.fairhealth.com.br/?utm_source=linkedin&utm_medium=organico&utm_campaign=post-09 [CONFIRMAR o endereço antes de publicar]', '', '', ''),
-   (TIME, '"Se você é de RH e está fechando o planejamento do ano, esse é um bom momento para conversarmos."', '', '', ''),
-   (FONTE, 'Executive Summary (conversa, proposta, implementação), site da fairjob e programa de 4 meses (Nina, 13/11).', '', '', ''),
-  ],
-  legenda='''Começar a cuidar do seu time em janeiro é mais simples do que parece.
-
-Nas últimas semanas, contamos aqui o que é o Escritório do Cuidado, como ele entra na rotina de quem trabalha e o que os números de uma indústria atendida mostram. Para levar isso à sua empresa, são três passos:
-
-1. Uma conversa. Para entender o seu time, a rotina da empresa e o que mais pesa hoje.
-
-2. Proposta personalizada. Um programa sob medida para o seu time.
-
-3. Implementação. Onboarding e primeiros atendimentos, com acompanhamento do RH desde o início.
-
-O programa dura quatro meses: diagnóstico do grupo no primeiro mês, Escritório do Cuidado do primeiro ao quarto mês, com Medicina do Estilo de Vida, bioimpedância e smartwatch, e mensuração dos indicadores no quarto.
-
-Se a saúde do seu time está nos planos de 2027, o link para falar com a gente está no primeiro comentário.
-
-#fairhealth #saudecorporativa #RH'''),
-
- dict(id='L10', data=D(12, 28), semana=6, bloco='Atualidade', fmt=TXT, eixo='Notícias + Produto',
-  titulo='O cansaço constante não é fraqueza',
-  sub='Os 3 sinais de esgotamento que a OMS descreve e o que o líder pode fazer',
-  validar='Conferir o texto da OMS (CID-11) e a redação sobre a NR-01 nos originais. Revisão do Dr. Ronald ou da psicóloga (sem rótulo de diagnóstico). Última semana do ano: alcance menor.',
-  roteiro=[
-   (PRIM, 'O cansaço constante não é fraqueza. É um sinal que o gestor precisa saber ler.', '', '', ''),
-   (DESE, 'A OMS trata o burnout como fenômeno ligado ao trabalho: estresse crônico que não foi bem gerenciado, com três sinais (exaustão, distanciamento do trabalho e sensação de menor eficácia). Rotular não ajuda; perguntar o que está pesando ajuda. Sobrecarga, pouca autonomia e conflito estão entre os fatores de risco psicossocial que a NR-01 trata como de gestão. O Escritório do Cuidado escuta e acompanha, e o RH recebe só indicadores do grupo. CVV 188.', '', '', ''),
-   (CHAM, 'Na sua empresa, o gestor sabe o que fazer quando percebe um desses sinais?', '', '', 'Uma chamada só.'),
+   (ORIG, 'Adaptação do carrossel "3 sinais de esgotamento no trabalho que a OMS descreve" (Instagram, 14/12), o post da semana mais ligado a RH e liderança. Documento PDF com os mesmos slides.', '', '', 'LinkedIn não tem post novo: é o principal post do Instagram, adaptado.'),
+   (PRIM, 'O cansaço constante não é fraqueza. A OMS descreve 3 sinais de esgotamento ligados ao trabalho.', '', '', ''),
+   (DESE, 'A CID-11 trata o burnout como fenômeno ocupacional (estresse crônico no trabalho que não foi bem gerenciado), com três sinais: exaustão, distância mental do trabalho e eficácia profissional reduzida. Rotular não ajuda; perguntar o que está pesando ajuda. Sobrecarga, pouco controle e conflitos entram nos fatores de risco psicossocial da NR-01. O Escritório do Cuidado escuta e acompanha, ao lado do SST e do plano de saúde; o RH recebe só indicadores do grupo. CVV 188.', '', '', ''),
+   (CHAM, 'Na sua empresa, o gestor sabe o que fazer ao perceber esses sinais?', '', '', 'Uma chamada só.'),
    (COM, 'Sem link neste post.', '', '', ''),
-   (TIME, '"Perguntar o que está pesando muda a conversa. Rotular, não."', '', '', ''),
-   (FONTE, 'OMS, CID-11 (burnout como fenômeno ocupacional). NR-01: gov.br/MTE. Guia "Saúde mental: o cuidado no dia a dia" (OMS, APA, IPq-USP). CVV 188.', '', '', ''),
+   (FONTE, 'OMS, CID-11 (burnout como fenômeno ocupacional); NR-01 (gov.br/MTE); CVV 188.', '', '', ''),
   ],
-  legenda='''O cansaço constante não é fraqueza. É um sinal que o gestor precisa saber ler.
+  legenda='''O cansaço constante não é fraqueza. A OMS descreve 3 sinais de esgotamento ligados ao trabalho.
 
-A OMS trata o burnout como um fenômeno ligado ao trabalho: estresse crônico que não foi bem gerenciado. Os três sinais que ela descreve são exaustão, distanciamento do trabalho e sensação de menor eficácia.
+Na CID-11, a Organização Mundial da Saúde trata o burnout como um fenômeno ocupacional: o resultado de estresse crônico no trabalho que não foi bem gerenciado. Os três sinais são a exaustão, a distância mental do trabalho (com negativismo ou cinismo) e a eficácia profissional reduzida.
 
-Para quem lidera, rotular alguém não ajuda. Perguntar o que está pesando ajuda. Sobrecarga, pouca autonomia e conflito estão entre os fatores de risco psicossocial que a NR-01 trata como de gestão, e a saúde mental no trabalho é parte disso.
+Para quem lidera, rotular alguém não ajuda. Perguntar o que está pesando ajuda. Sobrecarga, pouco controle sobre o próprio trabalho e conflitos estão entre os fatores de risco psicossocial que a NR-01 inclui no gerenciamento de riscos da empresa. A saúde mental no trabalho entra nessa conta.
 
-No Escritório do Cuidado, psicólogo, médico e assistente social escutam e acompanham, com plano individual pela Medicina do Estilo de Vida. O RH recebe só indicadores do grupo, anonimizados.
+No Escritório do Cuidado, psicólogo, médico e assistente social escutam e acompanham cada pessoa, com bioimpedância e smartwatch no atendimento, ao lado do SST e do plano de saúde. O RH recebe só indicadores do grupo, anonimizados.
 
-Se alguém do seu time precisa de ajuda agora, o CVV atende 24 horas pelo 188.
+Se você ou alguém do seu time precisa de ajuda agora, o CVV atende 24 horas pelo 188.
 
-Na sua empresa, o gestor sabe o que fazer quando percebe um desses sinais?
+Na sua empresa, o gestor sabe o que fazer ao perceber esses sinais?
 
 #fairhealth #saudementalnotrabalho #gestaodepessoas'''),
+ dict(id='L09', data=D(12, 28), semana=5, bloco='Confiança', fmt=DOC, eixo='Produto',
+  titulo='O que o RH recebe do Escritório do Cuidado',
+  sub='O carrossel do Instagram de 21/12 como documento em PDF, com a pergunta sobre os indicadores do grupo',
+  origem='Adaptação do carrossel "O que o RH recebe do Escritório do Cuidado?" (Instagram, 21/12), o post da semana de maior interesse para RH e CFO. Documento PDF com os mesmos slides.',
+  validar='Depende de o carrossel de 21/12 estar pronto e aprovado (hoje só tem o texto rascunho). O que o relatório do RH mostra de fato (fairdata): não mostrar indicador que ainda não existe. Última semana do ano: alcance menor.',
+  roteiro=[
+   (ORIG, 'Adaptação do carrossel "O que o RH recebe do Escritório do Cuidado?" (Instagram, 21/12), o post da semana de maior interesse para RH e CFO. Documento PDF com os mesmos slides.', '', '', 'LinkedIn não tem post novo: é o principal post do Instagram, adaptado.'),
+   (PRIM, 'O RH recebe um relatório do Escritório do Cuidado. Nele não há o nome de ninguém.', '', '', ''),
+   (DESE, 'São indicadores do grupo, anonimizados e agregados, no painel fairdata; o que cada pessoa conta fica no atendimento. No programa de 4 meses, o diagnóstico integrado do grupo acontece no 1º mês, o Escritório do Cuidado atende do 1º ao 4º, com MEV, bioimpedância e smartwatch, e no 4º mês os indicadores são medidos de novo. O objetivo é o RH escolher onde agir com base em evidência, e não em suposição.', '', '', ''),
+   (CHAM, 'Que indicadores do grupo o RH da sua empresa recebe hoje?', '', '', 'Uma chamada só.'),
+   (COM, 'Sem link neste post.', '', '', ''),
+   (FONTE, 'Site da fairjob (relatórios anonimizados e agregados, painel fairdata); programa de 4 meses (Nina, 13/11).', '', '', ''),
+  ],
+  legenda='''O RH recebe um relatório do Escritório do Cuidado. Nele não há o nome de ninguém.
+
+São indicadores do grupo, anonimizados e agregados, no painel fairdata. O que cada pessoa conta fica no atendimento.
+
+No programa de quatro meses, o diagnóstico integrado do grupo acontece no primeiro mês. Do primeiro ao quarto mês, o Escritório do Cuidado atende, com a Medicina do Estilo de Vida, a bioimpedância e o smartwatch. No quarto mês, os indicadores são medidos de novo.
+
+O objetivo é o RH escolher onde agir com base em evidência, e não em suposição.
+
+Que indicadores do grupo o RH da sua empresa recebe hoje?
+
+#fairhealth #saudecorporativa #fairdata'''),
 ]
 POSTS.sort(key=lambda p: p['data'])

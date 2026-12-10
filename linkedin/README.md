@@ -1,4 +1,4 @@
-# LinkedIn: página fairhealth · 1 post por semana (segunda, a partir de 14/12)
+# LinkedIn: página fairhealth · 1 post por semana (segunda, a partir de 14/12), adaptado do Instagram
 
 Os textos prontos ficam em `posts.md`. A voz é a mesma do Instagram
 (`instagram/voice.md`): calma, segura, acolhedora, sem emoji e sem travessão.
@@ -53,25 +53,31 @@ Post de página alcança pouco sozinho. Toda segunda:
 - Quem comentar e for de RH ou liderança recebe **mensagem pessoal** de alguém
   do time, começando pela conversa do post. Nunca proposta fria.
 
+## Regra de conteúdo (Nina, 10/12): o LinkedIn não tem post novo
+
+O LinkedIn não é uma produção à parte. **Toda segunda a página publica a adaptação do principal post do Instagram** (o que tiver
+mais a ver com RH e liderança, normalmente o carrossel da semana), como **documento em PDF** (os mesmos slides 4:5, gerados com
+`instagram/ferramentas/pdf.mjs`) e com a legenda adaptada às regras abaixo: primeira frase que se sustenta sozinha, uma pergunta
+aberta no fim, 3 hashtags e sem link no texto. Sem post próprio, sem tema que só exista no LinkedIn.
+
 ## Calendário (quarta de 25/11 a 09/12; segunda a partir de 14/12, 8:00)
 
-Os textos completos, o roteiro e as pendências estão em `marketing/ferramentas/conteudo_posts_linkedin_dezembro.py` e na
-planilha `marketing/Cronograma_Posts_LinkedIn_25-11_a_30-12.xlsx` (modelo simples). O calendário de quintas abaixo, de 29/10
-a 17/12, fica como histórico: os posts 5 a 8 foram atualizados e passaram para quarta. Em 24/11 a Nina pediu o relatório do
-case nesta semana: o 8 foi para 25/11 e o 5, para 16/12 (`linkedin/posts/relatorio-case/`).
+Textos, roteiro e pendências: `marketing/ferramentas/conteudo_posts_linkedin_dezembro.py` e a planilha
+`marketing/Cronograma_Posts_LinkedIn_25-11_a_30-12.xlsx`. O que sobrou de texto só do LinkedIn está em
+`marketing/ferramentas/banco_janeiro.py`.
 
-| # | Data | Bloco | Post | Formato |
-| --- | --- | --- | --- | --- |
-| 8 | **qua 25/11** | Confiança | O primeiro resultado é adesão: o relatório do Escritório do Cuidado (indústria química atendida) | Imagem (a arte do Instagram de 27/11) + texto |
-| 6 | qua 02/12 | Atualidade | Seminário Mirix: a felicidade no trabalho pode ser medida | Texto (matéria no primeiro comentário) |
-| 7 | qua 09/12 | Compreensão | Como o cuidado entra na rotina sem atrapalhar o trabalho | Texto |
-| 11 | **seg 14/12** (era qua 16/12) | Compreensão | Plano individualizado: o cuidado que cabe na vida de cada colaborador | Texto (imagem opcional: arte do triângulo do Instagram de 16/10) |
-| 9 | **seg 21/12** (era qua 23/12) | Confiança | Como levar o cuidado para a sua empresa em janeiro | Texto + link no primeiro comentário |
-| 10 | **seg 28/12** (era qua 30/12) | Atualidade | O cansaço constante não é fraqueza (OMS) | Texto |
+| Data | Post (adaptação do Instagram) | Formato |
+| --- | --- | --- |
+| qua 25/11 | O primeiro resultado é adesão: o relatório do Escritório do Cuidado (indústria química atendida) | Imagem + texto |
+| qua 02/12 | Seminário Mirix: a felicidade no trabalho pode ser medida | Texto (matéria no primeiro comentário) |
+| qua 09/12 | Como o cuidado entra na rotina sem atrapalhar o trabalho | Texto |
+| **seg 14/12** | Como o cuidado entra na rotina (carrossel do Instagram de 11/12) | Documento PDF |
+| **seg 21/12** | O cansaço constante não é fraqueza (carrossel do Instagram de 14/12) | Documento PDF |
+| **seg 28/12** | O que o RH recebe do Escritório do Cuidado (carrossel do Instagram de 21/12) | Documento PDF |
 
 Histórico (quintas): 1 (29/10) Apresentando a fairhealth; 2 (12/11) O colaborador no centro; 3 (12/11) O cuidado não cabe
-na agenda; 4 (19/11) Prevenção também é investimento. Em janeiro entram temas recorrentes de bem-estar corporativo:
-liderança e saúde do time, pausas e ritmo de trabalho, saúde mental no expediente.
+na agenda; 4 (19/11) Prevenção também é investimento. Em janeiro entram os textos guardados e novos temas, sempre a partir
+do Instagram.
 
 ## Antes de começar
 

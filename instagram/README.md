@@ -19,6 +19,7 @@ da marca) e `voice.md` (como falamos, o que não se diz e como traduzir o posici
 | Consultar o Design System e o mood board da marca (privado, no claude.ai) | https://claude.ai/artifact/RMM23SD9UBeFiuXWh78pn8 |
 | Pedir ao Claude o Design System (prompt pronto) | `prompt-design-system.md` |
 | Ver como as inspirações de dezembro entram nos posts | `inspiracoes-dezembro.md` |
+| Ver o que ficou guardado para janeiro | `../marketing/ferramentas/banco_janeiro.py` |
 | Citar materiais institucionais | `referencias.md` |
 | Usar depoimentos | `depoimentos.md` |
 | Planejar fotos e vídeos | `sessao-de-fotos.md` |

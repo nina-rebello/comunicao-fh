@@ -1,7 +1,7 @@
 # Carrossel: Como o cuidado entra na rotina sem atrapalhar o trabalho · 6 slides
 
 Versão Instagram do LinkedIn de 09/12 (L07, texto aprovado pela Nina), condensada em 6 slides de
-1080 × 1350: o formato 4:5 serve também para o LinkedIn. Data no calendário: **a definir**.
+1080 × 1350: o formato 4:5 serve também para o LinkedIn. Data no calendário: **sexta, 11/12** no Instagram (Nina, 10/12) e **segunda, 14/12** no LinkedIn, como documento em PDF (`marketing/ferramentas/conteudo_posts_dezembro.py`, `D14`).
 
 **Status (10/12):** v3 para aprovação. Na v3 (Nina): tudo em fundo creme e mais Tiffany, a marca registrada: o slide 2 inteiro em Tiffany, o marca-texto Tiffany nas frases-chave (slides 3 e 5), a barra do Escritório do Cuidado em Tiffany e o fio Tiffany no slide 4.
 

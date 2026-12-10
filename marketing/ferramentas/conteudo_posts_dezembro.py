@@ -1,4 +1,6 @@
 # Detalhamento dos 13 posts de dezembro de 2026 (02/12 a 30/12; reels sempre na quarta, desde 23/11), usado por gerar_cronograma_simples.py (modelo padrão).
+# 10/12 (Nina): o carrossel "Cuidado na rotina" (D14) entra em 11/12; o carrossel "O número do dia" (D05) foi para o banco de janeiro
+# (marketing/ferramentas/banco_janeiro.py). O LinkedIn de segunda não tem post novo: adapta o principal post do Instagram.
 # 23/11 (Nina): os carrosséis e as fotos voltam à versão de antes do Seminário Mirix; só os reels mudam, intercalando o
 # podcast (cortes do vídeo do Seminário Internacional Mirix: S01 em 02/12, P02, P03) e os vídeos da Dra. Marília (D04, D10).
 # O reel "Dezembro chegou" (D00) foi publicado em 30/11 (está em conteudo_posts_novembro.py).
@@ -131,38 +133,40 @@ Se o cansaço é constante, vale procurar um profissional de saúde.
 #fairhealth #saudecorporativa #sonoreparador #medicinadoestilodevida #gestaodepessoas''',
   palavras='sono reparador,acordar cansado,sono interrompido'),
 
- dict(id='D05', data=D(11), semana=2, bloco='8 · Sono e dados', eixo='Produto', fmt=CARR,
-  titulo='O número do dia não conta a história toda',
-  status='Texto v2 aprovado (10/12: foco na tendência e em "não é vigilância"; "consulta" trocada por "atendimento"); capa em prévia para aprovação',
-  resp='Nina',
-  sub='Bioimpedância e smartwatch: a tendência ao longo do programa entra no atendimento, e o RH só vê o grupo',
-  inspiracao='Referências da Nina (10/12): balança de bioimpedância com o celular ao lado (capa), telas de aplicativo com cartões brancos e linha de tendência, corpo com etiquetas de dados e o atendimento com tablet. Só a estrutura: sem peso na tela, sem números de exemplo, sem azul, roxo ou rosa.',
+ dict(id='D14', data=D(11), semana=2, bloco='8 · Cuidado na rotina', eixo='Produto', fmt=CARR,
+  titulo='Como o cuidado entra na rotina sem atrapalhar o trabalho',
+  sub='O atendimento dentro da empresa: a escuta, o plano individual, o acompanhamento e o programa de 4 meses',
+  status='Carrossel pronto (v3, 10/12) para aprovação; entra no dia 11/12 (Nina, 10/12). A versão do LinkedIn sai na segunda, 14/12',
+  resp='Nina (fotos e aprovação)', espec='Carrossel 4:5 (1080 × 1350), 6 slides; o mesmo arquivo vira o documento PDF do LinkedIn.',
+  inspiracao='Versão Instagram do texto do LinkedIn de 09/12 (L07), condensada em 6 slides. Substitui o carrossel "O número do dia não conta a história toda", que foi para o banco de janeiro.',
   cta='Mande este post para quem cuida do time na sua empresa',
-  fonte='Site da fairjob (anamnese e medições com tecnologia; Plano Individual do Cuidado; dados anonimizados e agregados para o RH no painel fairdata). Sem número.',
-  validar='"O RH não vê a medição de ninguém": consequência de "anonimizados e agregados" (site); a Nina confirma se afirma assim. Direitos da foto da capa (balança, provavelmente gerada por IA): fica fora do repositório e entra no Canva por upload privado.',
-  arquivos='Prévia da capa no rascunho da sessão (foto fora do repositório).',
+  fonte='Site da fairjob (jornada, plantões, presença semanal ou quinzenal) e programa de 4 meses (Nina, 13/11). Prova: relatório do Escritório do Cuidado de uma indústria química atendida, 01/01 a 23/11/2026: 96,1% de retorno (49 de 51 pessoas atendidas).',
+  validar='Aprovação da Nina; fotos escolhidas por ela (fora do repositório). Dados de cliente liberados pelos sócios. Detalhes em instagram/posts/cuidado-na-rotina/README.md.',
+  arquivos='instagram/posts/cuidado-na-rotina/ (slides.html, png/, previa.png)',
   roteiro=[
-   ('Slide 1 · capa', 'O número do dia não conta a história toda.\nO que o atendimento olha é a tendência.', '', 'Foto da balança de bioimpedância com o celular ao lado; no visor da balança, sem peso; na tela do celular, "Tendência · Composição corporal" com uma linha subindo, sem números. Marca-texto Tiffany em "história toda.".', ''),
-   ('Slide 2 · um ponto e uma linha', 'Uma medição sozinha mostra um dia.\nA sequência mostra para onde a saúde está indo.', '', 'Dois cartões brancos: "um dia" com um ponto sozinho e "a sequência" com a linha.', 'Funciona sozinho.'),
-   ('Slide 3 · bioimpedância', 'Bioimpedância\nMostra a composição corporal no atendimento. É o ponto de partida para acompanhar a evolução de cada pessoa ao longo do programa.', '', 'Silhueta neutra em Tiffany com etiquetas sem números (massa muscular, gordura corporal, água).', 'Sem peso nem números.'),
-   ('Slide 4 · smartwatch', 'Smartwatch\nAcompanha a rotina entre um atendimento e outro. Os dados formam uma linha, e não um ponto solto.', '', 'Cartão com a linha das últimas semanas.', ''),
-   ('Slide 5 · no atendimento', 'No atendimento, a conversa olha a linha, não o ponto.\nO profissional e a pessoa montam juntos o Plano Individual do Cuidado, pela Medicina do Estilo de Vida, dentro do Escritório do Cuidado.', '', 'Foto de pessoas em atendimento (banco com licença), com o cartão da linha por cima.', ''),
-   ('Slide 6 · não é vigilância', 'Nada disso vira vigilância.\nOs dados de cada pessoa ficam no atendimento. O RH não vê a medição de ninguém.', '', '', 'Nina confirma a frase do RH.'),
-   ('Slide 7 · o que chega ao RH + chamada', 'A tendência de cada pessoa fica com a equipe de saúde.\nA do grupo chega ao RH: relatórios anonimizados e agregados, no painel fairdata.\nMande este post para quem cuida do time na sua empresa.', '', 'Dois cartões: "cada pessoa" (a linha) e "o grupo" (barras agregadas, etiqueta "anonimizado").', 'Chamada única.'),
-   (VIS, 'Carrossel 4:5, 7 slides, creme com o Tiffany em um ou outro slide, cartões brancos com sombra no estilo das telas de aplicativo, uma foto de pessoas (direção de 09/12). Linha de tendência em Tiffany com o último ponto em verde-azulado escuro (#2F6B64).', '', '', ''),
+   ('Slide 1 · capa', 'Como o cuidado entra na rotina sem atrapalhar o trabalho.\nTudo acontece no atendimento.', '', 'Foto de fundo inteira: colaborador sendo atendido dentro da empresa, no meio do expediente.', ''),
+   ('Slide 2 · onde e com quem', 'Dentro da empresa ou a distância.\nPresença semanal ou quinzenal, conforme o porte da empresa.\nQuem atende: médico, psicólogo, assistente social, felicitologista.\nEm plantões alternados.', '', 'Fundo Tiffany, só texto, lista com fios.', ''),
+   ('Slide 3 · a escuta e o plano', 'O atendimento começa pela escuta.\nRotina, trabalho, o que pesa. E a pergunta que guia tudo: o que importa para você?\nDali sai um plano individual, feito com a pessoa, com base nos 7 pilares da Medicina do Estilo de Vida.', '', 'Foto: duas pessoas conversando, o rosto de quem ouve.', ''),
+   ('Slide 4 · o acompanhamento', 'O acompanhamento segue a cada retorno.\nA bioimpedância entra no atendimento.\nO smartwatch mostra as semanas entre um atendimento e outro.', '', 'Texto e foto vertical lado a lado (smartwatch no pulso ou bioimpedância no atendimento).', ''),
+   ('Slide 5 · o programa e o RH', 'Um programa de 4 meses.\nDiagnóstico no 1º mês, Escritório do Cuidado do 1º ao 4º, mensuração no 4º.\nO RH acompanha o grupo em indicadores anonimizados. Nenhum dado individual sai do atendimento.', '', 'Fundo creme, régua dos 4 meses com a barra do Escritório em Tiffany.', ''),
+   ('Slide 6 · a prova e a chamada', 'Numa indústria química atendida: 96,1% das pessoas atendidas voltaram para dois ou mais atendimentos. 49 de 51 pessoas atendidas.\nFonte: relatório do Escritório do Cuidado, 01/01 a 23/11/2026.\nMande este post para quem cuida do time na sua empresa.', '', '', 'Chamada única.'),
   ],
-  legenda='''Uma medição sozinha mostra um dia. O que o atendimento olha é a tendência.
+  legenda='''Como o cuidado com a saúde dos colaboradores entra na rotina da empresa sem atrapalhar o trabalho?
 
-No Escritório do Cuidado, a bioimpedância mostra a composição corporal no atendimento, e o smartwatch acompanha a rotina entre um atendimento e outro. Ao longo do programa, os dados formam uma linha, e não um ponto solto.
+No Escritório do Cuidado, tudo acontece no atendimento. Ele acontece dentro da empresa ou a distância, com presença semanal ou quinzenal, conforme o porte. Médico, psicólogo, assistente social e felicitologista atendem em plantões alternados.
 
-No atendimento, o profissional olha essa linha com a pessoa, e os dois montam o Plano Individual do Cuidado, pela Medicina do Estilo de Vida.
+O atendimento começa pela escuta: rotina, trabalho, o que pesa. E pela pergunta que guia tudo: o que importa para você?
 
-Nada disso vira vigilância. Os dados de cada pessoa ficam no atendimento. O que chega ao RH é a tendência do grupo, em relatórios anonimizados e agregados, no painel fairdata.
+Dali sai um plano individual, feito com a pessoa, com base nos 7 pilares da Medicina do Estilo de Vida. A cada retorno, o acompanhamento continua. A bioimpedância entra no atendimento, e o smartwatch mostra as semanas entre um atendimento e outro.
+
+No programa de 4 meses, o diagnóstico do grupo vem no 1º mês e a mensuração dos indicadores, no 4º. O RH acompanha o grupo com indicadores anonimizados. Nenhum dado individual sai do atendimento.
+
+Numa indústria química atendida, 96,1% das pessoas atendidas voltaram para dois ou mais atendimentos (49 de 51, relatório do Escritório do Cuidado, 01/01 a 23/11/2026).
 
 Mande este post para quem cuida do time na sua empresa.
 
-#fairhealth #saudecorporativa #bioimpedancia #smartwatch #medicinadoestilodevida''',
-  palavras='bioimpedância,smartwatch,composição corporal'),
+#fairhealth #saudecorporativa #escritoriodocuidado #medicinadoestilodevida #gestaodepessoas''',
+  palavras='saúde dos colaboradores,Escritório do Cuidado,atendimento'),
  dict(id='D06', data=D(14), semana=3, bloco='9 · Esgotamento', eixo='Notícias + Produto', fmt=CARR,
   titulo='3 sinais de esgotamento no trabalho que a OMS descreve',
   status='Texto v2 (10/12) para aprovação: definição conferida na OMS, chamada de salvar no lugar do "Comente CUIDADO", visual mais simples (direção de 09/12)',
