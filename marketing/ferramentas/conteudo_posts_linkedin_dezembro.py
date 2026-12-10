@@ -50,7 +50,7 @@ Na sua empresa, a felicidade do time é medida ou só presumida?
   validar='Descrição conforme o site (jornada em 4 passos) e o programa de 4 meses (Nina, 13/11). Se o carrossel "Como funciona o cuidado na prática" (Instagram, 03/11) for refeito em quadrado, pode ir como documento em PDF.',
   roteiro=[
    (PRIM, 'Como o cuidado entra na rotina de uma empresa sem atrapalhar o trabalho?', '', '', ''),
-   (DESE, 'Quatro passos: escuta (o que importa para você?), atendimento (médico, psicólogo, assistente social e felicitologista, dentro da empresa ou a distância), plano individual pela Medicina do Estilo de Vida e acompanhamento entre as consultas, com bioimpedância e smartwatch. No programa de 4 meses: diagnóstico do grupo no 1º mês, Escritório do Cuidado do 1º ao 4º e mensuração no 4º. O RH recebe só indicadores do grupo, anonimizados.', '', '', ''),
+   (DESE, 'Quatro passos: escuta (o que importa para você?), atendimento (médico, psicólogo, assistente social e felicitologista, dentro da empresa ou a distância), plano individual pela Medicina do Estilo de Vida e acompanhamento entre um atendimento e outro, com bioimpedância e smartwatch. No programa de 4 meses: diagnóstico do grupo no 1º mês, Escritório do Cuidado do 1º ao 4º e mensuração no 4º. O RH recebe só indicadores do grupo, anonimizados.', '', '', ''),
    (CHAM, 'O que mais dificulta o cuidado com a saúde no dia a dia da sua empresa?', '', '', 'Uma chamada só.'),
    (COM, 'Sem link neste post.', '', '', ''),
    (TIME, '"Quatro passos, e o mais importante é o primeiro: ouvir."', '', '', ''),
@@ -66,7 +66,7 @@ No Escritório do Cuidado, funciona assim:
 
 3. Plano. Cada colaborador sai com um plano individual, feito para a vida dele, com base na Medicina do Estilo de Vida: sono, alimentação, movimento, estresse, relações.
 
-4. Acompanhamento. O cuidado continua entre uma consulta e outra, com bioimpedância e smartwatch mostrando como foram as últimas semanas.
+4. Acompanhamento. O cuidado continua entre um atendimento e outro, com bioimpedância e smartwatch mostrando como foram as últimas semanas.
 
 No programa de quatro meses, isso começa por um diagnóstico do grupo no primeiro mês e termina com a mensuração dos indicadores no quarto. O RH acompanha o que muda no grupo, com indicadores anonimizados. Nenhum dado individual sai do atendimento.
 
@@ -111,21 +111,21 @@ Na sua empresa, qual indicador mostra hoje se o programa de saúde está sendo u
   validar='Descrição conforme o site (plano individual por dimensão da MEV, acompanhamento contínuo) e o Instagram de 16/10 e 03/11. O depoimento A1 já foi usado em 03/11; formato dos depoimentos com o Dr. Ronald (CFM) segue pendente. Imagem opcional: a arte do triângulo (plano de cuidado, saúde integral, qualidade de vida) do Instagram de 16/10, refeita em quadrado. Substitui os 7 pilares (Nina, 25/11: preferiu falar do plano individualizado).',
   roteiro=[
    (PRIM, 'Programa de saúde igual para todo mundo costuma durar pouco. O que dura é o plano que cabe na vida de cada pessoa.', '', '', ''),
-   (DESE, 'No Escritório do Cuidado, cada colaborador sai da primeira consulta com um plano individualizado de cuidado. Ele nasce da escuta (o que importa para você?), é combinado com a pessoa, tem a Medicina do Estilo de Vida como base e cabe na rotina real. O cuidado continua entre as consultas, com bioimpedância e smartwatch, e o plano é revisto a cada retorno (depoimento A1). Para a empresa: quem tem um plano que cabe na rotina volta, e por isso adesão é o primeiro número a olhar. O RH vê o grupo em indicadores anonimizados, nunca o plano de alguém.', '', '', ''),
+   (DESE, 'No Escritório do Cuidado, cada colaborador sai do primeiro atendimento com um plano individualizado de cuidado. Ele nasce da escuta (o que importa para você?), é combinado com a pessoa, tem a Medicina do Estilo de Vida como base e cabe na rotina real. O cuidado continua entre um atendimento e outro, com bioimpedância e smartwatch, e o plano é revisto a cada retorno (depoimento A1). Para a empresa: quem tem um plano que cabe na rotina volta, e por isso adesão é o primeiro número a olhar. O RH vê o grupo em indicadores anonimizados, nunca o plano de alguém.', '', '', ''),
    (CHAM, 'O programa de saúde da sua empresa pergunta o que importa para cada pessoa?', '', '', 'Uma chamada só.'),
    (COM, 'Sem link neste post.', '', '', ''),
    (TIME, '"Um plano que não cabe na rotina vira culpa. Um que cabe vira hábito."', '', '', 'Só se o profissional concordar com a frase.'),
-   (FONTE, 'Site da fairjob (Plano Individual do Cuidado por dimensão da MEV; acompanhamento contínuo), Instagram de 16/10 e de 03/11, depoimento A1 (instagram/depoimentos.md). Sem números.', '', '', ''),
+   (FONTE, 'Site da fairjob (Plano Individual do Cuidado por dimensão da MEV; acompanhamento contínuo), Instagram de 16/10 e de 03/11, depoimento A1 (instagram/depoimentos.md). Retorno de 96,1% (49 de 51 voltaram 2 vezes ou mais): relatório do Escritório do Cuidado de uma indústria química atendida, 01/01 a 23/11/2026, o mesmo do Instagram de 27/11 e do LinkedIn de 25/11. "Consulta" trocada por "atendimento" (Nina, 09/12).', '', '', ''),
   ],
   legenda='''Programa de saúde igual para todo mundo costuma durar pouco. O que dura é o plano que cabe na vida de cada pessoa.
 
-No Escritório do Cuidado, cada colaborador sai da primeira consulta com um plano individualizado de cuidado. Ele nasce da escuta: a conversa começa com uma pergunta, o que importa para você?, e o plano é combinado com a pessoa, e não entregue pronto.
+No Escritório do Cuidado, cada colaborador sai do primeiro atendimento com um plano individualizado de cuidado. Ele nasce da escuta: a conversa começa com uma pergunta, o que importa para você?, e o plano é combinado com a pessoa, e não entregue pronto.
 
-A base é a Medicina do Estilo de Vida, com o cuidado organizado por pilar: sono, alimentação, movimento, estresse, relações. E o plano cabe na rotina real. Pode ser dormir meia hora mais cedo ou almoçar longe da mesa. Como disse uma colaboradora atendida: "Não é aquela dieta impossível de fazer. É algo pra vida."
+A base é a Medicina do Estilo de Vida, com o cuidado organizado pelos 7 pilares, como sono, alimentação, movimento, estresse e relações. E o plano cabe na rotina real. Pode ser dormir 30 minutos mais cedo ou almoçar longe da mesa. Como disse uma colaboradora atendida: "Não é aquela dieta impossível de fazer. É algo pra vida."
 
-O cuidado não termina na consulta. A bioimpedância e o smartwatch mostram como foram as últimas semanas, e a cada retorno o plano é revisto, no caminho rumo à saúde integral e à qualidade de vida.
+O cuidado não termina no atendimento. A bioimpedância e o smartwatch mostram como foram as últimas semanas, e a cada retorno, ao longo dos 4 meses do programa, o plano é revisto, no caminho rumo à saúde integral e à qualidade de vida.
 
-Para a empresa, a consequência é prática: quem tem um plano que cabe na rotina volta. Por isso, adesão é o primeiro número que olhamos. E o RH enxerga o grupo em indicadores anonimizados, nunca o plano de ninguém.
+Para a empresa, a consequência é prática: quem tem um plano que cabe na rotina volta. No relatório de uma indústria química atendida (janeiro a novembro de 2026), 96,1% de quem foi atendido voltou duas vezes ou mais. Por isso, adesão é o primeiro número que olhamos. E o RH enxerga o grupo em indicadores anonimizados, nunca o plano de ninguém.
 
 O programa de saúde da sua empresa pergunta o que importa para cada pessoa?
 

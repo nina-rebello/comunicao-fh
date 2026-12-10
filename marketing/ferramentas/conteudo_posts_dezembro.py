@@ -133,27 +133,31 @@ Se o cansaço é constante, vale procurar um profissional de saúde.
 
  dict(id='D05', data=D(11), semana=2, bloco='8 · Sono e dados', eixo='Produto', fmt=CARR,
   titulo='O número do dia não conta a história toda',
-  sub='Bioimpedância e smartwatch: a tendência de semanas entra na consulta',
-  inspiracao='Imagem da balança com o aplicativo ao lado (tela com composição corporal e gráfico de tendência).',
+  status='Texto v2 aprovado (10/12: foco na tendência e em "não é vigilância"; "consulta" trocada por "atendimento"); capa em prévia para aprovação',
+  resp='Nina',
+  sub='Bioimpedância e smartwatch: a tendência ao longo do programa entra no atendimento, e o RH só vê o grupo',
+  inspiracao='Referências da Nina (10/12): balança de bioimpedância com o celular ao lado (capa), telas de aplicativo com cartões brancos e linha de tendência, corpo com etiquetas de dados e o atendimento com tablet. Só a estrutura: sem peso na tela, sem números de exemplo, sem azul, roxo ou rosa.',
   cta='Mande este post para quem cuida do time na sua empresa',
-  fonte='Site da fairjob (medições com tecnologia, bioimpedância e smartwatch). Sem número. Sem "por 48 horas" (não está no site).',
-  validar='Quais dados o smartwatch e a bioimpedância registram de fato. Tela do aplicativo no motion é genérica, sem dados reais e sem peso na tela.',
+  fonte='Site da fairjob (anamnese e medições com tecnologia; Plano Individual do Cuidado; dados anonimizados e agregados para o RH no painel fairdata). Sem número.',
+  validar='"O RH não vê a medição de ninguém": consequência de "anonimizados e agregados" (site); a Nina confirma se afirma assim. Direitos da foto da capa (balança, provavelmente gerada por IA): fica fora do repositório e entra no Canva por upload privado.',
+  arquivos='Prévia da capa no rascunho da sessão (foto fora do repositório).',
   roteiro=[
-   ('Slide 1 · capa', 'O número do dia não conta a história toda.\nO que a consulta olha é a tendência.', '', '', ''),
-   ('Slide 2 · promessa (funciona sozinho)', 'Um número isolado não é diagnóstico.\nO que ajuda a cuidar é ver como ele se move ao longo das semanas.', '', '', ''),
-   ('Slide 3 · bioimpedância', 'Bioimpedância\nMostra a composição corporal ao longo do tempo, e não um número solto.', '', '', 'Sem peso na tela.'),
-   ('Slide 4 · smartwatch', 'Smartwatch\nAcompanha sono, atividade e frequência cardíaca entre uma consulta e outra.', '', '', 'Confirmar os dados que o aparelho registra.'),
-   ('Slide 5 · na consulta', 'Na consulta, a conversa olha as últimas semanas.\nO profissional e a pessoa montam o plano juntos, com base na Medicina do Estilo de Vida, dentro do Escritório do Cuidado.', '', '', ''),
-   ('Slide 6 · RH + convite', 'Nada disso vira vigilância. Os dados de cada pessoa ficam no atendimento, e o RH recebe só indicadores do grupo, anonimizados.\nMande este post para quem cuida do time na sua empresa.', '', '', 'Chamada única.'),
-   (VIS, 'Carrossel 4:5, 6 slides, fundo creme/papel, Raleway. Capa e slide 3 com a composição da referência (balança e celular com uma linha de tendência), em formas lisas, sem peso na tela e sem dados reais. Linha de tendência em Tiffany e verde-azulado escuro (#2F6B64).', '', '', ''),
+   ('Slide 1 · capa', 'O número do dia não conta a história toda.\nO que o atendimento olha é a tendência.', '', 'Foto da balança de bioimpedância com o celular ao lado; no visor da balança, sem peso; na tela do celular, "Tendência · Composição corporal" com uma linha subindo, sem números. Marca-texto Tiffany em "história toda.".', ''),
+   ('Slide 2 · um ponto e uma linha', 'Uma medição sozinha mostra um dia.\nA sequência mostra para onde a saúde está indo.', '', 'Dois cartões brancos: "um dia" com um ponto sozinho e "a sequência" com a linha.', 'Funciona sozinho.'),
+   ('Slide 3 · bioimpedância', 'Bioimpedância\nMostra a composição corporal no atendimento. É o ponto de partida para acompanhar a evolução de cada pessoa ao longo do programa.', '', 'Silhueta neutra em Tiffany com etiquetas sem números (massa muscular, gordura corporal, água).', 'Sem peso nem números.'),
+   ('Slide 4 · smartwatch', 'Smartwatch\nAcompanha a rotina entre um atendimento e outro. Os dados formam uma linha, e não um ponto solto.', '', 'Cartão com a linha das últimas semanas.', ''),
+   ('Slide 5 · no atendimento', 'No atendimento, a conversa olha a linha, não o ponto.\nO profissional e a pessoa montam juntos o Plano Individual do Cuidado, pela Medicina do Estilo de Vida, dentro do Escritório do Cuidado.', '', 'Foto de pessoas em atendimento (banco com licença), com o cartão da linha por cima.', ''),
+   ('Slide 6 · não é vigilância', 'Nada disso vira vigilância.\nOs dados de cada pessoa ficam no atendimento. O RH não vê a medição de ninguém.', '', '', 'Nina confirma a frase do RH.'),
+   ('Slide 7 · o que chega ao RH + chamada', 'A tendência de cada pessoa fica com a equipe de saúde.\nA do grupo chega ao RH: relatórios anonimizados e agregados, no painel fairdata.\nMande este post para quem cuida do time na sua empresa.', '', 'Dois cartões: "cada pessoa" (a linha) e "o grupo" (barras agregadas, etiqueta "anonimizado").', 'Chamada única.'),
+   (VIS, 'Carrossel 4:5, 7 slides, creme com o Tiffany em um ou outro slide, cartões brancos com sombra no estilo das telas de aplicativo, uma foto de pessoas (direção de 09/12). Linha de tendência em Tiffany com o último ponto em verde-azulado escuro (#2F6B64).', '', '', ''),
   ],
-  legenda='''Um número isolado não é diagnóstico. O que a consulta olha é a tendência.
+  legenda='''Uma medição sozinha mostra um dia. O que o atendimento olha é a tendência.
 
-No Escritório do Cuidado, a bioimpedância mostra a composição corporal ao longo do tempo, e o smartwatch acompanha sono, atividade e frequência cardíaca entre uma consulta e outra.
+No Escritório do Cuidado, a bioimpedância mostra a composição corporal no atendimento, e o smartwatch acompanha a rotina entre um atendimento e outro. Ao longo do programa, os dados formam uma linha, e não um ponto solto.
 
-Os dois entram na conversa com o profissional, que olha as últimas semanas e monta o plano com a pessoa, com base na Medicina do Estilo de Vida.
+No atendimento, o profissional olha essa linha com a pessoa, e os dois montam o Plano Individual do Cuidado, pela Medicina do Estilo de Vida.
 
-Nada disso vira vigilância. Os dados de cada pessoa ficam no atendimento, e o RH recebe só indicadores do grupo, anonimizados.
+Nada disso vira vigilância. Os dados de cada pessoa ficam no atendimento. O que chega ao RH é a tendência do grupo, em relatórios anonimizados e agregados, no painel fairdata.
 
 Mande este post para quem cuida do time na sua empresa.
 
@@ -161,68 +165,71 @@ Mande este post para quem cuida do time na sua empresa.
   palavras='bioimpedância,smartwatch,composição corporal'),
  dict(id='D06', data=D(14), semana=3, bloco='9 · Esgotamento', eixo='Notícias + Produto', fmt=CARR,
   titulo='3 sinais de esgotamento no trabalho que a OMS descreve',
+  status='Texto v2 (10/12) para aprovação: definição conferida na OMS, chamada de salvar no lugar do "Comente CUIDADO", visual mais simples (direção de 09/12)',
+  resp='Nina',
   sub='O cansaço constante não é fraqueza',
-  inspiracao='Posts "Esgotamento emocional" (colagem sobre papel, destaque na palavra) e "Bournout em mulheres multitarefas" ("sinal de burnout e não de fraqueza").',
-  cta='Comente CUIDADO (como funciona o Escritório do Cuidado)',
-  fonte='OMS, CID-11: burnout como fenômeno ocupacional, resultado de estresse crônico no trabalho que não foi bem gerenciado, com três dimensões (exaustão, distanciamento mental ou cinismo, menor eficácia profissional). Conferir o texto no site da OMS. Guia "Saúde mental: o cuidado no dia a dia" (OMS, APA, IPq-USP). NR-01: gov.br/MTE. CVV 188.',
-  validar='Conferir o texto da OMS no original e a redação sobre a NR-01. Revisão do Dr. Ronald ou da psicóloga (sem rótulo de diagnóstico).',
+  inspiracao='Posts "Esgotamento emocional" e "Bournout em mulheres multitarefas" ("sinal de burnout e não de fraqueza"). Da colagem, fica só a ideia do destaque na palavra: a direção de 09/12 pede slides mais simples e foto de pessoa.',
+  cta='Salve este post para a próxima conversa com a liderança',
+  fonte='OMS, "Burn-out an occupational phenomenon: International Classification of Diseases" (28/05/2019; CID-11, QD85): síndrome resultante de estresse crônico no trabalho que não foi gerenciado com sucesso; três dimensões: energia esgotada ou exaustão, mais distância mental do trabalho (negativismo ou cinismo) e eficácia profissional reduzida; fenômeno ocupacional, não classificado como condição médica. NR-01: Portaria MTE 1.419/2024 (capítulo 1.5, fatores psicossociais no gerenciamento de riscos ocupacionais) e Guia de informações sobre os fatores de riscos psicossociais relacionados ao trabalho (MTE, 2025). CVV 188.',
+  validar='Conferir no Guia do MTE os fatores citados (sobrecarga, pouco controle sobre o trabalho, conflitos). Revisão do Dr. Ronald ou da psicóloga (sem rótulo de diagnóstico). Sem promessa de conformidade com a NR-01.',
   roteiro=[
-   ('Slide 1 · capa', '3 sinais de esgotamento no trabalho que a OMS descreve.\nO cansaço constante não é fraqueza.', '', '', ''),
-   ('Slide 2 · contexto', 'A OMS trata o burnout como um fenômeno ligado ao trabalho: estresse crônico que não foi bem gerenciado.\nNão é falta de caráter, e não é fraqueza.', '', '', 'Conferir a redação no original da OMS.'),
-   ('Slide 3 · Exaustão', 'Exaustão\nA sensação de que a energia acabou, mesmo depois de descansar.', '', '', ''),
-   ('Slide 4 · Distanciamento', 'Distanciamento\nO trabalho passa a pesar mais: a pessoa se afasta, perde o interesse ou fica cética.', '', '', ''),
-   ('Slide 5 · Eficácia', 'Menor eficácia\nA sensação de que, por mais que se esforce, o resultado não aparece.', '', '', ''),
-   ('Slide 6 · o que o líder pode fazer', 'Rotular não ajuda. Perguntar ajuda: o que está pesando?\nSobrecarga, pouca autonomia e conflito estão entre os fatores de risco psicossocial que a NR-01 trata como de gestão.', '', '', ''),
-   ('Slide 7 · produto + convite', 'No Escritório do Cuidado, psicólogo, médico e assistente social escutam e acompanham. O RH recebe só indicadores do grupo, anonimizados.\nQuer ver como funciona na sua empresa? Comente CUIDADO.\nPrecisa de ajuda agora? CVV, 188, 24 horas.', '', '', 'Chamada única; CVV em texto pequeno.'),
-   (VIS, 'Fundo de papel creme com textura leve. Título em Raleway 800; a palavra em destaque (exaustão, distanciamento, eficácia) em Instrument Serif itálico, só ela. Marca-texto em Tiffany (#9FC5BD) atrás da palavra, no lugar do azul do post de referência. Colagem em preto e branco de uma pessoa cansada (banco) com o rabisco desenhado em verde-azulado escuro. Sem foto de rosto identificável.', '', '', ''),
+   ('Slide 1 · capa', '3 sinais de esgotamento no trabalho que a OMS descreve.\nO cansaço constante não é fraqueza.', '', 'Foto de pessoa (banco com licença), sem rosto identificável.', ''),
+   ('Slide 2 · contexto', 'Na CID-11, a OMS trata o burnout como um fenômeno ocupacional: estresse crônico no trabalho que não foi bem gerenciado.\nNão é falta de caráter, e não é fraqueza.', '', '', 'Funciona sozinho.'),
+   ('Slide 3 · exaustão', 'Exaustão\nA sensação de energia esgotada.', '', '', 'Texto da OMS.'),
+   ('Slide 4 · distância', 'Distância do trabalho\nMais distância mental do trabalho, ou negativismo e cinismo em relação a ele.', '', '', 'Texto da OMS.'),
+   ('Slide 5 · eficácia', 'Eficácia reduzida\nA pessoa passa a render menos no trabalho.', '', '', 'Texto da OMS: eficácia profissional reduzida.'),
+   ('Slide 6 · o que a liderança pode fazer', 'Rotular não ajuda. Perguntar ajuda: o que está pesando?\nSobrecarga, pouco controle sobre o próprio trabalho e conflitos estão entre os fatores de risco psicossocial que a NR-01 inclui no gerenciamento de riscos da empresa.', '', '', 'Conferir no Guia do MTE.'),
+   ('Slide 7 · Escritório do Cuidado + chamada', 'No Escritório do Cuidado, psicólogo, médico e assistente social escutam e acompanham cada pessoa, com bioimpedância e smartwatch no atendimento. O RH recebe só indicadores do grupo, anonimizados.\nSalve este post para a próxima conversa com a liderança.\nPrecisa de ajuda agora? CVV, 188, 24 horas.', '', '', 'Chamada única; CVV em texto pequeno.'),
+   (VIS, 'Carrossel 4:5, 7 slides, simples e focado na informação (direção de 09/12): creme, título em negrito, uma palavra-chave por slide no marca-texto Tiffany, uma foto de pessoa (banco com licença, sem rosto identificável). Sem colagem e sem rabisco.', '', '', ''),
   ],
-  legenda='''3 sinais de esgotamento no trabalho que a OMS descreve. O cansaço constante não é fraqueza.
+  legenda='''O cansaço constante não é fraqueza. A OMS descreve 3 sinais de esgotamento ligados ao trabalho.
 
-A OMS trata o burnout como um fenômeno ligado ao trabalho: estresse crônico que não foi bem gerenciado. Os três sinais que ela descreve são exaustão, distanciamento do trabalho e sensação de menor eficácia.
+Na CID-11, a Organização Mundial da Saúde trata o burnout como um fenômeno ocupacional: o resultado de estresse crônico no trabalho que não foi bem gerenciado. Os três sinais são a exaustão, a distância mental do trabalho (com negativismo ou cinismo) e a eficácia profissional reduzida.
 
-Para quem lidera, rotular alguém não ajuda. Perguntar o que está pesando ajuda. Sobrecarga, pouca autonomia e conflito estão entre os fatores de risco psicossocial que a NR-01 trata como de gestão, e a saúde mental no trabalho é parte disso.
+Para quem lidera, rotular alguém não ajuda. Perguntar o que está pesando ajuda. Sobrecarga, pouco controle sobre o próprio trabalho e conflitos estão entre os fatores de risco psicossocial que a NR-01 inclui no gerenciamento de riscos da empresa. A saúde mental no trabalho entra nessa conta.
 
-No Escritório do Cuidado, psicólogo, médico e assistente social escutam e acompanham. O RH recebe só indicadores do grupo, anonimizados.
+No Escritório do Cuidado, psicólogo, médico e assistente social escutam e acompanham cada pessoa, com bioimpedância e smartwatch no atendimento, ao lado do SST e do plano de saúde. O RH recebe só indicadores do grupo, anonimizados.
 
 Se você ou alguém do seu time precisa de ajuda agora, o CVV atende 24 horas pelo 188.
 
-Quer entender como funciona na sua empresa? Comente CUIDADO.
+Salve este post para a próxima conversa com a liderança.
 
 #fairhealth #saudementalnotrabalho #burnout #nr01 #saudecorporativa''',
-  palavras='saúde mental no trabalho,burnout,esgotamento'),
-
+  palavras='burnout,esgotamento,saúde mental'),
  dict(id='D07', data=D(18), semana=3, bloco='9 · Esgotamento', eixo='Cultura + Produto', fmt=CARR,
   titulo='O que influencia a felicidade dos seus colaboradores?',
-  sub='Sono, relações, contas e propósito: o que pesa e quem cuida de cada parte',
-  inspiracao='Print "O que influencia sua saúde financeira" (controles deslizantes com percentuais) + legenda da Nina: "o que influencia a felicidade de seus colaboradores".',
-  cta='Comente CUIDADO (como funciona o Escritório do Cuidado)',
-  fonte='{{percentuais dos fatores que mais influenciam a felicidade + pesquisa e ano}}. Candidata: Mapa da Felicidade Real dos Brasileiros 2026 (Renata Rivetti e Instituto Ideia), já usado em 25/11: conferir se traz os fatores. Pilares da MEV: Cartilha do Escritório do Cuidado. Felicitologista: site da fairjob.',
-  validar='Os percentuais e a fonte (sem eles, os controles deslizantes não têm posição e o slide 3 não sai). Não repetir os números da Geração Z de 25/11.',
+  status='Texto v2 (10/12) para aprovação: sem os controles deslizantes (não há percentuais com fonte), 6 slides, chamada de mandar no lugar do "Comente CUIDADO"',
+  resp='Nina',
+  sub='Sono, relações, propósito e contas: o que pesa e quem cuida de cada parte',
+  inspiracao='Print "O que influencia sua saúde financeira" + legenda da Nina: "o que influencia a felicidade de seus colaboradores". Os controles deslizantes saíram: sem percentuais com fonte, ficariam sem posição.',
+  cta='Mande este post para quem cuida das pessoas na sua empresa',
+  fonte='Pilares da Medicina do Estilo de Vida (Cartilha do Escritório do Cuidado). Felicitologista e assistente social: site da fairjob. Sem números. O Mapa da Felicidade Real 2026 (Rivetti e Instituto Ideia) não traz, nas matérias, os fatores com percentual.',
+  validar='Se aparecer uma pesquisa com os fatores e os percentuais (com fonte), o slide dos controles deslizantes pode voltar.',
   roteiro=[
-   ('Slide 1 · capa', 'O que influencia a felicidade dos seus colaboradores?\nÀs vezes, a resposta está na rotina e não no cargo.', '', '', ''),
-   ('Slide 2 · contexto', 'Felicidade no trabalho não é clima de festa. É um conjunto de coisas que a empresa pode enxergar e cuidar.', '', '', ''),
-   ('Slide 3 · dado (controles deslizantes)', 'O que mais pesa\nSono e energia · {{%}}\nRelações · {{%}}\nContas em dia · {{%}}\nPropósito · {{%}}\nFonte: {{pesquisa, ano}}', '', '', 'Sem percentuais conferidos, o slide não sai. Os fatores podem mudar conforme a pesquisa.'),
-   ('Slide 4 · sono e energia', 'Sono e energia\nSono reparador é um dos sete pilares da Medicina do Estilo de Vida. Quem dorme mal sente o dia inteiro.', '', '', ''),
-   ('Slide 5 · relações e propósito', 'Relações e propósito\nSentir que pertence e que o trabalho faz sentido também são pilares da MEV, e é onde a escuta da liderança mais pesa.', '', '', ''),
-   ('Slide 6 · contas', 'Contas em dia\nFim de ano aperta a conta de muita gente. No Escritório do Cuidado, o assistente social ajuda a olhar o que pesa fora do trabalho.', '', '', ''),
-   ('Slide 7 · produto + convite', 'No Escritório do Cuidado, médico, psicólogo, assistente social e felicitologista cuidam de cada parte. O RH recebe só indicadores do grupo, anonimizados.\nQuer ver como funciona na sua empresa? Comente CUIDADO.', '', '', 'Chamada única.'),
-   (VIS, 'Fundo off-white leve. No slide 3, controles deslizantes como no print: linha fina em Tiffany claro, marcador em verde-azulado escuro (um coração só se combinar com a marca; senão, uma bolinha), percentual à direita. Sem verde de outra paleta: o verde do print vira o nosso Tiffany e o verde-azulado escuro (#2F6B64). Um slide pequeno de rosca no fim do slide 3 não é necessário.', '', '', ''),
+   ('Slide 1 · capa', 'O que influencia a felicidade dos seus colaboradores?\nMuitas vezes, a resposta está na rotina, e não no cargo.', '', 'Foto de pessoas no trabalho (banco com licença).', ''),
+   ('Slide 2 · contexto', 'Felicidade no trabalho não é clima de festa.\nÉ um conjunto de coisas que a empresa pode enxergar e cuidar.', '', '', 'Funciona sozinho.'),
+   ('Slide 3 · sono e energia', 'Sono e energia\nO sono reparador é um dos 7 pilares da Medicina do Estilo de Vida. Quem dorme mal sente o dia inteiro.', '', '', ''),
+   ('Slide 4 · relações e propósito', 'Relações e propósito\nSentir que pertence e que o trabalho faz sentido também são pilares da MEV, e é onde a escuta da liderança mais pesa.', '', '', ''),
+   ('Slide 5 · contas', 'Contas em dia\nO fim do ano aperta a conta de muita gente. No Escritório do Cuidado, o assistente social ajuda a olhar o que pesa fora do trabalho.', '', '', ''),
+   ('Slide 6 · Escritório do Cuidado + chamada', 'No Escritório do Cuidado, médico, psicólogo, assistente social e felicitologista cuidam de cada parte, com bioimpedância e smartwatch no atendimento. O RH recebe só indicadores do grupo, anonimizados.\nMande este post para quem cuida das pessoas na sua empresa.', '', '', 'Chamada única.'),
+   (VIS, 'Carrossel 4:5, 6 slides, simples (direção de 09/12): off-white, título em negrito, uma foto de pessoas, cartões brancos para os três temas, Tiffany em um ou outro slide.', '', '', ''),
   ],
-  legenda='''O que influencia a felicidade de quem trabalha com você? Sono, relações, contas e propósito entram na conta.
+  legenda='''O que influencia a felicidade dos seus colaboradores? Muitas vezes, a resposta está na rotina, e não no cargo.
 
-No carrossel, os fatores que mais pesam segundo {{pesquisa + ano}}. Vários são pilares da Medicina do Estilo de Vida: sono reparador, relações sociais, saúde mental e propósito. Outros, como a conta que aperta no fim do ano, pedem a escuta do serviço social.
+Felicidade no trabalho não é clima de festa. É um conjunto de coisas que a empresa pode enxergar e cuidar: o sono, as relações, o sentido do trabalho e até a conta que aperta no fim do ano.
 
-No Escritório do Cuidado, médico, psicólogo, assistente social e felicitologista cuidam de cada parte, presencial ou remoto, com um plano individual feito com a pessoa. O RH recebe só indicadores do grupo, anonimizados.
+Vários desses pontos estão entre os 7 pilares da Medicina do Estilo de Vida, como o sono reparador, os relacionamentos e o propósito. Outros, como as finanças em casa, pedem a escuta do serviço social.
 
-Quer ver como funciona na sua empresa? Comente CUIDADO.
+No Escritório do Cuidado, médico, psicólogo, assistente social e felicitologista cuidam de cada parte, com bioimpedância e smartwatch no atendimento e um plano individual feito com a pessoa ao longo dos 4 meses do programa. O RH recebe só indicadores do grupo, anonimizados.
+
+Mande este post para quem cuida das pessoas na sua empresa.
 
 #fairhealth #saudecorporativa #felicidadenotrabalho #medicinadoestilodevida #gestaodepessoas''',
-  palavras='felicidade de quem trabalha,Medicina do Estilo de Vida,saúde mental'),
-
+  palavras='felicidade no trabalho,Medicina do Estilo de Vida,colaboradores'),
  dict(id='P02', data=D(16), semana=3, bloco='9 · Esgotamento', eixo='Notícias + Cultura', fmt=REEL,
   titulo='Podcast (corte 2): o que o Butão ensina sobre felicidade no trabalho',
   sub='Segundo corte do vídeo do Seminário Internacional Mirix, com o Fernando Brancaccio',
-  status='Pauta (reels intercalam o podcast e a Marília, decisão de 23/11)', resp='Nina (cortes e edição com /editar)',
+  status='Pauta (10/12): falta a transcrição de 23/11, que fica no computador da Nina, para escolher os trechos do Butão. Trechos do Fernando já anotados e ainda não usados: 23:30–24:02 e 10:14–10:28', resp='Nina (cortes e edição com /editar)',
   espec=ESP_REEL + ' Cortes do vídeo do seminário, recorte vertical em quem fala, nome na tela.',
   fio='Vem de: 14/12, os sinais de esgotamento. Leva para: 18/12, o que influencia a felicidade dos colaboradores.',
   visual='Mesmo formato do reel de 02/12: recorte 9:16 em quem fala, nome em Tiffany, legendas sempre, fundo Tiffany com o logo no fim. Sem logos da Mirix.',
@@ -365,8 +372,8 @@ PENDENCIAS = [
  ('D02, D11', 'Fotos de banco com licença comercial (aérea de duas pessoas em poltronas; perfil olhando para o céu).', 'Nina', 'Aberta'),
  ('D03, D05', 'Quais dados o smartwatch e a bioimpedância registram. Direitos da imagem da capa do sono (da Nina). Revisão do Dr. Ronald no D03 (cita estudos).', 'Dr. Ronald e fairdata', 'Aberta'),
  ('D04, D10', 'Vídeos da Marília: data de gravação, nome e CRM dela na tela (CFM). Revisão do roteiro do sono pelo Dr. Ronald.', 'Dra. Marília, Dr. Ronald e Nina', 'Aberta'),
- ('D06', 'Conferir o texto da OMS (CID-11) sobre burnout e a redação sobre a NR-01. Revisão médica ou da psicóloga.', 'Comunicação e Dr. Ronald', 'Aberta'),
- ('D07', 'Percentuais e fonte dos fatores da felicidade (candidata: Mapa da Felicidade Real, já usado em 25/11).', 'Comunicação', 'Aberta'),
+ ('D06', 'Texto da OMS conferido (10/12). Falta conferir os fatores no Guia do MTE e a revisão médica ou da psicóloga.', 'Comunicação e Dr. Ronald', 'Aberta'),
+ ('D07', 'Saiu o slide dos percentuais (10/12): sem pesquisa com os fatores e a fonte. Volta se aparecer o dado.', 'Comunicação', 'Aberta'),
  ('P02, P03', 'Cortes 2 e 3 do podcast: escolher os trechos na transcrição de 23/11 (sem repetir o S01). Mesmas autorizações do S01 e o CRM do Dr. Ronald no corte 3.', 'Nina', 'Aberta'),
  ('D09', 'O que o relatório do RH mostra de fato (fairdata). Não mostrar indicador que ainda não existe.', 'Nina e fairdata', 'Aberta'),
  ('D10', 'Resposta automática da palavra CUIDADO funcionando até 23/12.', 'Comunicação', 'Aberta'),
