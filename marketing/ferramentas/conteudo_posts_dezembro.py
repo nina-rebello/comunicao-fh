@@ -169,20 +169,20 @@ Mande este post para quem cuida do time na sua empresa.
   palavras='saúde dos colaboradores,Escritório do Cuidado,atendimento'),
  dict(id='D06', data=D(14), semana=3, bloco='9 · Esgotamento', eixo='Notícias + Produto', fmt=CARR,
   titulo='3 sinais de esgotamento no trabalho que a OMS descreve',
-  status='Texto v2 (10/12) para aprovação: definição conferida na OMS, chamada de salvar no lugar do "Comente CUIDADO", visual mais simples (direção de 09/12)',
+  status='Texto v3 (10/12) para aprovação: OMS conferida; fatores da NR-01 conferidos no guia do MTE (p. 8) e "conflitos" trocado por "maus relacionamentos"; chamada a decidir (salvar ou Comente CUIDADO)',
   resp='Nina',
   sub='O cansaço constante não é fraqueza',
   inspiracao='Posts "Esgotamento emocional" e "Bournout em mulheres multitarefas" ("sinal de burnout e não de fraqueza"). Da colagem, fica só a ideia do destaque na palavra: a direção de 09/12 pede slides mais simples e foto de pessoa.',
   cta='Salve este post para a próxima conversa com a liderança',
-  fonte='OMS, "Burn-out an occupational phenomenon: International Classification of Diseases" (28/05/2019; CID-11, QD85): síndrome resultante de estresse crônico no trabalho que não foi gerenciado com sucesso; três dimensões: energia esgotada ou exaustão, mais distância mental do trabalho (negativismo ou cinismo) e eficácia profissional reduzida; fenômeno ocupacional, não classificado como condição médica. NR-01: Portaria MTE 1.419/2024 (capítulo 1.5, fatores psicossociais no gerenciamento de riscos ocupacionais) e Guia de informações sobre os fatores de riscos psicossociais relacionados ao trabalho (MTE, 2025). CVV 188.',
-  validar='Conferir no Guia do MTE os fatores citados (sobrecarga, pouco controle sobre o trabalho, conflitos). Revisão do Dr. Ronald ou da psicóloga (sem rótulo de diagnóstico). Sem promessa de conformidade com a NR-01.',
+  fonte='OMS, "Burn-out an occupational phenomenon: International Classification of Diseases" (28/05/2019; CID-11, QD85): síndrome resultante de estresse crônico no trabalho que não foi gerenciado com sucesso; três dimensões: energia esgotada ou exaustão, mais distância mental do trabalho (negativismo ou cinismo) e eficácia profissional reduzida; fenômeno ocupacional, não classificado como condição médica. NR-01: Portaria MTE 1.419/2024 (capítulo 1.5, fatores psicossociais no gerenciamento de riscos ocupacionais) e Guia de informações sobre os Fatores de Riscos Psicossociais Relacionados ao Trabalho (MTE, Brasília, 2025), p. 8, "Listagem exemplificativa": excesso de demandas no trabalho (sobrecarga); baixo controle no trabalho/falta de autonomia; "más relacionamentos no local de trabalho" (assim no guia). Conferido no PDF do gov.br em 10/12. CVV 188.',
+  validar='Chamada: o calendário de 10/12 diz "Comente CUIDADO", o texto usa salvar (a resposta automática da palavra CUIDADO só fica pronta até 23/12, e comentar num post de esgotamento expõe a pessoa). Revisão do Dr. Ronald ou da psicóloga (sem rótulo de diagnóstico). Sem promessa de conformidade com a NR-01.',
   roteiro=[
    ('Slide 1 · capa', '3 sinais de esgotamento no trabalho que a OMS descreve.\nO cansaço constante não é fraqueza.', '', 'Foto de pessoa (banco com licença), sem rosto identificável.', ''),
    ('Slide 2 · contexto', 'Na CID-11, a OMS trata o burnout como um fenômeno ocupacional: estresse crônico no trabalho que não foi bem gerenciado.\nNão é falta de caráter, e não é fraqueza.', '', '', 'Funciona sozinho.'),
    ('Slide 3 · exaustão', 'Exaustão\nA sensação de energia esgotada.', '', '', 'Texto da OMS.'),
    ('Slide 4 · distância', 'Distância do trabalho\nMais distância mental do trabalho, ou negativismo e cinismo em relação a ele.', '', '', 'Texto da OMS.'),
    ('Slide 5 · eficácia', 'Eficácia reduzida\nA pessoa passa a render menos no trabalho.', '', '', 'Texto da OMS: eficácia profissional reduzida.'),
-   ('Slide 6 · o que a liderança pode fazer', 'Rotular não ajuda. Perguntar ajuda: o que está pesando?\nSobrecarga, pouco controle sobre o próprio trabalho e conflitos estão entre os fatores de risco psicossocial que a NR-01 inclui no gerenciamento de riscos da empresa.', '', '', 'Conferir no Guia do MTE.'),
+   ('Slide 6 · o que a liderança pode fazer', 'Rotular não ajuda. Perguntar ajuda: o que está pesando?\nExcesso de demandas, pouco controle sobre o próprio trabalho e maus relacionamentos estão entre os fatores de risco psicossocial do guia do Ministério do Trabalho para a NR-01.', '', '', 'Conferido no guia do MTE (2025), p. 8, listagem exemplificativa.'),
    ('Slide 7 · Escritório do Cuidado + chamada', 'No Escritório do Cuidado, psicólogo, médico e assistente social escutam e acompanham cada pessoa, com bioimpedância e smartwatch no atendimento. O RH recebe só indicadores do grupo, anonimizados.\nSalve este post para a próxima conversa com a liderança.\nPrecisa de ajuda agora? CVV, 188, 24 horas.', '', '', 'Chamada única; CVV em texto pequeno.'),
    (VIS, 'Carrossel 4:5, 7 slides, simples e focado na informação (direção de 09/12): creme, título em negrito, uma palavra-chave por slide no marca-texto Tiffany, uma foto de pessoa (banco com licença, sem rosto identificável). Sem colagem e sem rabisco.', '', '', ''),
   ],
@@ -190,7 +190,7 @@ Mande este post para quem cuida do time na sua empresa.
 
 Na CID-11, a Organização Mundial da Saúde trata o burnout como um fenômeno ocupacional: o resultado de estresse crônico no trabalho que não foi bem gerenciado. Os três sinais são a exaustão, a distância mental do trabalho (com negativismo ou cinismo) e a eficácia profissional reduzida.
 
-Para quem lidera, rotular alguém não ajuda. Perguntar o que está pesando ajuda. Sobrecarga, pouco controle sobre o próprio trabalho e conflitos estão entre os fatores de risco psicossocial que a NR-01 inclui no gerenciamento de riscos da empresa. A saúde mental no trabalho entra nessa conta.
+Para quem lidera, rotular alguém não ajuda. Perguntar o que está pesando ajuda. Excesso de demandas, pouco controle sobre o próprio trabalho e maus relacionamentos estão entre os fatores de risco psicossocial que o guia do Ministério do Trabalho para a NR-01 lista. A saúde mental no trabalho entra nessa conta.
 
 No Escritório do Cuidado, psicólogo, médico e assistente social escutam e acompanham cada pessoa, com bioimpedância e smartwatch no atendimento, ao lado do SST e do plano de saúde. O RH recebe só indicadores do grupo, anonimizados.
 
