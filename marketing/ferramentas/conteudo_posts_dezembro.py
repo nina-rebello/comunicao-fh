@@ -169,7 +169,7 @@ Mande este post para quem cuida do time na sua empresa.
   palavras='saúde dos colaboradores,Escritório do Cuidado,atendimento'),
  dict(id='D06', data=D(14), semana=3, bloco='9 · Esgotamento', eixo='Notícias + Produto', fmt=CARR,
   titulo='3 sinais de esgotamento no trabalho que a OMS descreve',
-  status='Conteúdo aprovado (10/12), com a chamada de salvar do slide 7. Capa em aprovação: três opções em instagram/posts/sinais-esgotamento/capas.html. Falta a revisão clínica dos slides 2 a 5',
+  status='Conteúdo e capa aprovados (10/12); carrossel desenhado em instagram/posts/sinais-esgotamento, em aprovação. Falta a licença da foto da capa e a revisão clínica dos slides 2 a 5',
   resp='Nina',
   sub='O cansaço constante não é fraqueza',
   inspiracao='Posts "Esgotamento emocional" e "Bournout em mulheres multitarefas" ("sinal de burnout e não de fraqueza"). Da colagem, fica só a ideia do destaque na palavra: a direção de 09/12 pede slides mais simples e foto de pessoa.',
