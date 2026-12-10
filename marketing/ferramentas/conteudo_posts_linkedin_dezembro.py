@@ -62,11 +62,11 @@ No Escritório do Cuidado, funciona assim:
 
 1. Escuta. O primeiro encontro é uma conversa. Rotina, trabalho, o que pesa. E a pergunta que guia tudo: o que importa para você?
 
-2. Atendimento. Médico, psicólogo, assistente social e felicitologista, dentro da empresa ou a distância, em horários que conversam com o expediente.
+2. Atendimento. Médico, psicólogo, assistente social e felicitologista, dentro da empresa ou a distância, com presença semanal ou quinzenal, conforme o porte da empresa.
 
 3. Plano. Cada colaborador sai com um plano individual, feito para a vida dele, com base na Medicina do Estilo de Vida: sono, alimentação, movimento, estresse, relações.
 
-4. Acompanhamento. O cuidado continua entre um atendimento e outro, com bioimpedância e smartwatch mostrando como foram as últimas semanas.
+4. Acompanhamento. A bioimpedância entra no atendimento, e o smartwatch mostra como foram as últimas semanas. O cuidado continua entre um atendimento e outro.
 
 No programa de quatro meses, isso começa por um diagnóstico do grupo no primeiro mês e termina com a mensuração dos indicadores no quarto. O RH acompanha o que muda no grupo, com indicadores anonimizados. Nenhum dado individual sai do atendimento.
 
