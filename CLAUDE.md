@@ -57,6 +57,12 @@ Para gerar: escreva o conteúdo num `marketing/ferramentas/conteudo_posts_<perí
 `python3 marketing/ferramentas/gerar_cronograma_simples.py marketing/Cronograma_Posts_<período>.xlsx marketing/ferramentas/conteudo_posts_<período>.py`.
 Novembro está em `marketing/Cronograma_Posts_03-11_a_30-11.xlsx`.
 
+**Planilha só dos reels (Nina, 10/12):** para roteirizar e gravar, com o roteiro cena a cena (tela, fala, visual, observação) e as
+colunas de gravação e edição depois das 9 do modelo. Gere com
+`python3 marketing/ferramentas/gerar_cronograma_reels.py marketing/Cronograma_Reels_<período>.xlsx marketing/ferramentas/conteudo_posts_<período>.py`.
+Dezembro está em `marketing/Cronograma_Reels_02-12_a_30-12.xlsx`. A planilha do LinkedIn é separada
+(`Cronograma_Posts_LinkedIn_25-11_a_30-12.xlsx`) e não serve para roteirizar reels.
+
 ## Legendas (pedido da Nina, 20/10)
 
 - Toda legenda é escrita com a skill **ig-caption** (`.claude/skills/ig-caption`), rodando o verificador
