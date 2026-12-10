@@ -1,40 +1,46 @@
-# Carrossel: Como o cuidado entra na rotina sem atrapalhar o trabalho · 8 slides
+# Carrossel: Como o cuidado entra na rotina sem atrapalhar o trabalho · 6 slides
 
-Versão Instagram do LinkedIn de 09/12 (L07, texto aprovado pela Nina). Mesmo conteúdo, em 8 slides de
+Versão Instagram do LinkedIn de 09/12 (L07, texto aprovado pela Nina), condensada em 6 slides de
 1080 × 1350: o formato 4:5 serve também para o LinkedIn. Data no calendário: **a definir**.
 
-**Status (10/12):** modelo de conteúdo para aprovação. Os espaços de foto estão em branco, com a
-descrição da cena: a Nina escolhe as imagens. Depois do conteúdo aprovado, vem o acabamento da capa e,
-por último, o dos outros slides. Ainda não foi para o Canva.
+**Status (10/12):** v2 para aprovação. Retorno da Nina sobre a v1 (8 slides): mais elegância na
+disposição, nem todo slide precisa de elemento gráfico (texto bem escrito basta), capa com foto de fundo
+inteira, manter o slide dos 4 meses com outro jogo de cores e reduzir para 6 slides. Os espaços de foto
+estão vazios, com a descrição da cena: a Nina escolhe as imagens. Ainda não foi para o Canva.
 
 Usa o design system (`instagram/marca/design-system/`): Onest nos textos, Sniglet só no nome da marca,
-fundos creme e off-white, um slide Tiffany (5), um slide verde de contraste (7), cartão branco de dado (2)
+linha de cima com a marca e o perfil, títulos grandes e justos, destaque em cor (verde-profundo no claro,
+Tiffany no escuro), fios finos em vez de cartões. Fundos creme e off-white, um slide verde de contraste (5)
 e o logo círculo no fim. Se valer a Raleway do CLAUDE.md, a troca é rápida.
 
 Arquivos: `slides.html` (texto e layout), `png/` (artes) e `previa.png`.
 
 ## Slide a slide
 
-1. **Capa** · Como o cuidado entra na rotina sem atrapalhar o trabalho. / Tudo acontece no atendimento.
-   *Foto:* colaborador sendo atendido dentro da empresa, no meio do expediente.
-2. **Por que dentro da empresa** · A principal barreira ao cuidado é o tempo e o acesso. / Numa indústria
-   química atendida, 92,7% dos colaboradores usaram o Escritório do Cuidado (grade de 55 pontos, 51
-   contados). Fonte: relatório do Escritório do Cuidado, 01/01 a 23/11/2026.
-3. **Onde e com quem** · Dentro da empresa ou a distância. / Presença semanal ou quinzenal, conforme o
-   porte da empresa. / Quem atende: médico, psicólogo, assistente social, felicitologista. Em plantões
-   alternados. *Foto:* o time de atendimento na empresa.
-4. **A escuta** · O atendimento começa pela escuta. / Rotina, trabalho, o que pesa. E a pergunta que guia
-   tudo: o que importa para você? *Foto:* duas pessoas conversando, o rosto de quem ouve.
-5. **O plano** · Dali sai um plano individual, feito com a pessoa. / A base são os 7 pilares da Medicina
-   do Estilo de Vida (as 7 tags).
-6. **O acompanhamento** · O acompanhamento segue a cada retorno. / A bioimpedância entra no atendimento. O
-   smartwatch mostra as semanas entre um atendimento e outro. *Foto:* smartwatch no pulso de um
-   colaborador (ou a bioimpedância no atendimento).
-7. **O programa e o RH** · Um programa de 4 meses (régua: diagnóstico no 1º mês, Escritório do Cuidado do
-   1º ao 4º, mensuração no 4º). / O RH acompanha o grupo em indicadores anonimizados. Nenhum dado
-   individual sai do atendimento.
-8. **Chamada** · O que mais dificulta o cuidado com a saúde no dia a dia da sua empresa? / Mande este post
-   para quem cuida do time na sua empresa.
+1. **Capa** (foto de fundo inteira, degradê verde-tinta embaixo) · Como o cuidado entra na rotina sem
+   atrapalhar o trabalho. / Tudo acontece no atendimento.
+   *Foto:* colaborador sendo atendido dentro da empresa, no meio do expediente; o rosto na metade de cima.
+2. **Onde e com quem** (só texto, lista com fios) · Dentro da empresa ou a distância. / Presença semanal
+   ou quinzenal, conforme o porte da empresa. / Quem atende: médico, psicólogo, assistente social,
+   felicitologista. / Em plantões alternados.
+3. **A escuta e o plano** (foto em cima) · O atendimento começa pela escuta. / Rotina, trabalho, o que
+   pesa. E a pergunta que guia tudo: o que importa para você? / Dali sai um plano individual, feito com a
+   pessoa, com base nos 7 pilares da Medicina do Estilo de Vida.
+   *Foto:* duas pessoas conversando, o rosto de quem ouve.
+4. **O acompanhamento** (texto e foto vertical lado a lado) · O acompanhamento segue a cada retorno. / A
+   bioimpedância entra no atendimento. / O smartwatch mostra as semanas entre um atendimento e outro.
+   *Foto:* smartwatch no pulso de um colaborador (ou a bioimpedância no atendimento), vertical.
+5. **O programa e o RH** (verde; régua dos 4 meses: diagnóstico no 1º mês, Escritório do Cuidado do 1º
+   ao 4º, mensuração no 4º) · Um programa de 4 meses. / O RH acompanha o grupo em indicadores
+   anonimizados. / Nenhum dado individual sai do atendimento. Há uma variante clara (fundo creme, barra
+   do Escritório em verde-profundo) para comparar.
+6. **A prova e a chamada** · Numa indústria química atendida: 92,7% dos colaboradores usaram o
+   Escritório do Cuidado. 51 de 55 colaboradores ativos. Fonte: relatório do Escritório do Cuidado,
+   01/01 a 23/11/2026. / Mande este post para quem cuida do time na sua empresa.
+
+Saíram da v1: a frase "A principal barreira ao cuidado é o tempo e o acesso" (sem fonte), as tags dos 7
+pilares, a linha dos retornos e a pergunta "O que mais dificulta o cuidado..." (fica na legenda do
+LinkedIn).
 
 ## Legenda (Instagram)
 
@@ -63,10 +69,8 @@ Mande este post para quem cuida do time na sua empresa.
 ## Pendências
 
 - **Data:** em que dia entra no calendário (post extra ou no lugar de um dos já programados).
-- **Fotos:** 4 espaços (capa, slides 3, 4 e 6). No banco licenciado (`instagram/marca/fotos-banco/`) há
-  `conversa1.jpg` a `conversa3.jpg`, que podem servir para o slide 4. Imagens sem direitos confirmados não
+- **Fotos:** 3 espaços (capa de fundo inteiro, slide 3 em cima, slide 4 vertical). No banco licenciado
+  (`instagram/marca/fotos-banco/`) há `conversa1.jpg` a `conversa3.jpg`, que podem servir para o slide 3. Imagens sem direitos confirmados não
   entram no repositório público: vão direto para o Canva.
-- **Slide 2:** "A principal barreira ao cuidado é o tempo e o acesso" é uma afirmação geral, sem fonte. Se
-  preferir não afirmar, uma saída é deixar o número falar: "Quando o cuidado está dentro da empresa, as
-  pessoas usam."
+- **Slide 5:** fundo verde (atual) ou a variante clara.
 - **Fonte:** o design system novo (Onest) ou a Raleway do CLAUDE.md (16/11).
