@@ -41,9 +41,9 @@ const SEMANAS = [
   { n: 5, ini: 30, fim: 30, rotulo: "30/11", desc: "Passagem para dezembro, com o RH fechando o orçamento de 2027: o reel \"Dezembro chegou\" (publicado). O primeiro corte do podcast vai para quarta, 02/12." },
 ];
 module.exports = {
-  mes: 10, nomeMes: "Novembro", periodo: "01/11 a 30/11", sub: "Instagram: 3 por semana  ·  LinkedIn: quartas",
+  mes: 10, nomeMes: "Novembro", periodo: "01/11 a 30/11", sub: "Instagram: 3 por semana  ·  LinkedIn: semanal",
   gradeInicio: new Date(2026, 10, 2), semanasNaGrade: 5,
-  objetivo: "Fechar a apresentação da fairhealth e abrir a conversa com o RH. Primeiro, mostramos o cuidado na prática e as provas de que ele funciona. Depois, usamos temas do momento (Novembro Azul, NR-01, saúde do RH, Geração Z) para mostrar que entendemos o que as empresas estão vivendo e terminamos com o convite para conhecer o Escritório do Cuidado, enquanto o RH fecha o orçamento de 2027. No LinkedIn, a partir de 25/11, um post por semana, sempre na quarta, com o olhar da empresa: RH, CFO e liderança.",
+  objetivo: "Fechar a apresentação da fairhealth e abrir a conversa com o RH. Primeiro, mostramos o cuidado na prática e as provas de que ele funciona. Depois, usamos temas do momento (Novembro Azul, NR-01, saúde do RH, Geração Z) para mostrar que entendemos o que as empresas estão vivendo e terminamos com o convite para conhecer o Escritório do Cuidado, enquanto o RH fecha o orçamento de 2027. No LinkedIn, a partir de 25/11, um post por semana (quarta até 09/12, segunda a partir de 14/12, junto com o carrossel), com o olhar da empresa: RH, CFO e liderança.",
   POSTS, LINKEDIN, DATAS, SEMANAS,
   painel: { titulo: "Para novembro funcionar", itens: [
     "Até 26/11: autorização de BH Ao Vivo e da Mirix e ok de Fernando e Dr. Ronald para o primeiro corte do podcast (30/11)",

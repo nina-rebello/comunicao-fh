@@ -34,11 +34,11 @@ const LINKEDIN = [
     "O que Fernando Brancaccio e Dr. Ronald Maia Filho apresentaram em Belo Horizonte, com a matéria do BH Ao Vivo no primeiro comentário", "Pergunta: a felicidade do time é medida ou só presumida?"],
   [9, "texto", "Compreensão", "Produto", "Como o cuidado entra na rotina", "Como o cuidado entra na rotina sem atrapalhar o trabalho",
     "Escuta, atendimento, plano e acompanhamento, num programa de 4 meses", "Pergunta: o que mais dificulta o cuidado na sua empresa?"],
-  [16, "texto", "Compreensão", "Produto", "Plano individualizado de cuidado", "Plano individualizado: o cuidado que cabe na vida de cada colaborador",
+  [14, "texto", "Compreensão", "Produto", "Plano individualizado de cuidado", "Plano individualizado: o cuidado que cabe na vida de cada colaborador",
     "Como o plano nasce da escuta, como é acompanhado e o que o RH enxerga", "Pergunta: o programa de saúde pergunta o que importa para cada pessoa?"],
-  [23, "texto", "Confiança", "Produto", "Levar o cuidado para a empresa em janeiro", "Como levar o cuidado para a sua empresa em janeiro",
+  [21, "texto", "Confiança", "Produto", "Levar o cuidado para a empresa em janeiro", "Como levar o cuidado para a sua empresa em janeiro",
     "Conversa, proposta personalizada e implementação, para quem fecha o planejamento de 2027", "Convite, com o link no primeiro comentário"],
-  [30, "texto", "Atualidade", "Notícias", "O cansaço constante não é fraqueza", "O cansaço constante não é fraqueza",
+  [28, "texto", "Atualidade", "Notícias", "O cansaço constante não é fraqueza", "O cansaço constante não é fraqueza",
     "Os 3 sinais de esgotamento que a OMS descreve e o que o líder pode fazer", "Pergunta: o gestor sabe o que fazer ao ver esses sinais?"],
 ];
 const DATAS = { 1: "Dezembro começa", 24: "Véspera de Natal", 25: "Natal (feriado)", 31: "Réveillon" };
@@ -50,9 +50,9 @@ const SEMANAS = [
   { n: 5, ini: 28, fim: 31, rotulo: "28 a 30/12", desc: "Virada do ano. O RH leva 5 perguntas para o planejamento de 2027 e o Dr. Ronald fecha o ano com a pergunta que abre cada atendimento (podcast, corte 3)." },
 ];
 module.exports = {
-  mes: 11, nomeMes: "Dezembro", periodo: "02/12 a 30/12", sub: "Instagram: reels na quarta  ·  LinkedIn: toda quarta",
+  mes: 11, nomeMes: "Dezembro", periodo: "02/12 a 30/12", sub: "Instagram: reels na quarta  ·  LinkedIn: segundas",
   gradeInicio: new Date(2026, 10, 30), semanasNaGrade: 5,
-  objetivo: "Fechar o ano mostrando o cuidado por trás dos temas que o RH já tem na cabeça: a saída de pessoas, o sono, os dados, o esgotamento e a felicidade. Cada tema leva ao Escritório do Cuidado e ao que o RH recebe, indicadores do grupo e anonimizados. Terminamos com como o programa de 4 meses começa, enquanto o RH planeja 2027. No LinkedIn, um post por semana, sempre na quarta, com o olhar da empresa: RH, CFO e liderança.",
+  objetivo: "Fechar o ano mostrando o cuidado por trás dos temas que o RH já tem na cabeça: a saída de pessoas, o sono, os dados, o esgotamento e a felicidade. Cada tema leva ao Escritório do Cuidado e ao que o RH recebe, indicadores do grupo e anonimizados. Terminamos com como o programa de 4 meses começa, enquanto o RH planeja 2027. No LinkedIn, um post por semana (quarta até 09/12, segunda a partir de 14/12, junto com o carrossel), com o olhar da empresa: RH, CFO e liderança.",
   POSTS, LINKEDIN, DATAS, SEMANAS,
   painel: { titulo: "Para dezembro funcionar", itens: [
     "Até 01/12: autorização de BH Ao Vivo e da Mirix, ok de Fernando e Dr. Ronald e CRM dele para o corte 1 do podcast e o LinkedIn (02/12)",
@@ -61,7 +61,7 @@ module.exports = {
     "Até 14/12 e 30/12: texto da OMS e da NR-01 conferidos nos originais",
     "Até 16/12: trechos dos cortes 2 e 3 do podcast escolhidos na transcrição, com o CRM do Dr. Ronald na tela",
     "Até 18/12: percentuais da felicidade com fonte",
-    "Até 23/12: resposta automática da palavra CUIDADO e link do LinkedIn no ar",
-    "Toda quarta: definir quem publica o LinkedIn (página fairhealth ou perfil FairJob) e quem compartilha até 9:00",
+    "Até 21/12: link do LinkedIn no ar (convite); até 23/12: resposta automática da palavra CUIDADO",
+    "Toda segunda: definir quem publica o LinkedIn (página fairhealth ou perfil FairJob) e quem compartilha até 9:00",
   ] },
 };

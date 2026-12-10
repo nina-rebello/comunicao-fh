@@ -1,4 +1,5 @@
-# Cronograma do LinkedIn da fairhealth: 1 post por semana, toda quarta (pedido da Nina, 24/11), de 25/11 a 30/12.
+# Cronograma do LinkedIn da fairhealth: 1 post por semana, de 25/11 a 30/12. Quartas até 09/12 (pedido da Nina, 24/11); a partir de 14/12,
+# segundas, junto com o carrossel do Instagram (pedido da Nina, 10/12: a quarta fica só de reel).
 # 25/11 (Nina): saiu o post "Entre a medicina do trabalho e o plano de saúde"; não contrapomos o Escritório à medicina do trabalho nem ao plano de saúde.
 # Substitui o calendário de quintas do linkedin/README.md. Usado por gerar_cronograma_simples.py (modelo padrão):
 #   python3 marketing/ferramentas/gerar_cronograma_simples.py marketing/Cronograma_Posts_LinkedIn_25-11_a_30-12.xlsx marketing/ferramentas/conteudo_posts_linkedin_dezembro.py
@@ -104,7 +105,7 @@ Na sua empresa, qual indicador mostra hoje se o programa de saúde está sendo u
 
 #fairhealth #saudecorporativa #gestaodepessoas'''),
 
- dict(id='L11', data=D(12, 16), semana=4, bloco='Compreensão', fmt=TXT, eixo='Produto',
+ dict(id='L11', data=D(12, 14), semana=4, bloco='Compreensão', fmt=TXT, eixo='Produto',
   titulo='Plano individualizado: o cuidado que cabe na vida de cada colaborador',
   sub='Como o plano nasce da escuta, como é acompanhado e o que o RH enxerga',
   validar='Descrição conforme o site (plano individual por dimensão da MEV, acompanhamento contínuo) e o Instagram de 16/10 e 03/11. O depoimento A1 já foi usado em 03/11; formato dos depoimentos com o Dr. Ronald (CFM) segue pendente. Imagem opcional: a arte do triângulo (plano de cuidado, saúde integral, qualidade de vida) do Instagram de 16/10, refeita em quadrado. Substitui os 7 pilares (Nina, 25/11: preferiu falar do plano individualizado).',
@@ -129,10 +130,10 @@ Para a empresa, a consequência é prática: quem tem um plano que cabe na rotin
 O programa de saúde da sua empresa pergunta o que importa para cada pessoa?
 
 #fairhealth #saudecorporativa #medicinadoestilodevida'''),
- dict(id='L09', data=D(12, 23), semana=5, bloco='Confiança', fmt=TXT, eixo='Produto',
+ dict(id='L09', data=D(12, 21), semana=5, bloco='Confiança', fmt=TXT, eixo='Produto',
   titulo='Como levar o cuidado para a sua empresa em janeiro',
   sub='Conversa, proposta personalizada e implementação, para quem fecha o planejamento de 2027',
-  validar='Página de contato do Escritório do Cuidado no ar até 23/12, com UTM do LinkedIn (sem diagnóstico gratuito). Véspera de Natal: alcance menor; se preferir, antecipar para terça, 22/12. Só o que está no site: conversa, proposta personalizada, implementação. Sem preço e sem prazo além do que está no site.',
+  validar='Página de contato do Escritório do Cuidado no ar até 21/12, com UTM do LinkedIn (sem diagnóstico gratuito). Semana do Natal: alcance menor. Só o que está no site: conversa, proposta personalizada, implementação. Sem preço e sem prazo além do que está no site.',
   roteiro=[
    (PRIM, 'Começar a cuidar do seu time em janeiro é mais simples do que parece.', '', '', ''),
    (DESE, 'Três passos: uma conversa para entender o time e o que pesa hoje; uma proposta personalizada, sob medida; implementação, com onboarding e primeiros atendimentos. O programa dura 4 meses: diagnóstico do grupo no 1º mês, Escritório do Cuidado do 1º ao 4º e mensuração dos indicadores no 4º.', '', '', ''),
@@ -157,10 +158,10 @@ Se a saúde do seu time está nos planos de 2027, o link para falar com a gente 
 
 #fairhealth #saudecorporativa #RH'''),
 
- dict(id='L10', data=D(12, 30), semana=6, bloco='Atualidade', fmt=TXT, eixo='Notícias + Produto',
+ dict(id='L10', data=D(12, 28), semana=6, bloco='Atualidade', fmt=TXT, eixo='Notícias + Produto',
   titulo='O cansaço constante não é fraqueza',
   sub='Os 3 sinais de esgotamento que a OMS descreve e o que o líder pode fazer',
-  validar='Conferir o texto da OMS (CID-11) e a redação sobre a NR-01 nos originais. Revisão do Dr. Ronald ou da psicóloga (sem rótulo de diagnóstico). Última quarta do ano: pode ser adiantado para 29/12 se a página tiver menos movimento no dia 30.',
+  validar='Conferir o texto da OMS (CID-11) e a redação sobre a NR-01 nos originais. Revisão do Dr. Ronald ou da psicóloga (sem rótulo de diagnóstico). Última semana do ano: alcance menor.',
   roteiro=[
    (PRIM, 'O cansaço constante não é fraqueza. É um sinal que o gestor precisa saber ler.', '', '', ''),
    (DESE, 'A OMS trata o burnout como fenômeno ligado ao trabalho: estresse crônico que não foi bem gerenciado, com três sinais (exaustão, distanciamento do trabalho e sensação de menor eficácia). Rotular não ajuda; perguntar o que está pesando ajuda. Sobrecarga, pouca autonomia e conflito estão entre os fatores de risco psicossocial que a NR-01 trata como de gestão. O Escritório do Cuidado escuta e acompanha, e o RH recebe só indicadores do grupo. CVV 188.', '', '', ''),
