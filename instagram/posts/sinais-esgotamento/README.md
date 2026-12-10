@@ -18,7 +18,7 @@ Instagram, domingo 14/12, carrossel de 7 slides. O texto e a legenda estão em
 | A | Foto em cima (`fotos-banco/estresse.jpg`, Unsplash, pessoa coberta de post-its, sem rosto) e título no creme. |
 | B | Tipográfica: "3" grande em verde-profundo, título, fio Tiffany, "não é fraqueza" no marca-texto Tiffany. Fundo creme. |
 | C | A mesma da B no fundo Tiffany, com o marca-texto em verde-profundo e letra branca. |
-| D | Foto inteira no fundo, título e "não é fraqueza" no alto, sobre o fundo branco da foto. Escolha da Nina. |
+| D | Foto inteira no fundo, título no alto, sobre o fundo branco da foto. "Esgotamento no trabalho" grifado no Tiffany (pedido da Nina, 10/12); "não é fraqueza" em verde, sem grifo, para ficar um destaque só. Escolha da Nina. |
 
 Inspiração: os posts "Esgotamento emocional" e "Bournout em mulheres multitarefas" (`instagram/inspiracoes-dezembro.md`).
 Deles ficam o destaque na palavra e a frase "o cansaço constante não é fraqueza". O azul do marca-texto vira Tiffany, e a
