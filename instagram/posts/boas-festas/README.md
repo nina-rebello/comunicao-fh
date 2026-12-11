@@ -1,0 +1,26 @@
+# Boas festas (D11, Instagram 24/12)
+
+Foto única. Feito a partir da base da Nina no Canva (selo, árvore com os logos da família fairjob como bolas,
+"Boas festas" e a frase) e da referência de pôster com a árvore de pílulas que ela mandou em 11/12.
+Fontes do design system: Onest em tudo e Sniglet só nos nomes de marca.
+
+## Status
+
+Duas opções em aprovação (11/12), em `opcoes.html` e `png/`:
+
+| Opção | Ideia |
+|---|---|
+| A · pôster | Fundo creme, "Boas festas" grande à esquerda, árvore de pílulas em verde-profundo com os 5 logos como bolas (fairjob no topo), frase embaixo à esquerda. Só as cores da marca. |
+| B · selo | A base da Nina arrumada: selo creme com bordas picotadas sobre verde-profundo, filete dourado, título centralizado, árvore de três andares com os logos em pirâmide, estrela e brilhos dourados, frase centralizada e assinatura fairhealth. |
+
+## Texto
+
+Desejamos a você dias leves, abraços demorados e **momentos felizes** neste Natal.
+Um brinde à saúde e aos novos começos!
+
+## Pendências
+
+- Escolher a opção (A ou B).
+- Confirmar a frase. A alternativa com a missão de cada empresa (felicidade, saúde, aprendizado e confiança) ainda está em aberto.
+- Atualizar o roteiro e a legenda do D11 em `marketing/ferramentas/conteudo_posts_dezembro.py` depois da aprovação.
+- O logo da fairjob (`logo-fairjob.png`) veio do Canva da Nina em 200 px: serve para o post, mas peça o vetor para usos maiores.

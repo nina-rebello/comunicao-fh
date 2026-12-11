@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Boas festas · opções</title>
+<!-- D11, Instagram 24/12. Feito a partir da base da Nina no Canva (selo, árvore com os logos da família fairjob
+     como bolas, "Boas festas" e a frase) e da referência de pôster com a árvore de pílulas que ela mandou em 11/12.
+     Fontes do design system: Onest em tudo e Sniglet só nos nomes de marca. Frase em aprovação. -->
+<link rel="stylesheet" href="../../marca/design-system/tokens.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#cfcfcf;font-family:var(--font-sans);color:var(--verde-tinta)}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;margin:0 auto 40px;background:var(--creme)}
+.abs{position:absolute}
+.topo{position:absolute;left:96px;right:96px;top:64px;display:flex;justify-content:space-between;align-items:baseline;color:rgba(31,58,54,.72)}
+.topo .m{font:400 30px/1 var(--font-brand)}
+.topo .p{font:500 22px/1 var(--font-sans);letter-spacing:.01em}
+.rot{font:800 20px/1 var(--font-sans);letter-spacing:.2em;text-transform:uppercase;color:var(--verde-profundo)}
+.frase{font:400 34px/1.45 var(--font-sans);color:#34504b}
+.frase b{font-weight:700;color:var(--verde-tinta)}
+.bola{position:absolute;display:block}
+.fundo-bola{position:absolute;border-radius:50%;background:#fff}
+
+/* A · pôster: árvore de pílulas, título à esquerda */
+#natal-a .tit{font:800 132px/.94 var(--font-sans);letter-spacing:-.045em}
+.pil{position:absolute;height:88px;border-radius:44px;background:var(--verde-profundo)}
+
+/* B · selo: a base da Nina, limpa */
+#natal-b{background:var(--verde-profundo)}
+.selo{position:absolute;left:45px;top:45px;width:990px;height:1260px;background:var(--creme)}
+.furo{position:absolute;background-image:radial-gradient(circle at 22.5px 22.5px,var(--verde-profundo) 14.5px,transparent 15.5px);background-size:45px 45px}
+.furo.h{left:45px;width:990px;height:45px}
+.furo.v{top:45px;width:45px;height:1260px}
+.linha-ouro{position:absolute;left:89px;top:89px;width:902px;height:1172px;border:2px solid #C49A45}
+#natal-b .tit{font:800 104px/1 var(--font-sans);letter-spacing:-.04em;text-align:center;left:0;width:1080px}
+#natal-b .rot{text-align:center;left:0;width:1080px}
+#natal-b .frase{text-align:center;left:0;width:1080px}
+#natal-b .ass{font:400 34px/1 var(--font-brand);color:var(--verde-profundo);text-align:center;left:0;width:1080px}
+</style>
+</head>
+<body>
+
+<!-- A · pôster -->
+<section class="slide" id="natal-a">
+  <div class="topo"><span class="m">fairhealth</span><span class="p">@fairhealth.br</span></div>
+  <h1 class="tit abs" style="left:92px;top:150px">Boas<br>festas</h1>
+  <p class="rot abs" style="left:98px;top:424px">Natal 2026</p>
+
+  <div class="pil" style="left:435px;top:548px;width:210px"></div>
+  <div class="pil" style="left:380px;top:628px;width:320px"></div>
+  <div class="pil" style="left:325px;top:708px;width:430px"></div>
+  <div class="pil" style="left:270px;top:788px;width:540px"></div>
+  <div class="pil" style="left:215px;top:868px;width:650px"></div>
+  <div class="pil" style="left:455px;top:948px;width:170px"></div>
+
+  <img class="bola" src="../../marca/design-system/assets/Logos/logo-fairjob.png" style="left:472px;top:430px;width:136px;height:136px" alt="fairjob">
+  <img class="bola" src="../../marca/design-system/assets/Logos/logo-circulo.png" style="left:346px;top:608px;width:128px;height:128px" alt="fairhealth">
+  <div class="fundo-bola" style="left:621px;top:698px;width:108px;height:108px"></div>
+  <img class="bola" src="../../marca/design-system/assets/Logos/logo-fairedu.png" style="left:611px;top:688px;width:128px;height:128px" alt="fairedu">
+  <img class="bola" src="../../marca/design-system/assets/Logos/logo-fairtrust.png" style="left:246px;top:768px;width:128px;height:128px" alt="fairtrust">
+  <img class="bola" src="../../marca/design-system/assets/Logos/logo-fairdata.png" style="left:761px;top:848px;width:128px;height:128px" alt="fairdata">
+
+  <p class="frase abs" style="left:96px;top:1104px;width:900px">Desejamos a você dias leves, abraços demorados<br>e <b>momentos felizes</b> neste Natal.<br>Um brinde à saúde e aos novos começos!</p>
+</section>
+
+<!-- B · selo -->
+<section class="slide" id="natal-b">
+  <div class="selo"></div>
+  <div class="furo h" style="top:22.5px"></div>
+  <div class="furo h" style="top:1282.5px"></div>
+  <div class="furo v" style="left:22.5px"></div>
+  <div class="furo v" style="left:1012.5px"></div>
+  <div class="linha-ouro"></div>
+
+  <p class="rot abs" style="top:156px">Natal 2026</p>
+  <h1 class="tit abs" style="top:194px">Boas festas</h1>
+
+  <svg class="abs" style="left:280px;top:410px" width="520" height="510" viewBox="0 0 520 510">
+    <path fill="#2F6B64" d="M240.5,37.9 Q260,10 279.5,37.9 L359.4,152.0 Q372,170 350.3,173.6 L349.8,173.7 Q336,176 344.1,187.4 L430.9,308.8 Q446,330 420.3,333.7 L417.9,334.0 Q404,336 411.6,347.8 L493.7,474.8 Q510,500 480.0,500.0 L40.0,500.0 Q10,500 26.3,474.8 L108.4,347.8 Q116,336 102.1,334.0 L99.7,333.7 Q74,330 89.1,308.8 L175.9,187.4 Q184,176 170.2,173.7 L169.7,173.6 Q148,170 160.6,152.0 Z"/>
+  </svg>
+  <!-- estrela -->
+  <svg class="abs" style="left:496px;top:352px" width="88" height="88" viewBox="-50 -50 100 100">
+    <polygon fill="#C49A45" stroke="#C49A45" stroke-width="7" stroke-linejoin="round" points="0,-44 10.6,-14.6 41.8,-13.6 17.1,5.6 25.9,35.6 0,18 -25.9,35.6 -17.1,5.6 -41.8,-13.6 -10.6,-14.6"/>
+  </svg>
+  <!-- brilhos -->
+  <svg class="abs" style="left:346px;top:476px" width="46" height="46" viewBox="-1 -1 2 2"><path fill="#C49A45" d="M0,-1 C.1,-.1 .1,-.1 1,0 C.1,.1 .1,.1 0,1 C-.1,.1 -.1,.1 -1,0 C-.1,-.1 -.1,-.1 0,-1Z"/></svg>
+  <svg class="abs" style="left:704px;top:452px" width="32" height="32" viewBox="-1 -1 2 2"><path fill="#C49A45" d="M0,-1 C.1,-.1 .1,-.1 1,0 C.1,.1 .1,.1 0,1 C-.1,.1 -.1,.1 -1,0 C-.1,-.1 -.1,-.1 0,-1Z"/></svg>
+  <svg class="abs" style="left:236px;top:690px" width="36" height="36" viewBox="-1 -1 2 2"><path fill="#C49A45" d="M0,-1 C.1,-.1 .1,-.1 1,0 C.1,.1 .1,.1 0,1 C-.1,.1 -.1,.1 -1,0 C-.1,-.1 -.1,-.1 0,-1Z"/></svg>
+  <svg class="abs" style="left:800px;top:660px" width="46" height="46" viewBox="-1 -1 2 2"><path fill="#C49A45" d="M0,-1 C.1,-.1 .1,-.1 1,0 C.1,.1 .1,.1 0,1 C-.1,.1 -.1,.1 -1,0 C-.1,-.1 -.1,-.1 0,-1Z"/></svg>
+
+  <img class="bola" src="../../marca/design-system/assets/Logos/logo-fairjob.png" style="left:480px;top:476px;width:120px;height:120px" alt="fairjob">
+  <img class="bola" src="../../marca/design-system/assets/Logos/logo-circulo.png" style="left:404px;top:618px;width:120px;height:120px" alt="fairhealth">
+  <div class="fundo-bola" style="left:566px;top:628px;width:100px;height:100px"></div>
+  <img class="bola" src="../../marca/design-system/assets/Logos/logo-fairedu.png" style="left:556px;top:618px;width:120px;height:120px" alt="fairedu">
+  <img class="bola" src="../../marca/design-system/assets/Logos/logo-fairtrust.png" style="left:348px;top:770px;width:120px;height:120px" alt="fairtrust">
+  <img class="bola" src="../../marca/design-system/assets/Logos/logo-fairdata.png" style="left:612px;top:770px;width:120px;height:120px" alt="fairdata">
+
+  <p class="frase abs" style="top:986px">Desejamos a você dias leves, abraços demorados<br>e <b>momentos felizes</b> neste Natal.<br>Um brinde à saúde e aos novos começos!</p>
+  <p class="ass abs" style="top:1176px">fairhealth</p>
+</section>
+
+</body>
+</html>
