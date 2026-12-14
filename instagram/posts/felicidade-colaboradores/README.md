@@ -20,11 +20,15 @@ Instagram, sexta 18/12, carrossel de 6 slides. O texto e a legenda estão em
 
 As fotos são ilustrativas: nunca apresentar como time, cliente ou colaborador atendido.
 
-## Design dos slides (10/12)
+## Design dos slides (v5, 14/12)
+
+Texto v5 aprovado pela Nina em 14/12: da pesquisa sobre o que influencia a felicidade (Mapa da Felicidade Real do
+Brasil 2026, Harvard, APA; ver `instagram/referencias.md`) ficaram só os fatores em que a fairhealth atua, cada um
+ligado a quem cuida no Escritório do Cuidado.
 
 | Slide | Como é |
 | --- | --- |
-| 1 | Capa A: foto inteira no fundo, degradê verde embaixo, título branco com "felicidade" grifada. |
-| 2 | Fundo Tiffany, só texto: "clima de festa" grifado em verde-profundo, fio e "É um conjunto de coisas...". |
-| 3 a 5 | Os três temas em cartões brancos sobre o creme (direção visual do post): o tema grande com a primeira palavra grifada no Tiffany e o texto embaixo, com o termo-chave em negrito. |
-| 6 | Escritório do Cuidado (com bioimpedância e smartwatch), "só indicadores do grupo" grifado, a chamada de mandar com o logo. |
+| 1 | Capa A (aprovada em 10/12): foto inteira no fundo, degradê verde embaixo, título branco com "felicidade" grifada. |
+| 2 | Fundo Tiffany: "clima de festa" grifado em verde-profundo, fio e "É o que sustenta a rotina: ter com quem contar, a cabeça leve, o sono e a energia." |
+| 3 a 5 | Cartões brancos: Ter com quem contar, Ansiedade e estresse, Sono e energia. O tema grande com o grifo Tiffany, o dado com o número em negrito verde-profundo, a etiqueta "No Escritório do Cuidado" (quem cuida daquilo) e a fonte em rodapé pequeno. |
+| 6 | "Cada um desses pontos tem quem cuide, dentro da empresa." com o grifo, o Escritório do Cuidado (equipe, MEV, bioimpedância e smartwatch, 4 meses), "só indicadores do grupo" e a chamada de mandar com o logo. |
