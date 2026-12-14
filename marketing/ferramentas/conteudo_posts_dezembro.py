@@ -254,24 +254,25 @@ Mande este post para quem cuida das pessoas na sua empresa.
   cta='Comente CUIDADO (como funciona o Escritório do Cuidado)',
   fonte='Site da fairjob: "relatórios de tendências de saúde, anonimizados e agregados, no painel fairdata"; diagnóstico integrado no 1º mês e mensuração com ciclo de pesquisa fairdata. Programa de 4 meses (Nina, 13/11).',
   validar='O que o relatório do RH mostra de fato (fairdata). Mesma pendência do 04/11: não mostrar indicador que ainda não existe. Todos os números da folha são exemplo e vêm marcados assim.',
+  status='Texto v2 (14/12) em aprovação: a folha do slide 2 usa as categorias do site (perfil de saúde, risco por área e faixa etária, evolução dos indicadores), sem números; chamada CUIDADO ajustada para "como funciona"',
   roteiro=[
    ('Slide 1 · capa', 'O que o RH recebe do Escritório do Cuidado?\nIndicadores do grupo. Nunca de uma pessoa.', '', '', ''),
-   ('Slide 2 · a folha', 'Exemplo de relatório\nVisão geral do grupo\nTrês destaques: {{indicador 1}} · {{indicador 2}} · {{indicador 3}}\n(dados de exemplo, sem números reais)', '', '', 'Marcar "dados de exemplo" na folha.'),
-   ('Slide 3 · o que entra', 'O que entra\nIndicadores de tendência do grupo, anonimizados e agregados, no painel fairdata.', '', '', ''),
-   ('Slide 4 · o que não entra', 'O que não entra\nNome, conversa de atendimento e histórico clínico de cada pessoa. O que é conversado fica no atendimento.', '', '', ''),
+   ('Slide 2 · a folha', 'Exemplo de relatório\nVisão geral do grupo\nPerfil de saúde do grupo · Risco por área e faixa etária · Evolução dos indicadores\nIlustração, sem dados reais.', '', '', 'Só as categorias do site, sem números (nada de indicador que ainda não existe).'),
+   ('Slide 3 · o que entra', 'O que entra\nTendências de saúde do grupo, anonimizadas e agregadas, no painel fairdata.', '', '', ''),
+   ('Slide 4 · o que não entra', 'O que não entra\nO nome, o que foi conversado no atendimento e o histórico de cada pessoa. Isso fica com quem atende.', '', '', 'Confirmar com a equipe clínica.'),
    ('Slide 5 · a jornada', 'Ao longo do programa de 4 meses\nNo 1º mês, diagnóstico integrado do grupo. Do 1º ao 4º mês, Escritório do Cuidado, com Medicina do Estilo de Vida, bioimpedância e smartwatch. No 4º mês, mensuração dos indicadores.', '', '', ''),
-   ('Slide 6 · convite', 'Para que serve: o RH escolhe onde agir com base em evidência, e não em suposição.\nQuer ver um exemplo completo? Comente CUIDADO.', '', '', 'Chamada única.'),
-   (VIS, 'Slide 2 é o centro do post: uma folha branca de relatório em perspectiva leve, sobre fundo neutro escuro ou pedra (sem o azul-bebê do post de referência), com visão geral e três cartões de destaque em Tiffany claro. Tudo em Raleway, ícones lineares, rodapé "dados de exemplo". Os demais slides, fundo creme, um bloco por slide.', '', '', ''),
+   ('Slide 6 · convite', 'Com isso, o RH escolhe onde agir com base em evidência, e não em suposição.\nComente CUIDADO e enviamos como funciona o Escritório do Cuidado.', '', '', 'Chamada única.'),
+   (VIS, 'Slide 2 é o centro do post: uma folha branca de relatório em perspectiva leve, sobre fundo neutro escuro ou pedra (sem o azul-bebê do post de referência), com visão geral e três cartões de destaque em Tiffany claro. Onest (design system), ícones lineares, rodapé "Ilustração, sem dados reais". Os demais slides, fundo creme, um bloco por slide.', '', '', ''),
   ],
-  legenda='''O RH recebe um relatório do Escritório do Cuidado. Nele não há o nome de ninguém.
+  legenda='''O que o RH recebe do Escritório do Cuidado? Indicadores do grupo, anonimizados. Nunca o nome de ninguém.
 
-São indicadores do grupo, anonimizados e agregados, no painel fairdata. O que cada pessoa conta fica no atendimento.
+Os relatórios mostram tendências de saúde do grupo, anonimizadas e agregadas, no painel fairdata. O que cada pessoa conta fica no atendimento.
 
-No programa de quatro meses, o diagnóstico integrado do grupo acontece no primeiro mês. Do primeiro ao quarto mês, o Escritório do Cuidado atende, com a Medicina do Estilo de Vida, a bioimpedância e o smartwatch. No quarto mês, os indicadores são medidos de novo.
+No programa de 4 meses, o diagnóstico integrado do grupo acontece no 1º mês. Do 1º ao 4º mês, o Escritório do Cuidado atende cada pessoa com a Medicina do Estilo de Vida, a bioimpedância e o smartwatch. No 4º mês, os indicadores são medidos de novo.
 
-O objetivo é o RH escolher onde agir com base em evidência, e não em suposição.
+Com isso, o RH escolhe onde agir com base em evidência, e não em suposição.
 
-Quer ver um exemplo completo? Comente CUIDADO e enviamos como funciona o Escritório do Cuidado.
+Comente CUIDADO e enviamos como funciona o Escritório do Cuidado.
 
 #fairhealth #saudecorporativa #fairdata #gestaodepessoas #indicadoresdesaude''',
   palavras='indicadores do grupo,anonimizados,painel fairdata'),
