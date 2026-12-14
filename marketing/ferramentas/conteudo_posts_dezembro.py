@@ -202,7 +202,7 @@ Salve este post para a próxima conversa com a liderança.
   palavras='burnout,esgotamento,saúde mental'),
  dict(id='D07', data=D(18), semana=3, bloco='9 · Esgotamento', eixo='Cultura + Produto', fmt=CARR,
   titulo='O que influencia a felicidade dos seus colaboradores?',
-  status='Texto v5 aprovado (14/12); slides 2 a 6 redesenhados (v5e: 2 e 6 da v5, 3 minimalista, 4 e 5 delicados, conferidos com o design system; 14/12) em instagram/posts/felicidade-colaboradores, em aprovação. Texto v5: da pesquisa ficaram só os fatores em que a fairhealth atua (ter com quem contar, ansiedade e estresse, sono e energia), cada um ligado a quem cuida no Escritório (retorno da Nina: salário, flexibilidade e liderança saem, não são o nosso produto). Capa A aprovada (10/12) continua; o design dos slides 2 a 6 muda depois da aprovação do texto',
+  status='Texto v5 aprovado (14/12); slides 2 a 6 redesenhados (v5f: 2 e 6 da v5, 3 no padrão do 4, 5 em Tiffany; 14/12) em instagram/posts/felicidade-colaboradores, em aprovação. Texto v5: da pesquisa ficaram só os fatores em que a fairhealth atua (ter com quem contar, ansiedade e estresse, sono e energia), cada um ligado a quem cuida no Escritório (retorno da Nina: salário, flexibilidade e liderança saem, não são o nosso produto). Capa A aprovada (10/12) continua; o design dos slides 2 a 6 muda depois da aprovação do texto',
   resp='Nina',
   sub='Sono, relações, propósito e contas: o que pesa e quem cuida de cada parte',
   inspiracao='Print "O que influencia sua saúde financeira" + legenda da Nina: "o que influencia a felicidade de seus colaboradores". Os controles deslizantes saíram: sem percentuais com fonte, ficariam sem posição.',
