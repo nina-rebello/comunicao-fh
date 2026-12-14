@@ -114,6 +114,13 @@ def main():
     # o tamanho do slide (no slides.html ele está no <style> que o achatar não leva)
     src = src.replace('<style>body{margin:0}.slide{margin:0 0 40px}</style>',
                       '<style>body{margin:0}.slide{position:relative;overflow:hidden;width:1080px;height:1350px;margin:0 0 40px}</style>')
+    # texto das tags: o Canva ignora o line-height de 56 px e encosta o texto no alto da pílula; vai com 1.2 e o top
+    # calculado para ficar no meio
+    src = re.sub(r'top:([\d.]+)px;([^"]*?)font-size:24px;([^"]*?)line-height:56px',
+                 lambda m: f'top:{round(float(m[1]) + (56 - 24 * 1.2) / 2, 1)}px;{m[2]}font-size:24px;{m[3]}line-height:1.2', src)
+    # só o nome da fonte (sem as alternativas), para o Canva achar a fonte pelo nome
+    src = src.replace('font-family:Onest, system-ui, sans-serif', 'font-family:Onest')
+    src = src.replace('font-family:Sniglet, Onest, system-ui, sans-serif', 'font-family:Sniglet')
     # rótulos em caixa-alta no próprio texto (o Canva não aplica text-transform)
     src = re.sub(r'(<p style="[^"]*text-transform:uppercase[^"]*">)([^<]*)(</p>)', lambda m: m[1] + m[2].upper() + m[3], src)
 
