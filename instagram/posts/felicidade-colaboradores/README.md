@@ -59,4 +59,11 @@ ligado a quem cuida no Escritório do Cuidado.
 - Como foi: o `slides.html` com as fotos recortadas de `canva/` (o `src` antes do `class`), embutido com
   `instagram/ferramentas/canva.mjs` num HTML autocontido, enviado com a ferramenta `html_to_figma` do Figma
   (seletor `section.slide`). No Figma não precisa achatar: sombras, degradês, flex e SVG entram como estão.
+- **Versão final da Nina (14/12):** ela editou no Figma, e essa é a versão que vale. Mudanças: foto nova na capa
+  (mulher sorrindo, camisa listrada) e no slide 5 (mulher dormindo, cabelo ruivo); no slide 2, fio mais fino; no slide 3,
+  sem o cartão branco e sem o pictograma (12,8% e a grade direto no creme). O título "Sono e energia" do slide 5 ficou
+  fora do quadro no Figma (camada solta na página): exportando só o quadro, ele some.
+- Os PNGs finais foram exportados do Figma (`download_assets`, 1080 × 1350) e ficam fora do repositório, porque a
+  origem e a licença das duas fotos novas não estão confirmadas. O `slides.html` e o `png/` daqui seguem com as fotos
+  do banco (versão aprovada antes da edição).
 - No plano Starter, o Figma limita a 20 leituras por mês (capturas e consultas); criar arquivo e enviar não contam.
