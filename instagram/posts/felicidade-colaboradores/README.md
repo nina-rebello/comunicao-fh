@@ -5,10 +5,11 @@ Instagram, sexta 18/12, carrossel de 6 slides. O texto e a legenda estão em
 
 ## Status
 
-- Conteúdo aprovado pela Nina em 10/12 (texto v2: sem os controles deslizantes, chamada "Mande este post").
+- Texto v5 aprovado pela Nina em 14/12 (só os fatores em que a fairhealth atua, com estudo e fonte). As versões
+  anteriores (v2 de 10/12, v3 e v4 de 14/12) estão no histórico do git.
 - Capa A aprovada em 10/12 (`sorriso2.jpg`, foto inteira no fundo, "felicidade" grifada no Tiffany).
-- Carrossel desenhado em 10/12 (`slides.html`, `png/`, `previa.png`), em aprovação. Legenda conferida com o caption.py
-  (só o aviso falso de "sem chamada") e o humanize.py (só o aviso das 5 hashtags, que é a regra da marca).
+- Slides 2 a 6 redesenhados com o texto v5 em 14/12 (`slides.html`, `png/`, `previa.png`), em aprovação. Legenda v5
+  conferida com o caption.py (só o aviso falso de "sem chamada") e o humanize.py (só o aviso das 5 hashtags).
 
 ## Opções de capa
 
