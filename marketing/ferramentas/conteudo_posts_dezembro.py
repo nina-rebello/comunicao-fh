@@ -1,4 +1,6 @@
-# Detalhamento dos 13 posts de dezembro de 2026 (02/12 a 30/12; reels sempre na quarta, desde 23/11), usado por gerar_cronograma_simples.py (modelo padrão).
+# Detalhamento dos 12 posts de dezembro de 2026 (02/12 a 30/12; reels sempre na quarta, desde 23/11), usado por gerar_cronograma_simples.py (modelo padrão).
+# 14/12 (Nina): o reel do sono (D04) não saiu em 09/12 e entra na quarta, 16/12. Os reels seguintes andam uma quarta: o corte 2 do
+# podcast (P02) vai para 23/12, o vídeo "Janeiro está aí" (D10) para 30/12, e o corte 3 (P03) foi para o banco de janeiro. Carrosséis iguais.
 # 10/12 (Nina): o carrossel "Cuidado na rotina" (D14) entra em 11/12; o carrossel "O número do dia" (D05) foi para o banco de janeiro
 # (marketing/ferramentas/banco_janeiro.py). O LinkedIn de segunda não tem post novo: adapta o principal post do Instagram.
 # 23/11 (Nina): os carrosséis e as fotos voltam à versão de antes do Seminário Mirix; só os reels mudam, intercalando o
@@ -103,10 +105,10 @@ Salve este post para levar ao seu time.
 #fairhealth #saudecorporativa #sono #smartwatch #medicinadoestilodevida''',
   palavras='smartwatch,cansaço,sleepmaxxing'),
 
- dict(id='D04', data=D(9), semana=2, bloco='8 · Sono e dados', eixo='Cultura', fmt=REEL,
+ dict(id='D04', data=D(16), semana=3, bloco='8 · Sono e dados', eixo='Cultura', fmt=REEL,
   titulo='Acordar toda hora: você dorme, mas não descansa',
   sub='Vídeo da Dra. Marília: por que oito horas na cama nem sempre são oito horas de descanso',
-  status='Entregue em 14/12 (IMG_2448, final_v02, 1min07), capa "Por que você acorda cansado?"; legenda nova em instagram/posts/sono-acordar-cansado', resp='Dra. Marília (gravação) · Nina (edição com /editar)',
+  status='Não saiu em 09/12; remarcado para quarta, 16/12 (Nina, 14/12). Entregue em 14/12 (IMG_2448, final_v02, 1min07), capa "Por que você acorda cansado?"; legenda nova em instagram/posts/sono-acordar-cansado', resp='Dra. Marília (gravação) · Nina (edição com /editar)',
   espec=ESP_REEL + ' Dra. Marília para a câmera, num take; título, legendas e logo pelo fluxo /editar.',
   inspiracao='Post do médico do sono (tipografia grande em duas camadas sobre foto de quem acorda cansado). O gancho foi reescrito, não copiado.',
   cta='Mande este reel para quem cuida do time na sua empresa',
@@ -228,12 +230,12 @@ Mande este post para quem cuida das pessoas na sua empresa.
 
 #fairhealth #saudecorporativa #felicidadenotrabalho #medicinadoestilodevida #gestaodepessoas''',
   palavras='felicidade no trabalho,Medicina do Estilo de Vida,colaboradores'),
- dict(id='P02', data=D(16), semana=3, bloco='9 · Esgotamento', eixo='Notícias + Cultura', fmt=REEL,
+ dict(id='P02', data=D(23), semana=4, bloco='9 · Esgotamento', eixo='Notícias + Cultura', fmt=REEL,
   titulo='Podcast (corte 2): o que o Butão ensina sobre felicidade no trabalho',
   sub='Segundo corte do vídeo do Seminário Internacional Mirix, com o Fernando Brancaccio',
-  status='Pauta (10/12): falta a transcrição de 23/11, que fica no computador da Nina, para escolher os trechos do Butão. Trechos do Fernando já anotados e ainda não usados: 23:30–24:02 e 10:14–10:28', resp='Nina (cortes e edição com /editar)',
+  status='Pauta (10/12): falta a transcrição de 23/11, que fica no computador da Nina, para escolher os trechos do Butão. Trechos do Fernando já anotados e ainda não usados: 23:30–24:02 e 10:14–10:28. Remarcado de 16/12 para 23/12 (Nina, 14/12)', resp='Nina (cortes e edição com /editar)',
   espec=ESP_REEL + ' Cortes do vídeo do seminário, recorte vertical em quem fala, nome na tela.',
-  fio='Vem de: 14/12, os sinais de esgotamento. Leva para: 18/12, o que influencia a felicidade dos colaboradores.',
+  fio='Vem de: 18/12, o que influencia a felicidade dos colaboradores (o Butão aprofunda o tema). Leva para: 24/12, as boas festas.',
   visual='Mesmo formato do reel de 02/12: recorte 9:16 em quem fala, nome em Tiffany, legendas sempre, fundo Tiffany com o logo no fim. Sem logos da Mirix.',
   cta='Mande este reel para quem cuida de gente na sua empresa',
   fonte='Vídeo do seminário (BH Ao Vivo, YouTube y72CI2hTDpg, 29:54), transcrito palavra por palavra em 23/11. Matéria de 21/11/2026.',
@@ -277,15 +279,15 @@ Comente CUIDADO e enviamos como funciona o Escritório do Cuidado.
 #fairhealth #saudecorporativa #fairdata #gestaodepessoas #indicadoresdesaude''',
   palavras='indicadores do grupo,anonimizados,painel fairdata'),
 
- dict(id='D10', data=D(23), semana=4, bloco='10 · Começar', eixo='Produto', fmt=REEL,
+ dict(id='D10', data=D(30), semana=5, bloco='10 · Começar', eixo='Produto', fmt=REEL,
   titulo='Janeiro está aí: por onde o cuidado começa na empresa',
   sub='Vídeo da Dra. Marília: conversa, proposta personalizada e implementação, num programa de 4 meses',
-  status='Vídeo da Marília (reels intercalam o podcast e a Marília, decisão de 23/11)', resp='Dra. Marília (gravação) · Nina (edição com /editar)',
+  status='Vídeo da Marília (reels intercalam o podcast e a Marília, decisão de 23/11). Remarcado de 23/12 para 30/12 (Nina, 14/12): fecha o ano apontando para janeiro', resp='Dra. Marília (gravação) · Nina (edição com /editar)',
   espec=ESP_REEL + ' Dra. Marília para a câmera, num take; título, legendas e logo pelo fluxo /editar.',
   inspiracao='Fechamento do mês no mesmo estilo de motion de 04/11 (fio contínuo com pontos), mais a frase de apoio do post "Corporate wellness" (declaração curta, centralizada).',
   cta='Comente CUIDADO (como funciona o Escritório do Cuidado)',
   fonte='Executive Summary (entrada comercial: conversa, proposta, implementação) e site da fairjob (proposta personalizada, onboarding e primeiros atendimentos). Programa de 4 meses (Nina, 13/11). Sem diagnóstico gratuito, sem preço, sem prazo além do que está no site.',
-  validar='A Marília grava: nome e CRM dela na tela (regras do CFM). Nada além do que está no site e em referencias.md. Resposta automática da palavra CUIDADO funcionando até 23/12.',
+  validar='A Marília grava: nome e CRM dela na tela (regras do CFM). Nada além do que está no site e em referencias.md. Resposta automática da palavra CUIDADO funcionando até 21/12 (o carrossel D09 já usa a palavra).',
   roteiro=[
    ('0 a 3 s', 'Janeiro está aí. Por onde o cuidado começa?', 'Janeiro está aí. Por onde o cuidado começa na sua empresa?', 'Dra. Marília para a câmera, título na tela.', 'Gancho.'),
    ('3 a 12 s', 'Uma conversa · uma proposta personalizada · implementação', 'Começa com uma conversa com o time. Depois vem uma proposta personalizada, sob medida para a empresa. E a implementação, com onboarding e os primeiros atendimentos.', 'Os três passos entram na tela, um por vez.', 'Texto do site.'),
@@ -320,25 +322,6 @@ Obrigado a cada RH, líder e profissional de saúde que cuidou de pessoas em 202
 #fairhealth #boasfestas #saudecorporativa #gestaodepessoas #cuidado''',
   palavras='boas festas,fim de ano,cuida de gente'),
 
- dict(id='P03', data=D(30), semana=5, bloco='11 · Virada do ano', eixo='Notícias + Cultura', fmt=REEL,
-  titulo='Podcast (corte 3): o cuidado começa pela escuta',
-  sub='Terceiro corte do vídeo do Seminário Internacional Mirix, com o Dr. Ronald Maia Filho',
-  status='Pauta (reels intercalam o podcast e a Marília, decisão de 23/11)', resp='Nina (cortes e edição com /editar)',
-  espec=ESP_REEL + ' Cortes do vídeo do seminário, recorte vertical em quem fala, nome na tela.',
-  fio='Vem de: 28/12, as 5 perguntas para o planejamento de 2027. Fecha o ano.',
-  visual='Mesmo formato do reel de 02/12: recorte 9:16 em quem fala, nome em Tiffany, legendas sempre, fundo Tiffany com o logo no fim. Sem logos da Mirix.',
-  cta='Mande este reel para quem cuida de gente na sua empresa',
-  fonte='Vídeo do seminário (BH Ao Vivo, YouTube y72CI2hTDpg, 29:54), transcrito palavra por palavra em 23/11. Matéria de 21/11/2026.',
-  validar='Escolher os trechos na transcrição sem repetir os do reel de 02/12. Mesmas autorizações do S01 (BH Ao Vivo, Mirix, Dr. Ronald, e o número do CRM dele na tela). Não usar: burnout de 2012 (08:34–09:02), índice 73,9 (13:13–13:58), telas e vinhetas da Mirix.',
-  arquivos='Ainda sem pasta. Sugestão: instagram/posts/podcast-p03/',
-  legenda='{{legenda depois de escolher os cortes, com a ig-caption e a ig-human}}',
-  roteiro=[
-   ('0 a 3 s', '{{frase de gancho do corte}}', '{{trecho com minutos}}', 'Recorte 9:16 em quem fala, nome na tela.', 'Tema sugerido: do Escritório do Paciente ao Escritório do Cuidado, e a pergunta "o que importa para você?" no fim de ano.'),
-   ('3 a 30 s', '{{2 ou 3 frases-chave na tela}}', '{{trechos com minutos}}', 'Mesmo recorte, texto na tela.', 'Escolher na transcrição de 23/11.'),
-   ('30 a 36 s', 'Mande para quem cuida de gente na sua empresa.', '', 'Fundo Tiffany com o logo.', 'Chamada única.'),
-   (VIS, 'Reel 9:16, 30 a 40 s, legendas sempre, áudio limpo a -14 LUFS, como o reel de 02/12.', '', '', ''),
-  ],
-  palavras='o que importa para você,Escritório do Cuidado,decisão compartilhada'),
  dict(id='D13', data=D(28), semana=5, bloco='11 · Virada do ano', eixo='Mercado + Produto', fmt=CARR,
   titulo='5 perguntas para o RH levar ao planejamento de 2027',
   sub='Adesão, dados, prevenção, NR-01 e medição: o que perguntar antes de fechar o programa de saúde',
@@ -379,7 +362,7 @@ PENDENCIAS = [
  ('D07', 'Saiu o slide dos percentuais (10/12): sem pesquisa com os fatores e a fonte. Volta se aparecer o dado.', 'Comunicação', 'Aberta'),
  ('P02, P03', 'Cortes 2 e 3 do podcast: escolher os trechos na transcrição de 23/11 (sem repetir o S01). Mesmas autorizações do S01 e o CRM do Dr. Ronald no corte 3.', 'Nina', 'Aberta'),
  ('D09', 'O que o relatório do RH mostra de fato (fairdata). Não mostrar indicador que ainda não existe.', 'Nina e fairdata', 'Aberta'),
- ('D10', 'Resposta automática da palavra CUIDADO funcionando até 23/12.', 'Comunicação', 'Aberta'),
+ ('D09, D10', 'Resposta automática da palavra CUIDADO funcionando até 21/12 (D09; o D10 passou para 30/12).', 'Comunicação', 'Aberta'),
  ('D13', 'Redação da NR-01 e do PGR conferida no texto do MTE. Revisão do Dr. Ronald.', 'Comunicação e Dr. Ronald', 'Aberta'),
 ]
 

@@ -6,6 +6,7 @@ D = lambda m, d: dt.date(2027, m, d)
 REEL, CARR, FOTO = 'Reel', 'Carrossel', 'Foto única'
 TXT = 'Texto'
 VIS = 'Direção visual'
+ESP_REEL = 'Reel 9:16 (1080 × 1920), 30 a 45 s, texto na tela desde o 1º quadro, legendas sempre. Capa 4:5 para a grade.'
 PRIM, DESE, CHAM, COM, TIME, FONTE = ('Primeira linha (antes do "ver mais")', 'Desenvolvimento', 'Chamada (pergunta final)',
                                        'Primeiro comentário (da página, logo depois de publicar)', 'Para o time compartilhar', 'Fontes')
 H3 = '#fairhealth #saudecorporativa #gestaodepessoas'
@@ -44,6 +45,25 @@ Mande este post para quem cuida do time na sua empresa.
 
 #fairhealth #saudecorporativa #bioimpedancia #smartwatch #medicinadoestilodevida''',
   palavras='bioimpedância,smartwatch,composição corporal'),
+ dict(id='P03', data=None, semana=5, bloco='11 · Virada do ano', eixo='Notícias + Cultura', fmt=REEL,
+  titulo='Podcast (corte 3): o cuidado começa pela escuta',
+  sub='Terceiro corte do vídeo do Seminário Internacional Mirix, com o Dr. Ronald Maia Filho',
+  status='Guardado para janeiro (Nina, 14/12: o reel do sono entrou em 16/12 e os reels andaram uma quarta). Pauta; o tema de fim de ano vira começo de ano', resp='Nina (cortes e edição com /editar)',
+  espec=ESP_REEL + ' Cortes do vídeo do seminário, recorte vertical em quem fala, nome na tela.',
+  fio='Era o reel que fechava dezembro; em janeiro, combinar com o primeiro carrossel do mês.',
+  visual='Mesmo formato do reel de 02/12: recorte 9:16 em quem fala, nome em Tiffany, legendas sempre, fundo Tiffany com o logo no fim. Sem logos da Mirix.',
+  cta='Mande este reel para quem cuida de gente na sua empresa',
+  fonte='Vídeo do seminário (BH Ao Vivo, YouTube y72CI2hTDpg, 29:54), transcrito palavra por palavra em 23/11. Matéria de 21/11/2026.',
+  validar='Escolher os trechos na transcrição sem repetir os do reel de 02/12. Mesmas autorizações do S01 (BH Ao Vivo, Mirix, Dr. Ronald, e o número do CRM dele na tela). Não usar: burnout de 2012 (08:34–09:02), índice 73,9 (13:13–13:58), telas e vinhetas da Mirix.',
+  arquivos='Ainda sem pasta. Sugestão: instagram/posts/podcast-p03/',
+  legenda='{{legenda depois de escolher os cortes, com a ig-caption e a ig-human}}',
+  roteiro=[
+   ('0 a 3 s', '{{frase de gancho do corte}}', '{{trecho com minutos}}', 'Recorte 9:16 em quem fala, nome na tela.', 'Tema sugerido: do Escritório do Paciente ao Escritório do Cuidado, e a pergunta "o que importa para você?" no fim de ano.'),
+   ('3 a 30 s', '{{2 ou 3 frases-chave na tela}}', '{{trechos com minutos}}', 'Mesmo recorte, texto na tela.', 'Escolher na transcrição de 23/11.'),
+   ('30 a 36 s', 'Mande para quem cuida de gente na sua empresa.', '', 'Fundo Tiffany com o logo.', 'Chamada única.'),
+   (VIS, 'Reel 9:16, 30 a 40 s, legendas sempre, áudio limpo a -14 LUFS, como o reel de 02/12.', '', '', ''),
+  ],
+  palavras='o que importa para você,Escritório do Cuidado,decisão compartilhada'),
 ]
 
 LINKEDIN = [

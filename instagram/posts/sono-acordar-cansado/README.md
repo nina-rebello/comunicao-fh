@@ -1,6 +1,6 @@
 # D04 · Reel "Por que você acorda cansado?" (sono)
 
-Vídeo da Dra. Marília (`IMG_2448`, entrou em 14/12), editado pelo fluxo /editar. Era o D04 de 09/12 no cronograma
+Vídeo da Dra. Marília (`IMG_2448`, entrou em 14/12), editado pelo fluxo /editar. Era o D04 de 09/12 no cronograma; não saiu e entra na quarta, 16/12 (Nina, 14/12)
 ("Acordar toda hora: você dorme, mas não descansa"). O texto gravado é diferente do roteiro da planilha, então a
 legenda segue o que ela fala.
 
