@@ -170,5 +170,11 @@ faz sentido para a fairhealth.
   contentment") e aumenta a ansiedade, mesmo com uma ou duas horas a menos. Lido no release da APA no EurekAlert.
 - **Teoria da autodeterminação** (Van den Broeck et al., Journal of Management, 2016, 99 estudos): autonomia,
   competência e vínculo no trabalho se associam a bem-estar.
+- **Critério (Nina, 14/12):** no post entram só os fatores em que a fairhealth atua, para juntar os pontos no fim:
+  ter com quem contar (psicólogo, assistente social), ansiedade e estresse (psicólogo, médico), sono e energia
+  (médico, MEV, smartwatch, bioimpedância). Salário, estabilidade, flexibilidade, sobrecarga e liderança são decisão
+  da empresa: ficam fora do post.
+- **Mapa 2026, emoções:** 89% se dizem felizes; 33% apontam a ansiedade como a emoção mais frequente do dia a dia e
+  29% o estresse (soma de "muito frequente" e "parcialmente frequente", p. 9 e 37).
 - **Fora por enquanto:** a pesquisa do Indeed com o centro de Oxford (páginas bloqueadas, sem conferir os fatores)
   e a da SalaryFits/Serasa sobre dívidas (66% com mais estresse; números só em reportagens, sem o release original).
