@@ -145,16 +145,30 @@ Regra (Nina, 12/11): o que o post diz sobre como a fairhealth funciona segue est
 - **NR-01 no site:** "conformidade" e "cumprir as exigências da NR-1" aparecem no site; nos posts continua valendo
   "apoio na prevenção de riscos psicossociais", sem prometer conformidade (`voice.md`).
 
-## Felicidade no trabalho: estudos do carrossel de 18/12 (conferidos em 14/12)
+## Felicidade no trabalho: pesquisa do carrossel de 18/12 (14/12)
 
-- **Sono e emoções:** Palmer et al., "Sleep Loss and Emotion: A Systematic Review and Meta-analysis of Over Fifty
-  Years of Experimental Research", Psychological Bulletin (APA), publicado em 21/12/2023, DOI 10.1037/bul0000410.
-  154 estudos, 5.715 participantes. Perder sono reduz emoções positivas ("joy, happiness and contentment") e aumenta
-  sintomas de ansiedade, mesmo depois de ficar acordado uma ou duas horas a mais que o normal. Fonte lida: o release
-  da APA republicado no EurekAlert (eurekalert.org/news-releases/1029401).
-- **Relações:** Harvard Study of Adult Development (desde 1938; diretor Robert Waldinger). Harvard Gazette, 11/04/2017,
-  Liz Mineo: "Close relationships, more than money or fame, are what keep people happy throughout their lives".
-- **Dívidas e estresse:** pesquisa da SalaryFits (empresa da Serasa Experian), divulgada em out/2025: 66% dos
-  trabalhadores relatam aumento de estresse por causa do endividamento; 51% mais estresse no trabalho; 47% exaustão
-  física; 33% queda de produtividade; 49% recorrem a cartão, empréstimo ou ajuda da família. Lidos em CartaCapital
-  (29/10/2025) e B3 Bora Investir (06/10/2025). O release original (amostra e datas de campo) não foi encontrado.
+A Nina pediu o caminho inverso: primeiro ver o que a pesquisa diz que influencia a felicidade, depois escolher o que
+faz sentido para a fairhealth.
+
+- **Mapa da Felicidade Real do Brasil 2026** (Reconnect, de Renata Rivetti, e Instituto Ideia), lido no relatório
+  em PDF. 1.500 entrevistas telefônicas, de 20/02 a 01/03/2026, 95% de confiança, margem de 2,5 p.p.; o módulo de
+  trabalho usa 1.208 trabalhadores (p. 6 e 31). Parte dos resultados sugere associação, sem causalidade (p. 6).
+  - 76,6% dizem que o trabalho os deixa mais felizes; 23,4% dizem o contrário; entre 16 e 24 anos, 46,7%.
+  - O que mais sustenta a felicidade no trabalho: flexibilidade e qualidade de vida (26,4%), estabilidade (22,8%),
+    salário (17,3%). O que mais desgasta: sobrecarga (23,6%), salário (19,6%), liderança ruim (14,2%) (p. 33 a 37).
+  - 87,2% dizem ter rede de apoio; 12,8% não têm com quem contar (mais entre jovens e classes D/E).
+- **World Happiness Report 2025:** as diferenças entre países se explicam por PIB per capita, apoio social (ter
+  com quem contar), expectativa de vida saudável, liberdade para decidir a própria vida, generosidade e percepção
+  de corrupção; correlação, não causa. Serve de pano de fundo (fatores de país, não de empresa).
+- **Gallup, cinco elementos do bem-estar** (Rath e Harter, 2010): carreira (gostar do que faz no dia a dia),
+  social, financeiro, físico ("boa saúde e energia para fazer as coisas") e comunidade; 66% vão bem em pelo menos
+  um, só 7% nos cinco.
+- **Relações:** Harvard Study of Adult Development (desde 1938; diretor Robert Waldinger). Harvard Gazette,
+  11/04/2017: "Close relationships, more than money or fame, are what keep people happy throughout their lives".
+- **Sono e emoções:** Palmer et al., "Sleep Loss and Emotion", Psychological Bulletin (APA), 21/12/2023,
+  DOI 10.1037/bul0000410. 154 estudos, 5.715 participantes: perder sono reduz emoções positivas ("joy, happiness and
+  contentment") e aumenta a ansiedade, mesmo com uma ou duas horas a menos. Lido no release da APA no EurekAlert.
+- **Teoria da autodeterminação** (Van den Broeck et al., Journal of Management, 2016, 99 estudos): autonomia,
+  competência e vínculo no trabalho se associam a bem-estar.
+- **Fora por enquanto:** a pesquisa do Indeed com o centro de Oxford (páginas bloqueadas, sem conferir os fatores)
+  e a da SalaryFits/Serasa sobre dívidas (66% com mais estresse; números só em reportagens, sem o release original).
