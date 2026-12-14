@@ -49,3 +49,14 @@ ligado a quem cuida no Escritório do Cuidado.
 - **Fonte:** o Canva não reconheceu a Onest e pôs outra fonte sem serifa no lugar (o "fairhealth" em Sniglet veio
   certo). No plano gratuito não dá para subir fonte própria. Falta a Nina conferir se a Onest aparece no seletor de
   fontes do Canva dela; os PNGs para postar (`png/`) saem daqui, já com a Onest.
+
+## Figma (14/12)
+
+- A Nina preferiu o Figma ao Canva, porque o Figma tem a Onest. Arquivo "fairhealth · Instagram 18/12 · Felicidade
+  dos colaboradores", na conta dela (plano Starter): https://www.figma.com/design/wZOuIPQpPYNliytANfeAHI
+  (6 frames de 1080 × 1350, um por slide). Slides 3 e 5 conferidos por captura: Onest, sombra do cartão, grade,
+  pictograma, foto, degradê e tags em contorno vieram certos.
+- Como foi: o `slides.html` com as fotos recortadas de `canva/` (o `src` antes do `class`), embutido com
+  `instagram/ferramentas/canva.mjs` num HTML autocontido, enviado com a ferramenta `html_to_figma` do Figma
+  (seletor `section.slide`). No Figma não precisa achatar: sombras, degradês, flex e SVG entram como estão.
+- No plano Starter, o Figma limita a 20 leituras por mês (capturas e consultas); criar arquivo e enviar não contam.
