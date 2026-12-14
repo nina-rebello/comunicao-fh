@@ -144,3 +144,17 @@ Regra (Nina, 12/11): o que o post diz sobre como a fairhealth funciona segue est
   sempre citam a bioimpedância e os smartwatches.
 - **NR-01 no site:** "conformidade" e "cumprir as exigências da NR-1" aparecem no site; nos posts continua valendo
   "apoio na prevenção de riscos psicossociais", sem prometer conformidade (`voice.md`).
+
+## Felicidade no trabalho: estudos do carrossel de 18/12 (conferidos em 14/12)
+
+- **Sono e emoções:** Palmer et al., "Sleep Loss and Emotion: A Systematic Review and Meta-analysis of Over Fifty
+  Years of Experimental Research", Psychological Bulletin (APA), publicado em 21/12/2023, DOI 10.1037/bul0000410.
+  154 estudos, 5.715 participantes. Perder sono reduz emoções positivas ("joy, happiness and contentment") e aumenta
+  sintomas de ansiedade, mesmo depois de ficar acordado uma ou duas horas a mais que o normal. Fonte lida: o release
+  da APA republicado no EurekAlert (eurekalert.org/news-releases/1029401).
+- **Relações:** Harvard Study of Adult Development (desde 1938; diretor Robert Waldinger). Harvard Gazette, 11/04/2017,
+  Liz Mineo: "Close relationships, more than money or fame, are what keep people happy throughout their lives".
+- **Dívidas e estresse:** pesquisa da SalaryFits (empresa da Serasa Experian), divulgada em out/2025: 66% dos
+  trabalhadores relatam aumento de estresse por causa do endividamento; 51% mais estresse no trabalho; 47% exaustão
+  física; 33% queda de produtividade; 49% recorrem a cartão, empréstimo ou ajuda da família. Lidos em CartaCapital
+  (29/10/2025) e B3 Bora Investir (06/10/2025). O release original (amostra e datas de campo) não foi encontrado.
