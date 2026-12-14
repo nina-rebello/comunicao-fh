@@ -1,5 +1,7 @@
 # 07/12 · Carrossel "Seu sono virou nota no relógio. Por que o cansaço continua?"
 
+**Remarcado para sexta, 18/12 (Nina, 14/12):** não saiu em 07/12. Falta a revisão final da Nina no Canva (`DAHdEJnbKoA`).
+
 **07/12, em andamento (ordem nova: conteúdo, capa, resto).** Conteúdo v3 aprovado pela Nina: storytelling em 6 slides, com o
 relógio como ponto de partida (o smartwatch é produto nosso: nada de "o aparelho erra") e estudos citados (Chinoy et al.,
 Sleep, 2021; AASM e SRS, 2015; American College of Physicians, 2016; RAND, 2016 só na legenda). Capa no estilo minimalista

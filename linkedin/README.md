@@ -73,7 +73,7 @@ Textos, roteiro e pendências: `marketing/ferramentas/conteudo_posts_linkedin_de
 | qua 09/12 | Como o cuidado entra na rotina sem atrapalhar o trabalho | Texto |
 | **seg 14/12** | Como o cuidado entra na rotina (carrossel do Instagram de 11/12) | Documento PDF |
 | **seg 21/12** | O cansaço constante não é fraqueza (carrossel do Instagram de 14/12) | Documento PDF |
-| **seg 28/12** | O que o RH recebe do Escritório do Cuidado (carrossel do Instagram de 21/12) | Documento PDF |
+| **seg 28/12** | O que influencia a felicidade dos colaboradores (carrossel do Instagram de 21/12; o "O que o RH recebe" foi para o banco de janeiro, 14/12) | Documento PDF |
 
 Histórico (quintas): 1 (29/10) Apresentando a fairhealth; 2 (12/11) O colaborador no centro; 3 (12/11) O cuidado não cabe
 na agenda; 4 (19/11) Prevenção também é investimento. Em janeiro entram os textos guardados e novos temas, sempre a partir
