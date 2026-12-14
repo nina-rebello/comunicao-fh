@@ -38,3 +38,14 @@ ligado a quem cuida no Escritório do Cuidado.
 | 4 | Pictograma em degradê pequeno no canto, "89% se dizem felizes. Mesmo assim:" e dois cartões de dado brancos (33% ansiedade, 29% estresse); tags psicólogo, médico, saúde mental (um dos 7 pilares da MEV). |
 | 5 | Fundo Tiffany (intercala com o 2): foto `sono-limpa.jpg` inteira no alto com degradê para o Tiffany, "Sono" grifado em verde-profundo, o dado da APA e as tags em contorno (médico, Medicina do Estilo de Vida, smartwatch, bioimpedância). |
 | 6 | Como na v5: "Cada um desses pontos tem quem cuide, dentro da empresa." com o grifo, o texto do Escritório do Cuidado (equipe, MEV, bioimpedância e smartwatch, 4 meses), "só indicadores do grupo" e a chamada com o logo. |
+## Canva (14/12)
+
+- Gerado com `python3 instagram/posts/felicidade-colaboradores/canva.py` (fotos recortadas, degradês e sombras em
+  `canva/`; `canva-src.html` achatado; `canva.html` autocontido, 590 KB). Tudo editável: textos em caixas de texto;
+  pílulas, marca-textos, cartões, fios e os 100 pontos da grade em formas; pictogramas em SVG; fotos trocáveis.
+- No Canva: design "18/12 · O que influencia a felicidade dos seus colaboradores (carrossel, v2)", id `DAHdvKpebqA`,
+  importado do commit `18015f9`: https://www.canva.com/d/hl91qklEwg9b64o (edição). As 6 páginas em 1080 × 1350.
+  A primeira importação (`DAHdvEd1Dt4`, sem o "v2") tinha o texto das tags encostado no alto e pode ser apagada.
+- **Fonte:** o Canva não reconheceu a Onest e pôs outra fonte sem serifa no lugar (o "fairhealth" em Sniglet veio
+  certo). No plano gratuito não dá para subir fonte própria. Falta a Nina conferir se a Onest aparece no seletor de
+  fontes do Canva dela; os PNGs para postar (`png/`) saem daqui, já com a Onest.
