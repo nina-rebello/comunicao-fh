@@ -1,6 +1,6 @@
 # O que influencia a felicidade dos seus colaboradores? (D07)
 
-Instagram, segunda 21/12 (era sexta 18/12; o sono entrou no lugar, Nina, 14/12), carrossel de 6 slides. O texto e a legenda estão em
+Instagram, sexta 18/12, carrossel de 6 slides. O texto e a legenda estão em
 `marketing/ferramentas/conteudo_posts_dezembro.py` (id D07).
 
 ## Status

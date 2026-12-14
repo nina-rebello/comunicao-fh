@@ -1,7 +1,5 @@
 # Cronograma do LinkedIn da fairhealth: 1 post por semana, de 25/11 a 30/12. Quartas até 09/12 (pedido da Nina, 24/11); a partir de 14/12,
 # segundas, junto com o carrossel do Instagram (pedido da Nina, 10/12: a quarta fica só de reel).
-# 14/12 (Nina): o Instagram trocou a ordem (sono em 18/12, felicidade em 21/12, "O que o RH recebe" no banco de janeiro). Em 28/12 o
-# LinkedIn adapta a felicidade (L12); a adaptação do "O que o RH recebe" foi para o banco junto com o carrossel (L13).
 # 25/11 (Nina): saiu o post "Entre a medicina do trabalho e o plano de saúde"; não contrapomos o Escritório à medicina do trabalho nem ao plano de saúde.
 # Substitui o calendário de quintas do linkedin/README.md. Usado por gerar_cronograma_simples.py (modelo padrão):
 #   python3 marketing/ferramentas/gerar_cronograma_simples.py marketing/Cronograma_Posts_LinkedIn_25-11_a_30-12.xlsx marketing/ferramentas/conteudo_posts_linkedin_dezembro.py
@@ -163,29 +161,29 @@ Se você ou alguém do seu time precisa de ajuda agora, o CVV atende 24 horas pe
 Na sua empresa, o gestor sabe o que fazer ao perceber esses sinais?
 
 #fairhealth #saudementalnotrabalho #gestaodepessoas'''),
- dict(id='L12', data=D(12, 28), semana=5, bloco='Compreensão', fmt=DOC, eixo='Cultura + Produto',
-  titulo='O que influencia a felicidade dos colaboradores',
-  sub='O carrossel do Instagram de 21/12 como documento em PDF, com a pergunta para o RH',
-  origem='Adaptação do carrossel "O que influencia a felicidade dos seus colaboradores?" (Instagram, 21/12), o post da semana mais ligado a RH e liderança. Documento PDF com os mesmos slides (instagram/posts/felicidade-colaboradores/).',
-  validar='Aprovação do carrossel do Instagram (desenhado, em aprovação). Entrou no lugar do "O que o RH recebe", que foi para o banco de janeiro (Nina, 14/12). Última semana do ano: alcance menor.',
+ dict(id='L09', data=D(12, 28), semana=5, bloco='Confiança', fmt=DOC, eixo='Produto',
+  titulo='O que o RH recebe do Escritório do Cuidado',
+  sub='O carrossel do Instagram de 21/12 como documento em PDF, com a pergunta sobre os indicadores do grupo',
+  origem='Adaptação do carrossel "O que o RH recebe do Escritório do Cuidado?" (Instagram, 21/12), o post da semana de maior interesse para RH e CFO. Documento PDF com os mesmos slides.',
+  validar='Depende de o carrossel de 21/12 estar pronto e aprovado (hoje só tem o texto rascunho). O que o relatório do RH mostra de fato (fairdata): não mostrar indicador que ainda não existe. Última semana do ano: alcance menor.',
   roteiro=[
-   (ORIG, 'Adaptação do carrossel "O que influencia a felicidade dos seus colaboradores?" (Instagram, 21/12), o post da semana mais ligado a RH e liderança. Documento PDF com os mesmos slides.', '', '', 'LinkedIn não tem post novo: é o principal post do Instagram, adaptado.'),
-   (PRIM, 'O que influencia a felicidade dos colaboradores? Muitas vezes, a resposta está na rotina, e não no cargo.', '', '', ''),
-   (DESE, 'Felicidade no trabalho não é clima de festa: sono, relações, sentido do trabalho e a conta que aperta no fim do ano. Vários desses pontos estão entre os 7 pilares da MEV; as finanças pedem a escuta do serviço social. No Escritório do Cuidado, médico, psicólogo, assistente social e felicitologista cuidam de cada parte, com bioimpedância e smartwatch no atendimento, ao longo dos 4 meses do programa. O RH recebe só indicadores do grupo.', '', '', ''),
-   (CHAM, 'Na sua empresa, qual desses pontos o RH já consegue enxergar?', '', '', 'Uma chamada só.'),
+   (ORIG, 'Adaptação do carrossel "O que o RH recebe do Escritório do Cuidado?" (Instagram, 21/12), o post da semana de maior interesse para RH e CFO. Documento PDF com os mesmos slides.', '', '', 'LinkedIn não tem post novo: é o principal post do Instagram, adaptado.'),
+   (PRIM, 'O RH recebe um relatório do Escritório do Cuidado. Nele não há o nome de ninguém.', '', '', ''),
+   (DESE, 'São indicadores do grupo, anonimizados e agregados, no painel fairdata; o que cada pessoa conta fica no atendimento. No programa de 4 meses, o diagnóstico integrado do grupo acontece no 1º mês, o Escritório do Cuidado atende do 1º ao 4º, com MEV, bioimpedância e smartwatch, e no 4º mês os indicadores são medidos de novo. O objetivo é o RH escolher onde agir com base em evidência, e não em suposição.', '', '', ''),
+   (CHAM, 'Que indicadores do grupo o RH da sua empresa recebe hoje?', '', '', 'Uma chamada só.'),
    (COM, 'Sem link neste post.', '', '', ''),
-   (FONTE, 'Site da fairjob (equipe do Escritório do Cuidado, 7 pilares da MEV, dados anonimizados para o RH); programa de 4 meses (Nina, 13/11).', '', '', ''),
+   (FONTE, 'Site da fairjob (relatórios anonimizados e agregados, painel fairdata); programa de 4 meses (Nina, 13/11).', '', '', ''),
   ],
-  legenda='''O que influencia a felicidade dos colaboradores? Muitas vezes, a resposta está na rotina, e não no cargo.
+  legenda='''O RH recebe um relatório do Escritório do Cuidado. Nele não há o nome de ninguém.
 
-Felicidade no trabalho não é clima de festa. É um conjunto de coisas que a empresa pode enxergar e cuidar: o sono, as relações, o sentido do trabalho e até a conta que aperta no fim do ano.
+São indicadores do grupo, anonimizados e agregados, no painel fairdata. O que cada pessoa conta fica no atendimento.
 
-Vários desses pontos estão entre os 7 pilares da Medicina do Estilo de Vida, como o sono reparador, os relacionamentos e o propósito. Outros, como as finanças em casa, pedem a escuta do serviço social.
+No programa de quatro meses, o diagnóstico integrado do grupo acontece no primeiro mês. Do primeiro ao quarto mês, o Escritório do Cuidado atende, com a Medicina do Estilo de Vida, a bioimpedância e o smartwatch. No quarto mês, os indicadores são medidos de novo.
 
-No Escritório do Cuidado, médico, psicólogo, assistente social e felicitologista cuidam de cada parte, com bioimpedância e smartwatch no atendimento e um plano individual feito com a pessoa ao longo dos 4 meses do programa. O RH recebe só indicadores do grupo, anonimizados.
+O objetivo é o RH escolher onde agir com base em evidência, e não em suposição.
 
-Na sua empresa, qual desses pontos o RH já consegue enxergar?
+Que indicadores do grupo o RH da sua empresa recebe hoje?
 
-#fairhealth #felicidadenotrabalho #gestaodepessoas'''),
+#fairhealth #saudecorporativa #fairdata'''),
 ]
 POSTS.sort(key=lambda p: p['data'])

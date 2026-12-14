@@ -1,6 +1,4 @@
-# Detalhamento dos 12 posts de dezembro de 2026 (02/12 a 30/12; reels sempre na quarta, desde 23/11), usado por gerar_cronograma_simples.py (modelo padrão).
-# 14/12 (Nina): o carrossel do sono (D03) não saiu em 07/12 e entra na sexta, 18/12; o de felicidade (D07) passa para a segunda, 21/12,
-# e o "O que o RH recebe" (D09) foi para o banco de janeiro. Os reels continuam na quarta.
+# Detalhamento dos 13 posts de dezembro de 2026 (02/12 a 30/12; reels sempre na quarta, desde 23/11), usado por gerar_cronograma_simples.py (modelo padrão).
 # 10/12 (Nina): o carrossel "Cuidado na rotina" (D14) entra em 11/12; o carrossel "O número do dia" (D05) foi para o banco de janeiro
 # (marketing/ferramentas/banco_janeiro.py). O LinkedIn de segunda não tem post novo: adapta o principal post do Instagram.
 # 23/11 (Nina): os carrosséis e as fotos voltam à versão de antes do Seminário Mirix; só os reels mudam, intercalando o
@@ -72,11 +70,11 @@ Mande esta imagem para quem cuida das pessoas na sua empresa.
 #fairhealth #saudecorporativa #escritoriodocuidado #cuidadocentradonapessoa #gestaodepessoas''',
   palavras='Escritório do Cuidado,Medicina do Estilo de Vida,dentro da empresa'),
 
- dict(id='D03', data=D(18), semana=3, bloco='8 · Sono e dados', eixo='Cultura + Produto', fmt=CARR,
+ dict(id='D03', data=D(7), semana=2, bloco='8 · Sono e dados', eixo='Cultura + Produto', fmt=CARR,
   titulo='Seu sono virou nota no relógio. Por que o cansaço continua?',
   sub='O relógio é o ponto de partida; a causa aparece no cuidado',
   inspiracao='Capa: imagem da Nina no estilo do post "Responsible.fit" (dados de sono sobrepostos a quem dorme). Slides: referência "Therapist templates" (minimalista, creme e Tiffany). Pauta sleepmaxxing em carrossel-de-tendencia.md.',
-  status='Não saiu em 07/12; remarcado para sexta, 18/12 (Nina, 14/12). Capa aprovada (07/12); carrossel completo (v3) no Canva, design DAHdEJnbKoA, para a revisão final da Nina',
+  status='Capa aprovada (07/12); carrossel completo (v3) no Canva, design DAHdEJnbKoA, para a revisão final da Nina',
   arquivos='instagram/posts/sono-nota/ (slides.html, png/sn-01 a sn-06, previa.png, legenda.txt, README). A imagem da capa fica fora do repositório.',
   cta='Salve este post para levar ao seu time (sem "Comente CUIDADO", pedido da Nina de 25/11)',
   fonte='Chinoy et al., Sleep, 2021 (sete aparelhos de consumo: sensibilidade para o sono de 0,93 ou mais, a maioria igual ou melhor que a actigrafia; na vigília acertam menos); AASM e Sleep Research Society, 2015 (7 horas ou mais); American College of Physicians, 2016 (terapia cognitivo-comportamental para insônia crônica); RAND, 2016 (só na legenda). Sem dado de cliente.',
@@ -200,9 +198,9 @@ Salve este post para a próxima conversa com a liderança.
 
 #fairhealth #saudementalnotrabalho #burnout #nr01 #saudecorporativa''',
   palavras='burnout,esgotamento,saúde mental'),
- dict(id='D07', data=D(21), semana=4, bloco='9 · Esgotamento', eixo='Cultura + Produto', fmt=CARR,
+ dict(id='D07', data=D(18), semana=3, bloco='9 · Esgotamento', eixo='Cultura + Produto', fmt=CARR,
   titulo='O que influencia a felicidade dos seus colaboradores?',
-  status='Conteúdo aprovado (10/12): texto v2, sem os controles deslizantes (não há percentuais com fonte), 6 slides, chamada de mandar no lugar do "Comente CUIDADO". Capa A aprovada (10/12); carrossel desenhado em instagram/posts/felicidade-colaboradores, em aprovação. Remarcado de 18/12 para segunda, 21/12 (Nina, 14/12)',
+  status='Conteúdo aprovado (10/12): texto v2, sem os controles deslizantes (não há percentuais com fonte), 6 slides, chamada de mandar no lugar do "Comente CUIDADO". Capa A aprovada (10/12); carrossel desenhado em instagram/posts/felicidade-colaboradores, em aprovação',
   resp='Nina',
   sub='Sono, relações, propósito e contas: o que pesa e quem cuida de cada parte',
   inspiracao='Print "O que influencia sua saúde financeira" + legenda da Nina: "o que influencia a felicidade de seus colaboradores". Os controles deslizantes saíram: sem percentuais com fonte, ficariam sem posição.',
@@ -235,7 +233,7 @@ Mande este post para quem cuida das pessoas na sua empresa.
   sub='Segundo corte do vídeo do Seminário Internacional Mirix, com o Fernando Brancaccio',
   status='Pauta (10/12): falta a transcrição de 23/11, que fica no computador da Nina, para escolher os trechos do Butão. Trechos do Fernando já anotados e ainda não usados: 23:30–24:02 e 10:14–10:28', resp='Nina (cortes e edição com /editar)',
   espec=ESP_REEL + ' Cortes do vídeo do seminário, recorte vertical em quem fala, nome na tela.',
-  fio='Vem de: 14/12, os sinais de esgotamento. Leva para: 21/12, o que influencia a felicidade dos colaboradores.',
+  fio='Vem de: 14/12, os sinais de esgotamento. Leva para: 18/12, o que influencia a felicidade dos colaboradores.',
   visual='Mesmo formato do reel de 02/12: recorte 9:16 em quem fala, nome em Tiffany, legendas sempre, fundo Tiffany com o logo no fim. Sem logos da Mirix.',
   cta='Mande este reel para quem cuida de gente na sua empresa',
   fonte='Vídeo do seminário (BH Ao Vivo, YouTube y72CI2hTDpg, 29:54), transcrito palavra por palavra em 23/11. Matéria de 21/11/2026.',
@@ -249,6 +247,36 @@ Mande este post para quem cuida das pessoas na sua empresa.
    (VIS, 'Reel 9:16, 30 a 40 s, legendas sempre, áudio limpo a -14 LUFS, como o reel de 02/12.', '', '', ''),
   ],
   palavras='felicidade no trabalho,Felicidade Interna Bruta,Seminário Internacional Mirix'),
+ dict(id='D09', data=D(21), semana=4, bloco='10 · Começar', eixo='Produto + Mercado', fmt=CARR,
+  titulo='O que o RH recebe do Escritório do Cuidado?',
+  sub='Um relatório de indicadores do grupo, anonimizados, sem o nome de ninguém',
+  inspiracao='Post do case study (folha de relatório num fichário, com visão geral e três cartões de destaques).',
+  cta='Comente CUIDADO (como funciona o Escritório do Cuidado)',
+  fonte='Site da fairjob: "relatórios de tendências de saúde, anonimizados e agregados, no painel fairdata"; diagnóstico integrado no 1º mês e mensuração com ciclo de pesquisa fairdata. Programa de 4 meses (Nina, 13/11).',
+  validar='O que o relatório do RH mostra de fato (fairdata). Mesma pendência do 04/11: não mostrar indicador que ainda não existe. Todos os números da folha são exemplo e vêm marcados assim.',
+  status='Texto v2 (14/12) em aprovação: a folha do slide 2 usa as categorias do site (perfil de saúde, risco por área e faixa etária, evolução dos indicadores), sem números; chamada CUIDADO ajustada para "como funciona"',
+  roteiro=[
+   ('Slide 1 · capa', 'O que o RH recebe do Escritório do Cuidado?\nIndicadores do grupo. Nunca de uma pessoa.', '', '', ''),
+   ('Slide 2 · a folha', 'Exemplo de relatório\nVisão geral do grupo\nPerfil de saúde do grupo · Risco por área e faixa etária · Evolução dos indicadores\nIlustração, sem dados reais.', '', '', 'Só as categorias do site, sem números (nada de indicador que ainda não existe).'),
+   ('Slide 3 · o que entra', 'O que entra\nTendências de saúde do grupo, anonimizadas e agregadas, no painel fairdata.', '', '', ''),
+   ('Slide 4 · o que não entra', 'O que não entra\nO nome, o que foi conversado no atendimento e o histórico de cada pessoa. Isso fica com quem atende.', '', '', 'Confirmar com a equipe clínica.'),
+   ('Slide 5 · a jornada', 'Ao longo do programa de 4 meses\nNo 1º mês, diagnóstico integrado do grupo. Do 1º ao 4º mês, Escritório do Cuidado, com Medicina do Estilo de Vida, bioimpedância e smartwatch. No 4º mês, mensuração dos indicadores.', '', '', ''),
+   ('Slide 6 · convite', 'Com isso, o RH escolhe onde agir com base em evidência, e não em suposição.\nComente CUIDADO e enviamos como funciona o Escritório do Cuidado.', '', '', 'Chamada única.'),
+   (VIS, 'Slide 2 é o centro do post: uma folha branca de relatório em perspectiva leve, sobre fundo neutro escuro ou pedra (sem o azul-bebê do post de referência), com visão geral e três cartões de destaque em Tiffany claro. Onest (design system), ícones lineares, rodapé "Ilustração, sem dados reais". Os demais slides, fundo creme, um bloco por slide.', '', '', ''),
+  ],
+  legenda='''O que o RH recebe do Escritório do Cuidado? Indicadores do grupo, anonimizados. Nunca o nome de ninguém.
+
+Os relatórios mostram tendências de saúde do grupo, anonimizadas e agregadas, no painel fairdata. O que cada pessoa conta fica no atendimento.
+
+No programa de 4 meses, o diagnóstico integrado do grupo acontece no 1º mês. Do 1º ao 4º mês, o Escritório do Cuidado atende cada pessoa com a Medicina do Estilo de Vida, a bioimpedância e o smartwatch. No 4º mês, os indicadores são medidos de novo.
+
+Com isso, o RH escolhe onde agir com base em evidência, e não em suposição.
+
+Comente CUIDADO e enviamos como funciona o Escritório do Cuidado.
+
+#fairhealth #saudecorporativa #fairdata #gestaodepessoas #indicadoresdesaude''',
+  palavras='indicadores do grupo,anonimizados,painel fairdata'),
+
  dict(id='D10', data=D(23), semana=4, bloco='10 · Começar', eixo='Produto', fmt=REEL,
   titulo='Janeiro está aí: por onde o cuidado começa na empresa',
   sub='Vídeo da Dra. Marília: conversa, proposta personalizada e implementação, num programa de 4 meses',
@@ -350,6 +378,7 @@ PENDENCIAS = [
  ('D06', 'Texto da OMS conferido (10/12). Falta conferir os fatores no Guia do MTE e a revisão médica ou da psicóloga.', 'Comunicação e Dr. Ronald', 'Aberta'),
  ('D07', 'Saiu o slide dos percentuais (10/12): sem pesquisa com os fatores e a fonte. Volta se aparecer o dado.', 'Comunicação', 'Aberta'),
  ('P02, P03', 'Cortes 2 e 3 do podcast: escolher os trechos na transcrição de 23/11 (sem repetir o S01). Mesmas autorizações do S01 e o CRM do Dr. Ronald no corte 3.', 'Nina', 'Aberta'),
+ ('D09', 'O que o relatório do RH mostra de fato (fairdata). Não mostrar indicador que ainda não existe.', 'Nina e fairdata', 'Aberta'),
  ('D10', 'Resposta automática da palavra CUIDADO funcionando até 23/12.', 'Comunicação', 'Aberta'),
  ('D13', 'Redação da NR-01 e do PGR conferida no texto do MTE. Revisão do Dr. Ronald.', 'Comunicação e Dr. Ronald', 'Aberta'),
 ]
