@@ -16,6 +16,11 @@ legenda segue o que ela fala.
 - Os números falados (ciclos de 1h30; três ou mais noites por semana, há meses) não viram número na tela, por falta
   de fonte. A v01 ficou com a legenda baixa demais, encostada na linha de 1500 px.
 
+## Entrega (14/12)
+
+- Aprovada a v02. Final em `Vídeos Prontos/IMG_2448/final_v02/` (2001 frames, 1080x1920, 30 fps, 1min07 em 1,2x,
+  áudio original, -23,9 LUFS medido e não ajustado), com a legenda.txt. Sem efeitos sonoros.
+
 ## Pendências
 
 - Nome e CRM da Dra. Marília na tela (regra do CFM, pedida no cronograma): os reels anteriores dela saíram sem.
