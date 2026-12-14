@@ -106,7 +106,7 @@ Salve este post para levar ao seu time.
  dict(id='D04', data=D(9), semana=2, bloco='8 · Sono e dados', eixo='Cultura', fmt=REEL,
   titulo='Acordar toda hora: você dorme, mas não descansa',
   sub='Vídeo da Dra. Marília: por que oito horas na cama nem sempre são oito horas de descanso',
-  status='Vídeo da Marília (reels intercalam o podcast e a Marília, decisão de 23/11)', resp='Dra. Marília (gravação) · Nina (edição com /editar)',
+  status='Gravado (IMG_2448, 14/12); prévia v02 em 1min07, capa "Por que você acorda cansado?"; legenda nova em instagram/posts/sono-acordar-cansado', resp='Dra. Marília (gravação) · Nina (edição com /editar)',
   espec=ESP_REEL + ' Dra. Marília para a câmera, num take; título, legendas e logo pelo fluxo /editar.',
   inspiracao='Post do médico do sono (tipografia grande em duas camadas sobre foto de quem acorda cansado). O gancho foi reescrito, não copiado.',
   cta='Mande este reel para quem cuida do time na sua empresa',
