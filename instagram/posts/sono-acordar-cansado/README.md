@@ -21,8 +21,13 @@ legenda segue o que ela fala.
 - Aprovada a v02. Final em `Vídeos Prontos/IMG_2448/final_v02/` (2001 frames, 1080x1920, 30 fps, 1min07 em 1,2x,
   áudio original, -23,9 LUFS medido e não ajustado), com a legenda.txt. Sem efeitos sonoros.
 
+## v03 e entrega final (14/12)
+
+- Cartão "Dra. Marília Toledo Maia · Médica · CRM 258966" (Nina, 14/12; regra do CFM), no estilo do cartão do Dr. Ronald,
+  na parede à esquerda, logo depois da capa e antes dos ciclos (uns 5 s). O resto é igual à v02.
+- Entrega em `Vídeos Prontos/IMG_2448/final_v03/` (1min07, 2001 quadros, áudio original). Substitui a final_v02.
+
 ## Pendências
 
-- Nome e CRM da Dra. Marília na tela (regra do CFM, pedida no cronograma): os reels anteriores dela saíram sem.
 - Revisão médica do conteúdo sobre sono (Dr. Ronald), como pede o cronograma.
 - Legenda: caption.py dá REVIEW só pelo falso "sem chamada" (a chamada está em português); ig-human 47,6.

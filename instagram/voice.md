@@ -71,6 +71,8 @@ português do Brasil.
   - **Time (8 pessoas):** Fernando Brancaccio, Charles Beck Varani, Dr. Ronald
     Maia Filho, Dra. Renata Livramento, Dra. Floriana, Liliane Gallo,
     Dra. Marília e Nina Rebello.
+  - **Nome e CRM na tela (CFM):** "Dr. Ronald Maia Filho · Médico · CRM 87401" e
+    "Dra. Marília Toledo Maia · Médica · CRM 258966" (Nina, 14/12). Sem especialidade sem RQE.
   - **Nos posts do time:** sem foco em cargo ou função (pedido do sócio).
     Destacar características humanas e a resposta de cada um a "O que é
     importante para você?". Cada integrante ganha uma apresentação individual
