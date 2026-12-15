@@ -34,6 +34,8 @@ legenda segue o que ela fala.
 - Cartão de nome refeito (opção B, Nina 15/12): sem caixa, barra fina, "Dra. Marília Toledo Maia" e
   "MÉDICA · CRM 258966" em maiúsculas espaçadas.
 - Entrega em `Vídeos Prontos/IMG_2448/final_v04/` (1min07, 2001 quadros, áudio original). Substitui a final_v03.
+- Capa (15/12): `final_v04/IMG_2448_capa.png`, 1080x1920. Foto do fim do bruto (87,62 s, sem o microfone, sorrindo),
+  aproximada 5% para tirar a mão da borda; título da mo01 80 px mais baixo para caber no recorte 4:5 do feed.
 
 ## Pendências
 
