@@ -179,3 +179,18 @@ faz sentido para a fairhealth.
   29% o estresse (soma de "muito frequente" e "parcialmente frequente", p. 9 e 37).
 - **Fora por enquanto:** a pesquisa do Indeed com o centro de Oxford (páginas bloqueadas, sem conferir os fatores)
   e a da SalaryFits/Serasa sobre dívidas (66% com mais estresse; números só em reportagens, sem o release original).
+
+## Pedidos de demissão: carrossel de 21/12 (15/12)
+
+Lidos no original. Detalhes, ressalvas de método e números completos em `instagram/posts/pedido-de-demissao/README.md`.
+
+- **Sondagem do MTE** (agosto de 2024, PDF no gov.br): 53.692 pessoas que pediram demissão entre nov/2023 e abr/2024,
+  respostas voluntárias pela Carteira de Trabalho Digital, sem margem de erro, percentuais somam mais de 100%. Outro
+  emprego em vista 36,5%; baixo salário 32,5%; trabalho não reconhecido 24,7%; problemas éticos 24,5%; chefia imediata
+  16,2%; flexibilidade da jornada 15,7%. Motivo adicional: adoecimento mental provocado pelo estresse do trabalho 23,0%
+  (mulheres 29%, homens 18%).
+- **Novo Caged, nota técnica da FIEMG** (abril de 2026): 9,2 milhões de pedidos de demissão em 2025, maior nível desde 2020,
+  cerca de 36% dos desligamentos. MTE para 2023: 7,4 milhões (34%).
+- **Gallup** (Tatel e Wigert, 09/07/2024; EUA, 717 pessoas, ±5 p.p.): 45% sem conversa sobre satisfação, desempenho ou
+  futuro com gestor ou líder nos três meses antes da saída; 42% dizem que a saída podia ter sido evitada.
+

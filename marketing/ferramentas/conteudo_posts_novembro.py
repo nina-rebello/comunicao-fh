@@ -533,6 +533,7 @@ DATAS = [
 # Guardados (fora do calendário). Em 23/11 o 30/11 passou a ser o corte 1 do podcast (S01) e o carrossel sobre pedido
 # de demissão ficou sem data. Não entra na planilha: só POSTS é lido pelo gerar_cronograma_simples.py.
 GUARDADOS = [
+# 15/12: reescrito com a sondagem do MTE e usado em 21/12 (D15 em conteudo_posts_dezembro.py).
  dict(id='N13', data=D(30), semana=5, bloco='7 · Causas', eixo='Cultura + Produto', fmt=CARR,
   titulo='Por que as pessoas pedem demissão?',
   sub='O motivo que o RH só descobre na entrevista de desligamento e o que existe por trás dele',

@@ -1,3 +1,4 @@
+# 15/12 (Nina): o D09 (o que o RH recebe) foi descartado; o 21/12 fica com o carrossel guardado sobre pedido de demissão (D15).
 # Detalhamento dos 12 posts de dezembro de 2026 (02/12 a 30/12; reels sempre na quarta, desde 23/11), usado por gerar_cronograma_simples.py (modelo padrão).
 # 14/12 (Nina): o reel do sono (D04) não saiu em 09/12 e entra na quarta, 16/12. Os reels seguintes andam uma quarta: o corte 2 do
 # podcast (P02) vai para 23/12, o vídeo "Janeiro está aí" (D10) para 30/12, e o corte 3 (P03) foi para o banco de janeiro. Carrosséis iguais.
@@ -251,35 +252,49 @@ Mande este post para quem cuida das pessoas na sua empresa.
    (VIS, 'Reel 9:16, 30 a 40 s, legendas sempre, áudio limpo a -14 LUFS, como o reel de 02/12.', '', '', ''),
   ],
   palavras='felicidade no trabalho,Felicidade Interna Bruta,Seminário Internacional Mirix'),
- dict(id='D09', data=D(21), semana=4, bloco='10 · Começar', eixo='Produto + Mercado', fmt=CARR,
-  titulo='O que o RH recebe do Escritório do Cuidado?',
-  sub='Um relatório de indicadores do grupo, anonimizados, sem o nome de ninguém',
-  inspiracao='Post do case study (folha de relatório num fichário, com visão geral e três cartões de destaques).',
+ dict(id='D15', data=D(21), semana=4, bloco='10 · Começar', eixo='Mercado + Produto', fmt=CARR,
+  titulo='Por que as pessoas pedem demissão?',
+  sub='O que 53.692 pessoas que pediram demissão contaram ao Ministério do Trabalho, e o que costuma faltar antes da saída',
+  inspiracao='Print "Por que as contas atrasam?" (barras horizontais com o percentual à esquerda) e a legenda da Nina "por que as pessoas se demitem?" (inspirações de 18/11).',
   cta='Comente CUIDADO (como funciona o Escritório do Cuidado)',
-  fonte='Site da fairjob: "relatórios de tendências de saúde, anonimizados e agregados, no painel fairdata"; diagnóstico integrado no 1º mês e mensuração com ciclo de pesquisa fairdata. Programa de 4 meses (Nina, 13/11).',
-  validar='O que o relatório do RH mostra de fato (fairdata). Mesma pendência do 04/11: não mostrar indicador que ainda não existe. Todos os números da folha são exemplo e vêm marcados assim.',
-  status='DESCARTADO (Nina, 15/12): "não entregamos isso" (o relatório para o RH). O 21/12 vai receber um tema guardado, a escolher. Ficou registrado: capa C aprovada e design v1 em instagram/posts/o-que-o-rh-recebe. Texto v2 (14/12): a folha do slide 2 usa as categorias do site (perfil de saúde, risco por área e faixa etária, evolução dos indicadores), sem números; chamada CUIDADO ajustada para "como funciona"',
+  fonte=('Sondagem MTE "os motivos dos desligamentos a pedido no período novembro 2023 a abril de 2024" (agosto de 2024; PDF no gov.br, lido em 15/12): '
+         'respostas voluntárias pela Carteira de Trabalho Digital, 70.963 questionários, 53.692 reconheceram o pedido de demissão; sem margem de erro; '
+         'percentuais somam mais de 100%; motivos 36,5% outro emprego em vista, 32,5% baixo salário, 24,7% trabalho não reconhecido, 24,5% problemas éticos, '
+         '16,2% chefia imediata, 15,7% flexibilidade da jornada; motivos adicionais: 23,0% adoecimento mental provocado pelo estresse do trabalho '
+         '(mulheres 29%, homens 18%). Novo Caged em nota técnica da FIEMG (abril de 2026, PDF lido em 15/12): 9,2 milhões de pedidos de demissão em 2025, '
+         'maior nível da série iniciada em 2020, cerca de 36% dos desligamentos (a nota do MTE dá 7,4 milhões e 34% em 2023, igual ao gráfico da FIEMG). '
+         'Gallup, "42% of Employee Turnover Is Preventable but Often Ignored" (Tatel e Wigert, 09/07/2024, lido em 15/12): 717 pessoas nos EUA que pediram '
+         'demissão no último ano, 8 a 20/11/2023, ±5 p.p.; 45% dizem que nem o gestor nem outro líder conversou por iniciativa própria sobre satisfação, '
+         'desempenho ou futuro nos três meses antes da saída.'),
+  validar='A Nina confirma o uso de um dado dos EUA (Gallup) ao lado dos dados do Brasil. Sem promessa: o post não diz que o Escritório do Cuidado reduz pedidos de demissão. Sem NR-01 (fica para outro post).',
+  status='Texto v3 (15/12) para aprovação. Era o carrossel guardado de novembro (N13), reescrito com a sondagem do MTE e sem a frase do relatório para o RH; substitui o D09, descartado em 15/12',
   roteiro=[
-   ('Slide 1 · capa', 'O que o RH recebe do Escritório do Cuidado?\nIndicadores do grupo. Nunca de uma pessoa.', '', '', ''),
-   ('Slide 2 · a folha', 'Exemplo de relatório\nVisão geral do grupo\nPerfil de saúde do grupo · Risco por área e faixa etária · Evolução dos indicadores\nIlustração, sem dados reais.', '', '', 'Só as categorias do site, sem números (nada de indicador que ainda não existe).'),
-   ('Slide 3 · o que entra', 'O que entra\nTendências de saúde do grupo, anonimizadas e agregadas, no painel fairdata.', '', '', ''),
-   ('Slide 4 · o que não entra', 'O que não entra\nO nome, o que foi conversado no atendimento e o histórico de cada pessoa. Isso fica com quem atende.', '', '', 'Confirmar com a equipe clínica.'),
-   ('Slide 5 · a jornada', 'Ao longo do programa de 4 meses\nNo 1º mês, diagnóstico integrado do grupo. Do 1º ao 4º mês, Escritório do Cuidado, com Medicina do Estilo de Vida, bioimpedância e smartwatch. No 4º mês, mensuração dos indicadores.', '', '', ''),
-   ('Slide 6 · convite', 'Com isso, o RH escolhe onde agir com base em evidência, e não em suposição.\nComente CUIDADO e enviamos como funciona o Escritório do Cuidado.', '', '', 'Chamada única.'),
-   (VIS, 'Slide 2 é o centro do post: uma folha branca de relatório em perspectiva leve, sobre fundo neutro escuro ou pedra (sem o azul-bebê do post de referência), com visão geral e três cartões de destaque em Tiffany claro. Onest (design system), ícones lineares, rodapé "Ilustração, sem dados reais". Os demais slides, fundo creme, um bloco por slide.', '', '', ''),
+   ('Slide 1 · capa', 'Por que as pessoas pedem demissão?\nO Ministério do Trabalho perguntou a quem fez o pedido.', '', '', 'Capa depois do texto aprovado.'),
+   ('Slide 2 · o tamanho', '9,2 milhões\nde pedidos de demissão em 2025, o maior número desde 2020, quando começa a série do Novo Caged. Foram 36% dos desligamentos do ano.\nFonte: Novo Caged, em nota técnica da FIEMG (abril de 2026).', '', '', ''),
+   ('Slide 3 · os motivos (barras)', 'Os motivos mais citados\nJá tinha outro emprego em vista · 36,5%\nBaixo salário · 32,5%\nTrabalho não reconhecido · 24,7%\nProblemas éticos com a forma de trabalho da empresa · 24,5%\nProblemas com a chefia imediata · 16,2%\nFalta de flexibilidade na jornada · 15,7%\nFonte: sondagem do MTE (agosto de 2024) com 53.692 pessoas que pediram demissão entre novembro de 2023 e abril de 2024, respondida de forma voluntária pela Carteira de Trabalho Digital. Os percentuais somam mais de 100%.', '', '', 'Os seis motivos que o próprio MTE destacou, com os nomes da sondagem.'),
+   ('Slide 4 · a saúde', '23%\ncitaram também o adoecimento mental provocado pelo estresse do trabalho. Entre as mulheres, 29%.\nFonte: a mesma sondagem do MTE, na pergunta sobre motivos adicionais.', '', '', ''),
+   ('Slide 5 · a conversa', '45%\nde quem pediu demissão disseram que nem o gestor nem outro líder puxou conversa sobre satisfação, desempenho ou futuro na empresa nos três meses antes da saída.\nFonte: Gallup (julho de 2024), com 717 pessoas que pediram demissão nos Estados Unidos.', '', '', 'Dado dos EUA, dito no slide.'),
+   ('Slide 6 · Escritório do Cuidado + chamada', 'No Escritório do Cuidado, a primeira pergunta é: o que é importante para você hoje?\nMédico, psicólogo, assistente social e felicitologista atendem dentro da empresa, pela Medicina do Estilo de Vida, com bioimpedância e smartwatch, ao longo dos 4 meses do programa.\nComente CUIDADO e enviamos como funciona o Escritório do Cuidado.', '', '', 'Chamada única.'),
+   (VIS, 'Carrossel 4:5, 6 slides, no sistema do D07 (Onest, creme, Tiffany em um ou outro slide). Slide 3: barras horizontais com o percentual à esquerda, a maior em verde-azulado escuro (#2F6B64) e as outras em Tiffany, sem vermelho nem emoji. Números grandes (slides 2, 4 e 5) no estilo numero, com a fonte embaixo.', '', '', ''),
   ],
-  legenda='''O que o RH recebe do Escritório do Cuidado? Indicadores do grupo, anonimizados. Nunca o nome de ninguém.
+  legenda='''Por que as pessoas pedem demissão? O Ministério do Trabalho perguntou a quem fez o pedido de demissão: 53.692 pessoas.
 
-Os relatórios mostram tendências de saúde do grupo, anonimizadas e agregadas, no painel fairdata. O que cada pessoa conta fica no atendimento.
+Em 2025, foram 9,2 milhões de pedidos de demissão no Brasil, o maior número desde 2020, quando começa a série do Novo Caged. Mais de um terço dos desligamentos do ano partiu do próprio trabalhador.
 
-No programa de 4 meses, o diagnóstico integrado do grupo acontece no 1º mês. Do 1º ao 4º mês, o Escritório do Cuidado atende cada pessoa com a Medicina do Estilo de Vida, a bioimpedância e o smartwatch. No 4º mês, os indicadores são medidos de novo.
+Na sondagem do MTE, os motivos mais citados foram ter outro emprego em vista (36,5%), o salário baixo (32,5%), o trabalho não reconhecido (24,7%), problemas éticos com a forma de trabalho da empresa (24,5%), problemas com a chefia imediata (16,2%) e a falta de flexibilidade na jornada (15,7%).
 
-Com isso, o RH escolhe onde agir com base em evidência, e não em suposição.
+Perguntadas sobre outros motivos, 23% das pessoas apontaram o adoecimento mental provocado pelo estresse do trabalho. Entre as mulheres, foram 29%.
+
+Num estudo do Gallup nos Estados Unidos, 45% de quem pediu demissão disseram que nem o gestor nem outro líder puxou conversa sobre satisfação, desempenho ou futuro na empresa nos três meses antes da saída.
+
+No Escritório do Cuidado, a primeira pergunta é: o que é importante para você hoje? Médico, psicólogo, assistente social e felicitologista atendem dentro da empresa, pela Medicina do Estilo de Vida, com bioimpedância e smartwatch, ao longo dos 4 meses do programa.
 
 Comente CUIDADO e enviamos como funciona o Escritório do Cuidado.
 
-#fairhealth #saudecorporativa #fairdata #gestaodepessoas #indicadoresdesaude''',
-  palavras='indicadores do grupo,anonimizados,painel fairdata'),
+Fontes: sondagem do Ministério do Trabalho e Emprego (agosto de 2024); Novo Caged, em nota técnica da FIEMG (abril de 2026); Gallup (julho de 2024).
+
+#fairhealth #saudecorporativa #gestaodepessoas #turnover #saudemental''',
+  palavras='pedido de demissão,adoecimento mental,Escritório do Cuidado'),
 
  dict(id='D10', data=D(30), semana=5, bloco='10 · Começar', eixo='Produto', fmt=REEL,
   titulo='Janeiro está aí: por onde o cuidado começa na empresa',
@@ -355,6 +370,41 @@ Quer ver como funciona na sua empresa? Comente CUIDADO.
 ]
 POSTS.sort(key=lambda p: p['data'])
 
+# Descartados (fora da planilha: só POSTS é lido pelo gerador).
+# D09, 15/12 (Nina): "não entregamos isso" (o relatório para o RH). Substituído pelo D15 (pedido de demissão).
+DESCARTADOS = [
+ dict(id='D09', data=D(21), semana=4, bloco='10 · Começar', eixo='Produto + Mercado', fmt=CARR,
+  titulo='O que o RH recebe do Escritório do Cuidado?',
+  sub='Um relatório de indicadores do grupo, anonimizados, sem o nome de ninguém',
+  inspiracao='Post do case study (folha de relatório num fichário, com visão geral e três cartões de destaques).',
+  cta='Comente CUIDADO (como funciona o Escritório do Cuidado)',
+  fonte='Site da fairjob: "relatórios de tendências de saúde, anonimizados e agregados, no painel fairdata"; diagnóstico integrado no 1º mês e mensuração com ciclo de pesquisa fairdata. Programa de 4 meses (Nina, 13/11).',
+  validar='O que o relatório do RH mostra de fato (fairdata). Mesma pendência do 04/11: não mostrar indicador que ainda não existe. Todos os números da folha são exemplo e vêm marcados assim.',
+  status='DESCARTADO (Nina, 15/12): "não entregamos isso" (o relatório para o RH). O 21/12 vai receber um tema guardado, a escolher. Ficou registrado: capa C aprovada e design v1 em instagram/posts/o-que-o-rh-recebe. Texto v2 (14/12): a folha do slide 2 usa as categorias do site (perfil de saúde, risco por área e faixa etária, evolução dos indicadores), sem números; chamada CUIDADO ajustada para "como funciona"',
+  roteiro=[
+   ('Slide 1 · capa', 'O que o RH recebe do Escritório do Cuidado?\nIndicadores do grupo. Nunca de uma pessoa.', '', '', ''),
+   ('Slide 2 · a folha', 'Exemplo de relatório\nVisão geral do grupo\nPerfil de saúde do grupo · Risco por área e faixa etária · Evolução dos indicadores\nIlustração, sem dados reais.', '', '', 'Só as categorias do site, sem números (nada de indicador que ainda não existe).'),
+   ('Slide 3 · o que entra', 'O que entra\nTendências de saúde do grupo, anonimizadas e agregadas, no painel fairdata.', '', '', ''),
+   ('Slide 4 · o que não entra', 'O que não entra\nO nome, o que foi conversado no atendimento e o histórico de cada pessoa. Isso fica com quem atende.', '', '', 'Confirmar com a equipe clínica.'),
+   ('Slide 5 · a jornada', 'Ao longo do programa de 4 meses\nNo 1º mês, diagnóstico integrado do grupo. Do 1º ao 4º mês, Escritório do Cuidado, com Medicina do Estilo de Vida, bioimpedância e smartwatch. No 4º mês, mensuração dos indicadores.', '', '', ''),
+   ('Slide 6 · convite', 'Com isso, o RH escolhe onde agir com base em evidência, e não em suposição.\nComente CUIDADO e enviamos como funciona o Escritório do Cuidado.', '', '', 'Chamada única.'),
+   (VIS, 'Slide 2 é o centro do post: uma folha branca de relatório em perspectiva leve, sobre fundo neutro escuro ou pedra (sem o azul-bebê do post de referência), com visão geral e três cartões de destaque em Tiffany claro. Onest (design system), ícones lineares, rodapé "Ilustração, sem dados reais". Os demais slides, fundo creme, um bloco por slide.', '', '', ''),
+  ],
+  legenda='''O que o RH recebe do Escritório do Cuidado? Indicadores do grupo, anonimizados. Nunca o nome de ninguém.
+
+Os relatórios mostram tendências de saúde do grupo, anonimizadas e agregadas, no painel fairdata. O que cada pessoa conta fica no atendimento.
+
+No programa de 4 meses, o diagnóstico integrado do grupo acontece no 1º mês. Do 1º ao 4º mês, o Escritório do Cuidado atende cada pessoa com a Medicina do Estilo de Vida, a bioimpedância e o smartwatch. No 4º mês, os indicadores são medidos de novo.
+
+Com isso, o RH escolhe onde agir com base em evidência, e não em suposição.
+
+Comente CUIDADO e enviamos como funciona o Escritório do Cuidado.
+
+#fairhealth #saudecorporativa #fairdata #gestaodepessoas #indicadoresdesaude''',
+  palavras='indicadores do grupo,anonimizados,painel fairdata'),
+
+]
+
 PENDENCIAS = [
  ('S01', 'Resolvida em 01/12 (Nina): autorizações de BH Ao Vivo, Mirix, Fernando e Dr. Ronald; CRM do Dr. Ronald na tela: CRM 87401. Reel editado (prévia v01).', 'Nina', 'Resolvida'),
  ('D02, D11', 'Fotos de banco com licença comercial (aérea de duas pessoas em poltronas; perfil olhando para o céu).', 'Nina', 'Aberta'),
@@ -363,8 +413,8 @@ PENDENCIAS = [
  ('D06', 'Texto da OMS conferido (10/12). Falta conferir os fatores no Guia do MTE e a revisão médica ou da psicóloga.', 'Comunicação e Dr. Ronald', 'Aberta'),
  ('D07', 'Texto v4 (14/12): números do Mapa da Felicidade 2026 conferidos no relatório original. A pesquisa da SalaryFits (dívidas) ficou de fora: sem o release original.', 'Comunicação', 'Aberta'),
  ('P02, P03', 'Cortes 2 e 3 do podcast: escolher os trechos na transcrição de 23/11 (sem repetir o S01). Mesmas autorizações do S01 e o CRM do Dr. Ronald no corte 3.', 'Nina', 'Aberta'),
- ('D09', 'O que o relatório do RH mostra de fato (fairdata). Não mostrar indicador que ainda não existe.', 'Nina e fairdata', 'Aberta'),
- ('D09, D10', 'Resposta automática da palavra CUIDADO funcionando até 21/12 (D09; o D10 passou para 30/12).', 'Comunicação', 'Aberta'),
+ ('D15', 'Confirmar o uso do dado do Gallup (EUA) ao lado dos dados do Brasil.', 'Nina', 'Aberta'),
+ ('D15, D10', 'Resposta automática da palavra CUIDADO funcionando até 21/12 (D15; o D10 passou para 30/12).', 'Comunicação', 'Aberta'),
  ('D13', 'Redação da NR-01 e do PGR conferida no texto do MTE. Revisão do Dr. Ronald.', 'Comunicação e Dr. Ronald', 'Aberta'),
 ]
 
