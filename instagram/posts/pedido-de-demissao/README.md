@@ -6,7 +6,12 @@ Substitui o D09 ("O que o RH recebe do Escritório do Cuidado?"), descartado em 
 
 ## Status
 
-- Texto v3 e legenda (15/12): para aprovação. Depois vêm a capa e o design.
+- Texto v4 e legenda (15/12): para aprovação. Depois vêm a capa e o design.
+  - v4 (pedido da Nina): foco no que a fairhealth entrega. Os dados ficam em 2 slides (o recorde, os motivos e os 23% de
+    adoecimento pelo estresse); a virada é "salário e proposta de fora não se resolvem com cuidado de saúde; o estresse e o
+    adoecimento, sim"; os slides 4 a 6 mostram o Escritório do Cuidado: o que é e quem atende, a proximidade (sem marcar
+    horário fora, sem deslocamento, sem perder horas de trabalho; prova de retorno da indústria química, a mesma do D14) e
+    o plano de cada pessoa. O Gallup saiu.
 - A legenda passou pelo `caption.py` (só o aviso falso de "sem chamada") e pelo `detect.py` da ig-human (só o aviso das 5 hashtags).
 
 ## Fontes (lidas no original em 15/12; a Nina pediu estudos muito bem embasados)
@@ -35,10 +40,10 @@ Substitui o D09 ("O que o RH recebe do Escritório do Cuidado?"), descartado em 
 
 - Sem promessa: o post não diz que o Escritório do Cuidado reduz pedidos de demissão.
 - Sem a frase do relatório para o RH (regra de 15/12).
-- O dado do Gallup é dos EUA e está dito assim no slide e na legenda.
+- O dado do Gallup (EUA) saiu na v4; fica registrado acima como fonte lida.
 - NR-01 ficou de fora (estava na versão de novembro); fica para outro post.
 
 ## Pendências
 
 - Resposta automática da palavra CUIDADO funcionando até 21/12.
-- A Nina confirma o uso do dado do Gallup (EUA) ao lado dos dados do Brasil.
+- Fotos de atendimento dentro da empresa para os slides 4 a 6.

@@ -257,7 +257,7 @@ Mande este post para quem cuida das pessoas na sua empresa.
   sub='O que 53.692 pessoas que pediram demissão contaram ao Ministério do Trabalho, e o que costuma faltar antes da saída',
   inspiracao='Print "Por que as contas atrasam?" (barras horizontais com o percentual à esquerda) e a legenda da Nina "por que as pessoas se demitem?" (inspirações de 18/11).',
   cta='Comente CUIDADO (como funciona o Escritório do Cuidado)',
-  fonte=('Sondagem MTE "os motivos dos desligamentos a pedido no período novembro 2023 a abril de 2024" (agosto de 2024; PDF no gov.br, lido em 15/12): '
+  fonte=('Prova de adesão: relatório do Escritório do Cuidado de uma indústria química atendida, 01/01 a 23/11/2026, 96,1% de retorno (49 de 51), a mesma do D14. Sondagem MTE "os motivos dos desligamentos a pedido no período novembro 2023 a abril de 2024" (agosto de 2024; PDF no gov.br, lido em 15/12): '
          'respostas voluntárias pela Carteira de Trabalho Digital, 70.963 questionários, 53.692 reconheceram o pedido de demissão; sem margem de erro; '
          'percentuais somam mais de 100%; motivos 36,5% outro emprego em vista, 32,5% baixo salário, 24,7% trabalho não reconhecido, 24,5% problemas éticos, '
          '16,2% chefia imediata, 15,7% flexibilidade da jornada; motivos adicionais: 23,0% adoecimento mental provocado pelo estresse do trabalho '
@@ -266,35 +266,36 @@ Mande este post para quem cuida das pessoas na sua empresa.
          'Gallup, "42% of Employee Turnover Is Preventable but Often Ignored" (Tatel e Wigert, 09/07/2024, lido em 15/12): 717 pessoas nos EUA que pediram '
          'demissão no último ano, 8 a 20/11/2023, ±5 p.p.; 45% dizem que nem o gestor nem outro líder conversou por iniciativa própria sobre satisfação, '
          'desempenho ou futuro nos três meses antes da saída.'),
-  validar='A Nina confirma o uso de um dado dos EUA (Gallup) ao lado dos dados do Brasil. Sem promessa: o post não diz que o Escritório do Cuidado reduz pedidos de demissão. Sem NR-01 (fica para outro post).',
-  status='Texto v3 (15/12) para aprovação. Era o carrossel guardado de novembro (N13), reescrito com a sondagem do MTE e sem a frase do relatório para o RH; substitui o D09, descartado em 15/12',
+  validar='Sem promessa: o post não diz que o Escritório do Cuidado reduz pedidos de demissão. Sem NR-01 (fica para outro post).',
+  status='Texto v4 (15/12) para aprovação: foco no que a fairhealth entrega (pedido da Nina: o que entregamos, por que somos a solução, a proximidade que tira o atrito de marcar horário, se deslocar e perder trabalho, o cuidado com cada pessoa); o Gallup saiu. Era o carrossel guardado de novembro (N13), reescrito com a sondagem do MTE e sem a frase do relatório para o RH; substitui o D09, descartado em 15/12',
   roteiro=[
-   ('Slide 1 · capa', 'Por que as pessoas pedem demissão?\nO Ministério do Trabalho perguntou a quem fez o pedido.', '', '', 'Capa depois do texto aprovado.'),
-   ('Slide 2 · o tamanho', '9,2 milhões\nde pedidos de demissão em 2025, o maior número desde 2020, quando começa a série do Novo Caged. Foram 36% dos desligamentos do ano.\nFonte: Novo Caged, em nota técnica da FIEMG (abril de 2026).', '', '', ''),
-   ('Slide 3 · os motivos (barras)', 'Os motivos mais citados\nJá tinha outro emprego em vista · 36,5%\nBaixo salário · 32,5%\nTrabalho não reconhecido · 24,7%\nProblemas éticos com a forma de trabalho da empresa · 24,5%\nProblemas com a chefia imediata · 16,2%\nFalta de flexibilidade na jornada · 15,7%\nFonte: sondagem do MTE (agosto de 2024) com 53.692 pessoas que pediram demissão entre novembro de 2023 e abril de 2024, respondida de forma voluntária pela Carteira de Trabalho Digital. Os percentuais somam mais de 100%.', '', '', 'Os seis motivos que o próprio MTE destacou, com os nomes da sondagem.'),
-   ('Slide 4 · a saúde', '23%\ncitaram também o adoecimento mental provocado pelo estresse do trabalho. Entre as mulheres, 29%.\nFonte: a mesma sondagem do MTE, na pergunta sobre motivos adicionais.', '', '', ''),
-   ('Slide 5 · a conversa', '45%\nde quem pediu demissão disseram que nem o gestor nem outro líder puxou conversa sobre satisfação, desempenho ou futuro na empresa nos três meses antes da saída.\nFonte: Gallup (julho de 2024), com 717 pessoas que pediram demissão nos Estados Unidos.', '', '', 'Dado dos EUA, dito no slide.'),
-   ('Slide 6 · Escritório do Cuidado + chamada', 'No Escritório do Cuidado, a primeira pergunta é: o que é importante para você hoje?\nMédico, psicólogo, assistente social e felicitologista atendem dentro da empresa, pela Medicina do Estilo de Vida, com bioimpedância e smartwatch, ao longo dos 4 meses do programa.\nComente CUIDADO e enviamos como funciona o Escritório do Cuidado.', '', '', 'Chamada única.'),
-   (VIS, 'Carrossel 4:5, 6 slides, no sistema do D07 (Onest, creme, Tiffany em um ou outro slide). Slide 3: barras horizontais com o percentual à esquerda, a maior em verde-azulado escuro (#2F6B64) e as outras em Tiffany, sem vermelho nem emoji. Números grandes (slides 2, 4 e 5) no estilo numero, com a fonte embaixo.', '', '', ''),
+   ('Slide 1 · capa', 'Por que as pessoas pedem demissão?\nQuase 1 em cada 4 apontou o adoecimento pelo estresse do trabalho.', '', '', 'Capa depois do texto aprovado.'),
+   ('Slide 2 · os dados', '9,2 milhões de pedidos de demissão em 2025, recorde da série do Novo Caged.\nO Ministério do Trabalho perguntou o motivo a 53.692 pessoas que pediram demissão. Os mais citados:\nOutro emprego em vista · 36,5%\nSalário baixo · 32,5%\nTrabalho não reconhecido · 24,7%\nFontes: Novo Caged, em nota técnica da FIEMG (abril de 2026); sondagem do MTE (agosto de 2024), respondida de forma voluntária pela Carteira de Trabalho Digital. Os percentuais somam mais de 100%.', '', '', 'Barras com os três motivos mais citados.'),
+   ('Slide 3 · a saúde', '23%\ncitaram também o adoecimento mental provocado pelo estresse do trabalho. Entre as mulheres, 29%.\nSalário e proposta de fora não se resolvem com cuidado de saúde. O estresse e o adoecimento, sim.\nFonte: a mesma sondagem do MTE, na pergunta sobre motivos adicionais.', '', '', 'A virada do post: daqui em diante, só o que a fairhealth entrega.'),
+   ('Slide 4 · o que entregamos', 'Escritório do Cuidado\nAtendimento médico e psicológico dentro da empresa.\nMédico, psicólogo, assistente social e felicitologista, em plantões alternados, com presença semanal ou quinzenal, conforme o porte.', '', '', 'Texto do site.'),
+   ('Slide 5 · perto', 'O cuidado onde a pessoa trabalha.\nSem marcar horário fora, sem se deslocar, sem perder horas de trabalho.\nNuma indústria química atendida, 49 de 51 pessoas voltaram para dois ou mais atendimentos (96,1%).\nFonte: relatório do Escritório do Cuidado, janeiro a novembro de 2026.', '', '', 'Mesma prova do D14 (11/12), dados liberados pelos sócios.'),
+   ('Slide 6 · cada pessoa', 'Um plano para cada pessoa.\nA primeira pergunta é: o que é importante para você hoje? A equipe escuta, acolhe e monta com a pessoa o Plano Individual do Cuidado, pela Medicina do Estilo de Vida. A bioimpedância e o smartwatch acompanham a evolução ao longo dos 4 meses do programa, com encaminhamento quando é preciso.\nO Escritório complementa o plano de saúde e a medicina do trabalho da empresa.', '', '', ''),
+   ('Slide 7 · chamada', 'Comente CUIDADO e enviamos como funciona o Escritório do Cuidado.', '', '', 'Chamada única, com o logo.'),
+   (VIS, 'Carrossel 4:5, 7 slides, no sistema do D07 (Onest, creme, Tiffany em um ou outro slide). Os dados ficam nos slides 2 e 3; os slides 4 a 6 são o produto, com fotos de atendimento dentro da empresa (banco com licença). Barras horizontais com o percentual à esquerda, a maior em verde-azulado escuro (#2F6B64) e as outras em Tiffany. Números grandes no estilo numero, com a fonte embaixo.', '', '', ''),
   ],
-  legenda='''Por que as pessoas pedem demissão? O Ministério do Trabalho perguntou a quem fez o pedido de demissão: 53.692 pessoas.
+  legenda='''Por que as pessoas fazem o pedido de demissão? Quase 1 em cada 4 apontou o adoecimento pelo estresse do trabalho.
 
-Em 2025, foram 9,2 milhões de pedidos de demissão no Brasil, o maior número desde 2020, quando começa a série do Novo Caged. Mais de um terço dos desligamentos do ano partiu do próprio trabalhador.
+Em 2025, foram 9,2 milhões de pedidos de demissão no Brasil, recorde da série do Novo Caged. O Ministério do Trabalho perguntou o motivo a 53.692 pessoas que pediram demissão. Os mais citados foram outro emprego em vista (36,5%), salário baixo (32,5%) e trabalho não reconhecido (24,7%). Perguntadas sobre outros motivos, 23% apontaram o adoecimento mental provocado pelo estresse do trabalho. Entre as mulheres, 29%.
 
-Na sondagem do MTE, os motivos mais citados foram ter outro emprego em vista (36,5%), o salário baixo (32,5%), o trabalho não reconhecido (24,7%), problemas éticos com a forma de trabalho da empresa (24,5%), problemas com a chefia imediata (16,2%) e a falta de flexibilidade na jornada (15,7%).
+Salário e proposta de fora não se resolvem com cuidado de saúde. O estresse e o adoecimento, sim. É aí que a fairhealth entra.
 
-Perguntadas sobre outros motivos, 23% das pessoas apontaram o adoecimento mental provocado pelo estresse do trabalho. Entre as mulheres, foram 29%.
+O Escritório do Cuidado leva o atendimento médico e psicológico para dentro da empresa. Médico, psicólogo, assistente social e felicitologista atendem em plantões alternados, com presença semanal ou quinzenal, conforme o porte.
 
-Num estudo do Gallup nos Estados Unidos, 45% de quem pediu demissão disseram que nem o gestor nem outro líder puxou conversa sobre satisfação, desempenho ou futuro na empresa nos três meses antes da saída.
+Com o cuidado onde a pessoa trabalha, ela é atendida sem marcar horário fora, sem se deslocar e sem perder horas de trabalho. E volta. Numa indústria química atendida, 49 de 51 pessoas voltaram para dois ou mais atendimentos (96,1%, relatório do Escritório do Cuidado, janeiro a novembro de 2026).
 
-No Escritório do Cuidado, a primeira pergunta é: o que é importante para você hoje? Médico, psicólogo, assistente social e felicitologista atendem dentro da empresa, pela Medicina do Estilo de Vida, com bioimpedância e smartwatch, ao longo dos 4 meses do programa.
+A primeira pergunta é: o que é importante para você hoje? A equipe escuta, acolhe e monta com cada pessoa o Plano Individual do Cuidado, pela Medicina do Estilo de Vida. A bioimpedância e o smartwatch acompanham a evolução ao longo dos 4 meses do programa, com encaminhamento quando é preciso. O Escritório complementa o plano de saúde e a medicina do trabalho da empresa.
 
 Comente CUIDADO e enviamos como funciona o Escritório do Cuidado.
 
-Fontes: sondagem do Ministério do Trabalho e Emprego (agosto de 2024); Novo Caged, em nota técnica da FIEMG (abril de 2026); Gallup (julho de 2024).
+Fontes: sondagem do Ministério do Trabalho e Emprego (agosto de 2024); Novo Caged, em nota técnica da FIEMG (abril de 2026).
 
-#fairhealth #saudecorporativa #gestaodepessoas #turnover #saudemental''',
-  palavras='pedido de demissão,adoecimento mental,Escritório do Cuidado'),
+#fairhealth #saudecorporativa #escritoriodocuidado #saudemental #gestaodepessoas''',
+  palavras='pedido de demissão,Escritório do Cuidado,dentro da empresa'),
 
  dict(id='D10', data=D(30), semana=5, bloco='10 · Começar', eixo='Produto', fmt=REEL,
   titulo='Janeiro está aí: por onde o cuidado começa na empresa',
@@ -413,7 +414,7 @@ PENDENCIAS = [
  ('D06', 'Texto da OMS conferido (10/12). Falta conferir os fatores no Guia do MTE e a revisão médica ou da psicóloga.', 'Comunicação e Dr. Ronald', 'Aberta'),
  ('D07', 'Texto v4 (14/12): números do Mapa da Felicidade 2026 conferidos no relatório original. A pesquisa da SalaryFits (dívidas) ficou de fora: sem o release original.', 'Comunicação', 'Aberta'),
  ('P02, P03', 'Cortes 2 e 3 do podcast: escolher os trechos na transcrição de 23/11 (sem repetir o S01). Mesmas autorizações do S01 e o CRM do Dr. Ronald no corte 3.', 'Nina', 'Aberta'),
- ('D15', 'Confirmar o uso do dado do Gallup (EUA) ao lado dos dados do Brasil.', 'Nina', 'Aberta'),
+ ('D15', 'Fotos de atendimento dentro da empresa para os slides 4 a 6 (banco com licença ou da Nina).', 'Nina', 'Aberta'),
  ('D15, D10', 'Resposta automática da palavra CUIDADO funcionando até 21/12 (D15; o D10 passou para 30/12).', 'Comunicação', 'Aberta'),
  ('D13', 'Redação da NR-01 e do PGR conferida no texto do MTE. Revisão do Dr. Ronald.', 'Comunicação e Dr. Ronald', 'Aberta'),
 ]
