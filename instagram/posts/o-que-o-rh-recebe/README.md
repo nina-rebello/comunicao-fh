@@ -4,6 +4,9 @@ Conteúdo, legenda e pendências em `marketing/ferramentas/conteudo_posts_dezemb
 
 ## Status
 
+**15/12: descartado.** A Nina não ficou confortável com o conteúdo: "não entregamos isso" (o relatório para o RH).
+O 21/12 recebe um tema guardado. Os arquivos ficam como registro.
+
 - Texto v2 (14/12): considerado aprovado ao seguir para a capa (15/12). Qualquer ajuste ainda entra.
 - Capa (15/12): três opções em `capas.html` (prévia `capas-previa.jpg`). **A Nina escolheu a C (15/12).**
   - A: a folha de relatório (ilustração, sem números), sobre creme.

@@ -258,7 +258,7 @@ Mande este post para quem cuida das pessoas na sua empresa.
   cta='Comente CUIDADO (como funciona o Escritório do Cuidado)',
   fonte='Site da fairjob: "relatórios de tendências de saúde, anonimizados e agregados, no painel fairdata"; diagnóstico integrado no 1º mês e mensuração com ciclo de pesquisa fairdata. Programa de 4 meses (Nina, 13/11).',
   validar='O que o relatório do RH mostra de fato (fairdata). Mesma pendência do 04/11: não mostrar indicador que ainda não existe. Todos os números da folha são exemplo e vêm marcados assim.',
-  status='Capa C aprovada (15/12, o grupo de pessoas iguais e sem nome); design v1 dos 6 slides em aprovação (instagram/posts/o-que-o-rh-recebe/slides.html). Texto v2 (14/12) seguiu para a capa: a folha do slide 2 usa as categorias do site (perfil de saúde, risco por área e faixa etária, evolução dos indicadores), sem números; chamada CUIDADO ajustada para "como funciona"',
+  status='DESCARTADO (Nina, 15/12): "não entregamos isso" (o relatório para o RH). O 21/12 vai receber um tema guardado, a escolher. Ficou registrado: capa C aprovada e design v1 em instagram/posts/o-que-o-rh-recebe. Texto v2 (14/12): a folha do slide 2 usa as categorias do site (perfil de saúde, risco por área e faixa etária, evolução dos indicadores), sem números; chamada CUIDADO ajustada para "como funciona"',
   roteiro=[
    ('Slide 1 · capa', 'O que o RH recebe do Escritório do Cuidado?\nIndicadores do grupo. Nunca de uma pessoa.', '', '', ''),
    ('Slide 2 · a folha', 'Exemplo de relatório\nVisão geral do grupo\nPerfil de saúde do grupo · Risco por área e faixa etária · Evolução dos indicadores\nIlustração, sem dados reais.', '', '', 'Só as categorias do site, sem números (nada de indicador que ainda não existe).'),

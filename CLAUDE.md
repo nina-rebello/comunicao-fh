@@ -73,6 +73,9 @@ Dezembro está em `marketing/Cronograma_Reels_02-12_a_30-12.xlsx`. A planilha do
 - **Sem "guerra" com a medicina do trabalho nem com o plano de saúde** (Nina, 25/11). Não contrapor o Escritório do Cuidado a
   nenhum dos dois, nem escrever "falta alguém no meio". Eles são parceiros: o Escritório complementa o plano de saúde e o
   SST/SESMT. O post "Entre a medicina do trabalho e o plano de saúde" foi descartado.
+- **Relatório para o RH: não entregamos** (Nina, 15/12). Não prometer relatório, painel fairdata nem "o RH recebe
+  indicadores do grupo", mesmo estando no site. O carrossel "O que o RH recebe do Escritório do Cuidado?" (D09) foi
+  descartado por isso. Até a Nina dizer o que de fato vai para o RH, o assunto fica fora dos posts e das legendas.
 - **Não existe "diagnóstico gratuito"** (Nina, 12/11). Nunca oferecer diagnóstico gratuito em post, legenda, bio
   ou LinkedIn. A palavra CUIDADO envia como funciona o Escritório do Cuidado. O que estiver escrito de outro jeito
   nos arquivos antigos está desatualizado.

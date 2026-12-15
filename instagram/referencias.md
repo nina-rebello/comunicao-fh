@@ -134,6 +134,7 @@ Regra (Nina, 12/11): o que o post diz sobre como a fairhealth funciona segue est
   - Complementar ao plano e SST/SESMT: plano de ação personalizado para cada colaborador, encaminhamentos e
     acompanhamento contínuo.
   - Dados anonimizados para o RH: relatórios de tendências de saúde, anonimizados e agregados, no painel fairdata.
+    **Não usar (Nina, 15/12): "não entregamos isso".** Fica fora dos posts até a Nina confirmar o que vai para o RH.
   - Números do site: −27% absenteísmo (Chapman, American Journal of Health Promotion); +40% participação em programas
     com componente presencial (Journal of Occupational and Environmental Medicine); R$ 2,7 de retorno para cada R$ 1
     (Berry, Mirabito e Baun, Harvard Business Review); 12 meses de tempo médio para resultados no plano de saúde
