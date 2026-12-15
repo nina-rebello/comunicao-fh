@@ -26,6 +26,13 @@ A identidade vem da marca, não das referências.
   tem). Palavra-chave da legenda em Onest 800 com marca-texto Tiffany **reto** (o manual proíbe o meio
   arredondado). Creme `#EDECE5`. Nome da marca, quando escrito por extenso como logo, em Sniglet Regular.
 
+## Cartão de nome e CRM (Nina, 15/12)
+- Sem caixa, direto na parede: barra vertical fina (3 px, `#2F6B64`) à esquerda; nome em Onest 700, 42 px,
+  `#1F3A36`; embaixo "MÉDICA · CRM 000000" em Onest 600, 22 px, maiúsculas espaçadas (.2em), `#2F6B64`.
+- Entrada: a barra se desenha de cima para baixo (0,6 s) e o nome e o crédito aparecem devagar; saída em fade.
+- Fica logo depois da capa, uns 5 s. A caixa creme com sombra e a bolinha ("cara de etiqueta") não se usam mais.
+- Modelo: `_CLAUDE/IMG_2448/motion/animacoes/index.html` (mo07).
+
 ## Bonecos (pictograma de pessoas)
 - O ícone enviado pela Nina em 09/11: cabeça redonda, tronco com ombros arredondados e uma peça só nas pernas.
   Redesenhado em SVG (viewBox `420 150 415 955`): `<circle cx="624" cy="286" r="124"/>` e o caminho

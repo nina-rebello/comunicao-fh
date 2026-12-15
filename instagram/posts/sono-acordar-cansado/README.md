@@ -27,6 +27,14 @@ legenda segue o que ela fala.
   na parede à esquerda, logo depois da capa e antes dos ciclos (uns 5 s). O resto é igual à v02.
 - Entrega em `Vídeos Prontos/IMG_2448/final_v03/` (1min07, 2001 quadros, áudio original). Substitui a final_v02.
 
+## v04 e entrega final (15/12)
+
+- Rebranding: legendas e textos em Onest (palavra-chave em Onest 800 com marca-texto reto); creme `#EDECE5`.
+  As animações são as mesmas.
+- Cartão de nome refeito (opção B, Nina 15/12): sem caixa, barra fina, "Dra. Marília Toledo Maia" e
+  "MÉDICA · CRM 258966" em maiúsculas espaçadas.
+- Entrega em `Vídeos Prontos/IMG_2448/final_v04/` (1min07, 2001 quadros, áudio original). Substitui a final_v03.
+
 ## Pendências
 
 - Revisão médica do conteúdo sobre sono (Dr. Ronald), como pede o cronograma.
