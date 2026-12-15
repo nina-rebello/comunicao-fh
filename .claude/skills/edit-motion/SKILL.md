@@ -26,13 +26,13 @@ Se `plano` não estiver `concluido`, pare e sugira terminá-lo.
   (o verde pode apagar o Tiffany, que é azul-esverdeado). Anotar em `validacao.md` e só então seguir.
 
 ## Construir
-- Fonte Nunito pelo Google Fonts (`@import` no HTML), cores do
+- Fonte Onest pelo Google Fonts (rebranding de 15/12) (`@import` no HTML), cores do
   perfil, logo de `instagram/marca/logo-circulo.png`.
 - Composição em 1080x1920 na taxa do vídeo. **Áreas seguras do perfil** (topo, base e lado direito livres).
 - **Uma camada de animações e uma de legendas, cada uma com a duração do vídeo inteiro** (regras comuns,
   seção 4), no formato validado. Os itens ficam no tempo deles dentro da camada.
 - Legenda palavra por palavra no tempo da transcrição, recentralizando a cada palavra (ofício §5); a
-  palavra-chave em Nunito Black Itálico com marca-texto Tiffany e punch leve na hora em que é dita.
+  palavra-chave em Onest 800 com marca-texto Tiffany reto e punch leve na hora em que é dita.
 - Número contando até o valor, com a fonte pequena embaixo. Pílulas em cascata. Cartão em tela cheia e
   fechamento como no perfil.
 - Anotar os **eventos para o som** ao construir (o que chega, sai, conta, revela; tempo, força, descrição).

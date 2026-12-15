@@ -21,10 +21,10 @@ A identidade vem da marca, não das referências.
   `#96C5BD`. Usar `#9FC5BD` até a Nina confirmar.
 
 ## Fontes
-- **Nunito** (pedido da Nina, 09/11: "a fonte correta é o Nunito"). Vem do Google Fonts (`@import` no
-  HTML de cada camada). Texto em 700–800; **palavra-chave em Nunito Black Itálico (900 itálico)**; números em 900.
-- A diretriz da marca (`instagram/diretrizes-criativas.md`) ainda diz Raleway, marcada como pendente.
-  Nos vídeos vale a Nunito.
+- **Onest** (rebranding, Nina, 15/12; substitui a Nunito). Vem do Google Fonts (`@import` no HTML de cada
+  camada). Títulos em 800, textos em 400–500, destaques em 700; nada acima de 800 e **sem itálico** (a Onest não
+  tem). Palavra-chave da legenda em Onest 800 com marca-texto Tiffany **reto** (o manual proíbe o meio
+  arredondado). Creme `#EDECE5`. Nome da marca, quando escrito por extenso como logo, em Sniglet Regular.
 
 ## Bonecos (pictograma de pessoas)
 - O ícone enviado pela Nina em 09/11: cabeça redonda, tronco com ombros arredondados e uma peça só nas pernas.

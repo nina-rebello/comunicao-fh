@@ -26,9 +26,9 @@ de tela) e decisões da Nina de 09/11. Numeração igual à do `guias/oficio-mot
 Origem: as três refs fazem legenda palavra por palavra; decisão da Nina de 09/11 (legenda pelo fluxo).
 - **Palavra por palavra, no tempo da fala**, com a linha recentralizando a cada palavra (ofício §5).
   Blocos de 2 a 5 palavras; troca de bloco na pausa da frase.
-- **Sem fundo** (pedido da Nina, 09/11): texto branco em Nunito 800, 62 px, com sombra verde-escura suave
+- **Sem fundo** (pedido da Nina, 09/11): texto branco em Onest 700, 62 px (Nunito até 14/12), com sombra verde-escura suave
   para ler sobre o vídeo. Palavras ainda não ditas a 55% de opacidade.
-- **Uma palavra-chave por frase** em Nunito Black Itálico, com **marca-texto Tiffany** atrás e o texto em
+- **Uma palavra-chave por frase** em Onest 800, com **marca-texto Tiffany reto** atrás e o texto em
   verde-autoridade `#1F3A36` (aprovado pela Nina em 09/11: "deixe apenas o destaque"). Punch leve na hora em
   que é dita.
 - Posição: **centralizada no quadro** (Nina, 09/11), na altura do peito (ref02, y ~1240 de 1920), dentro da

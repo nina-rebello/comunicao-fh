@@ -56,7 +56,7 @@ def main(video):
     bs = blocos(ws, cfg.get("ocultar", []))
     proj = os.path.join(pasta, "motion", "legendas")
     os.makedirs(os.path.join(proj, "fontes"), exist_ok=True)
-    for f in []:  # Nunito vem do Google Fonts no @import
+    for f in []:  # Onest vem do Google Fonts no @import
         if os.path.exists(os.path.join(FONTES, f)):
             shutil.copy(os.path.join(FONTES, f), os.path.join(proj, "fontes", f))
     divs, js = [], []
@@ -92,18 +92,18 @@ def main(video):
 <meta name="viewport" content="width=1080, height=1920" />
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
 <style>
-@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400..900;1,400..900&display=block");
-:root {{ --tiffany: #9FC5BD; --verde: #1F3A36; --creme: #F0F0E9; }}
+@import url("https://fonts.googleapis.com/css2?family=Onest:wght@400..900&display=block");
+:root {{ --tiffany: #9FC5BD; --verde: #1F3A36; --creme: #EDECE5; }}
 * {{ margin: 0; padding: 0; box-sizing: border-box; }}
 html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: transparent; }}
-#root {{ position: relative; width: 1080px; height: 1920px; font-family: "Nunito", sans-serif; }}
+#root {{ position: relative; width: 1080px; height: 1920px; font-family: "Onest", sans-serif; }}
 .bloco {{ position: absolute; left: 0; top: {int(cfg.get("topo", 1240))}px; width: 1080px; display: flex; justify-content: center; }}
-.linha {{ color: #FFFFFF; font-weight: 800; font-size: 62px; line-height: 1; letter-spacing: -.005em;
+.linha {{ color: #FFFFFF; font-weight: 700; font-size: 62px; line-height: 1; letter-spacing: -.01em;
   padding: 16px 20px 20px; white-space: nowrap; opacity: 0;
   text-shadow: 0 2px 4px rgba(13, 24, 22, .6), 0 4px 22px rgba(13, 24, 22, .5); }}
 .p {{ display: inline-block; opacity: .55; }}
-.k {{ --m: 0; position: relative; font-weight: 900; font-style: italic; padding: 0 .14em; margin: 0 .06em; text-shadow: none; }}
-.k::before {{ content: ""; position: absolute; inset: -6px -2px -8px; background: var(--tiffany); border-radius: 10px;
+.k {{ --m: 0; position: relative; font-weight: 800; padding: 0 .14em; margin: 0 .06em; text-shadow: none; }}
+.k::before {{ content: ""; position: absolute; inset: -6px -2px -8px; background: var(--tiffany); border-radius: 0;
   transform: scaleX(var(--m)); transform-origin: left center; z-index: -1; }}
 .k {{ z-index: 0; color: var(--verde); }}
 </style>

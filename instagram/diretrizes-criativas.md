@@ -9,7 +9,7 @@ Revisadas em 08/10/2026. Valem para Instagram e LinkedIn. A estratégia está em
 | Situação | Elemento |
 | --- | --- |
 | **Ponto de partida (adotado)** | Azul **Tiffany `#9FC5BD`**, medido na arte oficial em 02/10 · logo em círculo e logo em coração, com as regras de uso do `voice.md` · slogan « Fazemos o certo pelos motivos certos » |
-| **Em uso, a confirmar** | Fonte **Raleway**: texto em peso regular e palavra-chave em ExtraBold Itálico. **[PENDENTE]** Confirmar se é a fonte oficial da marca |
+| **Oficial (rebranding, 15/12)** | Fonte **Onest**: título em ExtraBold 800, texto em Regular 400, destaque em Bold 700. Nome da marca em **Sniglet Regular**. Creme `#EDECE5`. Marca-texto reto ou em pílula. Manual: `fairhealth-brandbook-2.pdf` |
 | **Em teste (não é identidade aprovada)** | Todas as cores além do Tiffany: creme `#F0F0E9`, amarelo `#F2C14E`, texto verde-escuro `#1F3A36`, a paleta derivada da logo (`#2F6B64`, `#BFE0D9`, `#F6F8F7`, `#141B1B`) e as cores dos estudos em `estudos/` (ameixa, terracota, coral, pêssego, lima). Também estão em teste o marca-texto atrás da palavra-chave, os cards de interface (conversa, plano, caixa de comentário), os chips com ícone, as etiquetas em caixa alta e as fotos tingidas em duas cores |
 | **Não usar como padrão** | Os **arcos da Fair Edu**, e qualquer layout copiado do @fairedu.br. O perfil da Fair Edu foi só a referência inicial de tipografia e de destaque, não é padrão da Fair Health |
 

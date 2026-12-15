@@ -110,8 +110,11 @@ LinkedIn. Texto que sobrar vai para `marketing/ferramentas/banco_janeiro.py` (co
   - nada de slide-resumo que diga a mensagem de forma explícita demais; a conclusão aparece nos fatos (retorno da
     Nina sobre o conteúdo v7 de 21/10);
   - comunicação B2B, sem frases de acolhimento direto ao leitor.
-  - **Tipografia (Nina, 16/11):** o padrão é Raleway, em títulos e textos. A Instrument Serif (itálico) fica só
-    para detalhes, como uma palavra ou uma frase curta em destaque; nunca em parágrafos ou títulos inteiros.
+  - **Tipografia (rebranding, Nina, 15/12):** a fonte base é a **Onest**, em títulos (ExtraBold 800), textos
+    (Regular 400) e destaques (Bold 700), também nas legendas e textos dos reels. A **Sniglet Regular** é só para o
+    nome da marca. Creme novo `#EDECE5`. Marca-texto reto ou em pílula, nunca meio arredondado. Manual:
+    `fairhealth-brandbook-2.pdf` (Downloads da Nina). Substitui a Raleway (16/11) e a Nunito dos vídeos. A
+    Instrument Serif não está no manual: confirmar com a Nina antes de usar.
   - **Cores (Nina, 16/11):** fundos neutros (branco, creme, papel) podem continuar. O que não pode é dar destaque a
     um azul ou verde que não é o nosso (ex.: o fundo "noite" quase preto-azulado). Onde houver cor de destaque, ela é
     o Tiffany do logo (`#9FC5BD`), em um ou outro slide, sem precisar ser todos; o verde-azulado escuro (`#2F6B64`)
