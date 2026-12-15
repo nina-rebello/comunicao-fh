@@ -6,7 +6,11 @@ Substitui o D09 ("O que o RH recebe do Escritório do Cuidado?"), descartado em 
 
 ## Status
 
-- Texto v4 e legenda (15/12): para aprovação. Depois vêm a capa e o design.
+- Texto v4 e legenda aprovados (15/12); no slide 2 saiu "os mais citados" (Nina).
+- Capa (15/12): duas opções sem foto em `capas.html` (prévia `capas-previa.jpg`), no padrão do carrossel de 11/11 que a
+  Nina sugeriu (fundo creme com brilho Tiffany, título grande, marca-texto com textura), em Onest. A: só texto. B: texto e
+  4 pessoas, 1 em Tiffany (quase 1 em cada 4). Marca-textos gerados por `gerar.py`. Fundos e pessoas reaproveitados de
+  `../estilo-de-vida/fotos/`.
   - v4 (pedido da Nina): foco no que a fairhealth entrega. Os dados ficam em 2 slides (o recorde, os motivos e os 23% de
     adoecimento pelo estresse); a virada é "salário e proposta de fora não se resolvem com cuidado de saúde; o estresse e o
     adoecimento, sim"; os slides 4 a 6 mostram o Escritório do Cuidado: o que é e quem atende, a proximidade (sem marcar
