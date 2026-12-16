@@ -1,0 +1,29 @@
+# 5 perguntas para o RH levar ao planejamento de 2027 (D13, Instagram 28/12)
+
+Carrossel de 7 slides. Texto e legenda em `marketing/ferramentas/conteudo_posts_dezembro.py` (id D13); a legenda também
+em `legenda.txt`.
+
+## Status
+
+- **Texto v3 aprovado pela Nina em 16/12.** As 5 perguntas: Escuta, Tempo, Rotina, Prevenção e NR-01, cada uma com as
+  etiquetas "No Escritório do Cuidado". Escuta e Tempo entraram no lugar de Adesão e Perto, que a Nina não entendeu
+  (Adesão era vaga e podia soar como crítica ao plano de saúde; Perto era uma pergunta de sim ou não).
+- Da v1 de dezembro saíram "Dados" (indicadores anonimizados: regra de 15/12, não entregamos relatório para o RH),
+  "Medição" (o "o que o RH recebe" por outra porta) e os números -28% de absenteísmo (HBR, 2022) e -22% de custos
+  (SHRM, 2023), sem o estudo original.
+- **Capa em aprovação (16/12):** `capas.html`, `capas-previa.jpg`. A: "5 perguntas" grande, só texto, brilho Tiffany.
+  B: título menor e a lista de checagem com as 5 palavras em caixas em branco.
+- Legenda: caption.py só com o aviso falso de "sem chamada"; ig-human 52,8 (REVIEW pelo VOICE, como nos outros).
+
+## Fontes
+
+- Afastamentos: Ministério da Previdência Social, nota na Agência Gov (jan/2026): 546.254 benefícios por incapacidade
+  temporária concedidos pelo INSS por transtornos mentais e comportamentais em 2025. Conta benefícios, não pessoas.
+  Conferido no post de 18/11 (`instagram/posts/nr01-afastamentos/README.md`).
+- NR-01: itens 1.5.3.1.4 e 1.5.3.2, Portaria MTE nº 1.419/2024, em vigor desde 26/05/2026 (Portaria MTE nº 765/2025),
+  conferido no PDF oficial em 04/11. Nos posts, "apoio na prevenção de riscos psicossociais", sem prometer conformidade.
+
+## Pendências
+
+- Revisão do Dr. Ronald.
+- Resposta automática da palavra CUIDADO funcionando.
