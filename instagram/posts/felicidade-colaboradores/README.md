@@ -14,6 +14,16 @@ Instagram, sexta 18/12, carrossel de 6 slides. O texto e a legenda estão em
   para intercalar com o 2. Em aprovação (`slides.html`, `png/`, `previa.png`). Legenda v5
   conferida com o caption.py (só o aviso falso de "sem chamada") e o humanize.py (só o aviso das 5 hashtags).
 
+## 16/12: capa nova e slide 6 sem a frase do RH
+
+- **Capa:** a Nina trocou a foto pela do grupo (quatro colegas em volta de um notebook, a moça de listras no centro). É uma
+  prévia do Stocksy (foto 4485998, Studio Firma), com marca-d'água na lateral esquerda e só 736 px de largura: **para postar,
+  comprar a licença no Stocksy e trocar pelo arquivo limpo** (mesmo enquadramento: `object-fit:cover`, `object-position:50% 100%`).
+  A foto fica fora do repositório; o `slides.html` segue com a foto do banco.
+- **Slide 6 e legenda:** saiu "O RH recebe só indicadores do grupo, anonimizados." (regra de 15/12, CLAUDE.md). No slide, o fio
+  e a chamada subiram 60 px. O `canva.html` e o `canva-src.html` são da versão de 14/12 e ainda têm a frase: não importar.
+- Entrega para postar: slides 2 a 5 exportados do Figma (versão da Nina), 1 e 6 daqui; fora do repositório.
+
 ## Opções de capa
 
 | Opção | Foto (banco Unsplash, `fotos-banco/`) |
@@ -37,7 +47,7 @@ ligado a quem cuida no Escritório do Cuidado.
 | 3 | No padrão do 4: "Ter com / quem contar" com o grifo e duas pessoas no canto, a frase do estudo de Harvard como contexto, um cartão de dado branco com 12,8% e a GradeDePontos (12 em Tiffany, o 13º com 80%), tags "No Escritório do Cuidado". A ordem do texto v5 inverteu: Harvard antes, o dado depois. |
 | 4 | Pictograma em degradê pequeno no canto, "89% se dizem felizes. Mesmo assim:" e dois cartões de dado brancos (33% ansiedade, 29% estresse); tags psicólogo, médico, saúde mental (um dos 7 pilares da MEV). |
 | 5 | Fundo Tiffany (intercala com o 2): foto `sono-limpa.jpg` inteira no alto com degradê para o Tiffany, "Sono" grifado em verde-profundo, o dado da APA e as tags em contorno (médico, Medicina do Estilo de Vida, smartwatch, bioimpedância). |
-| 6 | Como na v5: "Cada um desses pontos tem quem cuide, dentro da empresa." com o grifo, o texto do Escritório do Cuidado (equipe, MEV, bioimpedância e smartwatch, 4 meses), "só indicadores do grupo" e a chamada com o logo. |
+| 6 | Como na v5: "Cada um desses pontos tem quem cuide, dentro da empresa." com o grifo, o texto do Escritório do Cuidado (equipe, MEV, bioimpedância e smartwatch, 4 meses), (a frase do RH saiu em 16/12) e a chamada com o logo. |
 ## Canva (14/12)
 
 - Gerado com `python3 instagram/posts/felicidade-colaboradores/canva.py` (fotos recortadas, degradês e sombras em
