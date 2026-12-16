@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>21/12 · Por que as pessoas pedem demissão?</title>
+<!-- D15, Instagram 21/12. Texto v4 aprovado em 15/12 (conteudo_posts_dezembro.py); capa B aprovada em 16/12.
+     Padrão do carrossel de 11/11 (estilo-de-vida), como a Nina pediu: fundo creme e papel com granulado, rótulo em caixa
+     alta, título pesado com marca-texto Tiffany texturizado, dados desenhados (barras e pontos). Onest em tudo (rebranding
+     de 15/12); sem Instrument Serif. Os motivos que não são de saúde ficam em cinza; a saúde, em Tiffany.
+     Marca-textos: python3 instagram/posts/pedido-de-demissao/gerar.py instagram/posts/pedido-de-demissao/slides.html
+     Barras: python3 instagram/posts/pedido-de-demissao/barras.py -->
+<link rel="stylesheet" href="../../marca/design-system/tokens.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#cfcfcf;font-family:var(--font-sans)}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;margin:0 auto 40px;background:#EDECE5;color:var(--verde-tinta)}
+.abs{position:absolute}
+.topo{position:absolute;top:56px;left:72px;font:600 22px/1 var(--font-sans);letter-spacing:2px;text-transform:uppercase;opacity:.7;z-index:3}
+.rotulo{position:absolute;font:800 24px/1 var(--font-sans);letter-spacing:3px;text-transform:uppercase;color:var(--verde-profundo)}
+.tit{position:absolute;font-weight:800;letter-spacing:-2.5px;line-height:1.02;color:var(--verde-tinta);white-space:nowrap}
+.mk{position:absolute;font-weight:800;line-height:1.08;white-space:nowrap;color:var(--verde-tinta);z-index:2}
+.txt{position:absolute;font:400 32px/1.38 var(--font-sans)}
+.txt b{font-weight:700;color:var(--verde-profundo)}
+.fonte{position:absolute;font:500 19px/1.35 var(--font-sans);opacity:.62}
+.fio{position:absolute;height:2px;background:rgba(31,58,54,.14)}
+.pct{position:absolute;font:800 56px/1 var(--font-sans);letter-spacing:-2px;color:var(--verde-tinta)}
+.rot-barra{position:absolute;font:700 25px/1 var(--font-sans);color:var(--verde-tinta)}
+.item{position:absolute;font:800 44px/1 var(--font-sans);letter-spacing:-.5px;text-transform:uppercase;white-space:nowrap;color:var(--verde-tinta)}
+.risco{position:absolute;font:700 40px/1 var(--font-sans);text-transform:uppercase;white-space:nowrap;color:#8f9a96}
+.traco{position:absolute;left:-8px;top:13px;width:calc(100% + 16px);height:16px;overflow:visible}
+.sem{position:absolute;font:800 40px/1 var(--font-sans);text-transform:uppercase;color:var(--verde-profundo)}
+.ponto{position:absolute;width:34px;height:34px;border-radius:50%}
+.arraste{position:absolute;left:72px;top:1220px;font:700 24px/1 var(--font-sans);letter-spacing:3px;text-transform:uppercase;color:var(--verde-profundo)}
+.selo{position:absolute;width:420px;height:64px;font:700 30px/64px var(--font-sans);white-space:nowrap;color:var(--verde-tinta)}
+.selo img{position:absolute;left:0;top:0;width:64px;height:64px;border-radius:50%}
+.selo span{position:absolute;left:82px;top:0}
+</style></head><body>
+
+<!-- 1 · capa B (aprovada em 16/12) -->
+<section class="slide" id="s01">
+  <img src="../estilo-de-vida/fotos/fundo-2.jpg" class="abs" alt="" style="left:0;top:0;width:1080px;height:1350px">
+  <div class="topo">@fairhealth.br</div>
+  <p class="rotulo" style="left:72px;top:170px">Sondagem do Ministério do Trabalho</p>
+  <h1 class="tit" style="left:66px;top:226px;font-size:112px;letter-spacing:-4px;color:var(--verde-profundo)">Por que as<br>pessoas pedem</h1>
+  <img src="fotos/tx-cb1.png" class="abs" data-tx="cb1" alt="" style="left:56px;top:452px;width:595px;height:139px">
+  <p class="mk" data-mk="cb1" style="left:60px;top:460px;font-size:112px;letter-spacing:-4px"><span>&nbsp;demissão?&nbsp;</span></p>
+  <img src="../estilo-de-vida/fotos/tx-pessoa-cinza-1.png" class="abs" alt="" style="left:72px;top:690px;width:150px;height:275px">
+  <img src="../estilo-de-vida/fotos/tx-pessoa-cinza-2.png" class="abs" alt="" style="left:252px;top:690px;width:150px;height:275px">
+  <img src="../estilo-de-vida/fotos/tx-pessoa-cinza-1.png" class="abs" alt="" style="left:432px;top:690px;width:150px;height:275px">
+  <img src="../estilo-de-vida/fotos/tx-pessoa-tiffany.png" class="abs" alt="" style="left:612px;top:690px;width:150px;height:275px">
+  <p class="txt" style="left:72px;width:900px;top:1010px;font-size:36px">Quase 1 em cada 4 apontou o <b>adoecimento pelo estresse do trabalho.</b></p>
+  <p class="arraste">Arraste para o lado →</p>
+</section>
+
+<!-- 2 · os dados: o recorde e os três motivos mais citados (cinza: não são de saúde) -->
+<section class="slide" id="s02">
+  <img src="../estilo-de-vida/fotos/fundo-papel.jpg" class="abs" alt="" style="left:0;top:0;width:1080px;height:1350px">
+  <div class="topo">@fairhealth.br</div>
+  <p class="rotulo" style="left:72px;top:140px">Novo Caged · 2025</p>
+  <p class="tit" style="left:64px;top:186px;font-size:150px;letter-spacing:-7px;line-height:1;color:var(--verde-profundo)">9,2 milhões</p>
+  <p class="abs" style="left:72px;top:354px;font:600 40px/1.2 var(--font-sans);white-space:nowrap">de pedidos de demissão em 2025,</p>
+  <img src="fotos/tx-d2a.png" class="abs" data-tx="d2a" alt="" style="left:62px;top:404px;width:650px;height:47px">
+  <p class="mk" data-mk="d2a" style="left:66px;top:404px;font-size:40px;letter-spacing:-.5px"><span>&nbsp;recorde da série do Novo Caged.&nbsp;</span></p>
+  <div class="fio" style="left:72px;right:72px;top:500px"></div>
+  <p class="txt" style="left:72px;width:900px;top:530px">O Ministério do Trabalho perguntou o motivo a <b>53.692 pessoas</b> que pediram demissão.</p>
+
+  <p class="rot-barra" style="left:316px;top:684px">Outro emprego em vista</p>
+  <img src="fotos/tx-barra-365.png" class="abs" alt="" style="left:300px;top:726px;width:708px;height:66px">
+  <p class="pct" style="left:72px;top:731px">36,5%</p>
+  <p class="rot-barra" style="left:316px;top:824px">Salário baixo</p>
+  <img src="fotos/tx-barra-325.png" class="abs" alt="" style="left:300px;top:866px;width:630px;height:66px">
+  <p class="pct" style="left:72px;top:871px">32,5%</p>
+  <p class="rot-barra" style="left:316px;top:964px">Trabalho não reconhecido</p>
+  <img src="fotos/tx-barra-247.png" class="abs" alt="" style="left:300px;top:1006px;width:479px;height:66px">
+  <p class="pct" style="left:72px;top:1011px">24,7%</p>
+  <div class="abs" style="left:298px;top:676px;width:2px;height:410px;background:rgba(31,58,54,.35)"></div>
+
+  <p class="fonte" style="left:72px;right:72px;top:1146px">Fontes: Novo Caged, em nota técnica da FIEMG (abril de 2026); sondagem do MTE (agosto de 2024), respondida de forma voluntária pela Carteira de Trabalho Digital. Os percentuais somam mais de 100%.</p>
+</section>
+
+<!-- 3 · a saúde: 23% em Tiffany, na mesma escala das barras do slide 2 -->
+<section class="slide" id="s03">
+  <img src="../estilo-de-vida/fotos/fundo-papel.jpg" class="abs" alt="" style="left:0;top:0;width:1080px;height:1350px">
+  <div class="topo">@fairhealth.br</div>
+  <p class="rotulo" style="left:72px;top:140px">Perguntadas sobre outros motivos</p>
+  <p class="tit" style="left:58px;top:178px;font-size:270px;letter-spacing:-12px;line-height:.9;color:var(--verde-profundo)">23%</p>
+  <p class="abs" style="left:72px;top:440px;width:930px;font:600 42px/1.25 var(--font-sans)">citaram também o <b style="font-weight:800;color:var(--verde-profundo)">adoecimento mental provocado pelo estresse do trabalho.</b></p>
+
+  <p class="rot-barra" style="left:316px;top:634px">Todas as respostas</p>
+  <img src="fotos/tx-barra-230.png" class="abs" alt="" style="left:300px;top:676px;width:446px;height:66px">
+  <p class="pct" style="left:72px;top:681px">23%</p>
+  <p class="rot-barra" style="left:316px;top:774px">Entre as mulheres</p>
+  <img src="fotos/tx-barra-290.png" class="abs" alt="" style="left:300px;top:816px;width:563px;height:66px">
+  <p class="pct" style="left:72px;top:821px">29%</p>
+  <div class="abs" style="left:298px;top:626px;width:2px;height:280px;background:rgba(31,58,54,.35)"></div>
+
+  <div class="fio" style="left:72px;right:72px;top:960px"></div>
+  <p class="txt" style="left:72px;width:900px;top:990px;font-size:34px">Salário e proposta de fora não se resolvem com cuidado de saúde.</p>
+  <img src="fotos/tx-d3a.png" class="abs" data-tx="d3a" alt="" style="left:62px;top:1087px;width:728px;height:55px">
+  <p class="mk" data-mk="d3a" style="left:66px;top:1088px;font-size:46px;letter-spacing:-1px"><span>&nbsp;O estresse e o adoecimento, sim.&nbsp;</span></p>
+  <p class="fonte" style="left:72px;right:72px;top:1220px">Fonte: a mesma sondagem do MTE, na pergunta sobre motivos adicionais.</p>
+</section>
+
+<!-- 4 · o que entregamos: quem atende, em lista tipográfica -->
+<section class="slide" id="s04">
+  <img src="../estilo-de-vida/fotos/fundo-papel.jpg" class="abs" alt="" style="left:0;top:0;width:1080px;height:1350px">
+  <div class="topo">@fairhealth.br</div>
+  <p class="rotulo" style="left:72px;top:140px">O que a fairhealth entrega</p>
+  <h2 class="tit" style="left:68px;top:186px;font-size:96px;letter-spacing:-4px">Escritório</h2>
+  <img src="fotos/tx-d4a.png" class="abs" data-tx="d4a" alt="" style="left:58px;top:280px;width:545px;height:118px">
+  <p class="mk" data-mk="d4a" style="left:62px;top:286px;font-size:96px;letter-spacing:-4px"><span>&nbsp;do Cuidado&nbsp;</span></p>
+  <p class="txt" style="left:72px;width:900px;top:440px;font-size:40px;line-height:1.3">Atendimento médico e psicológico <b>dentro da empresa.</b></p>
+
+  <p class="item" style="left:72px;top:620px;font-size:58px">Médico</p>
+  <p class="item" style="left:72px;top:712px;font-size:58px">Psicólogo</p>
+  <p class="item" style="left:72px;top:804px;font-size:58px">Assistente social</p>
+  <p class="item" style="left:72px;top:896px;font-size:58px">Felicitologista</p>
+  <div class="abs" style="left:690px;top:612px;width:52px;height:350px"><svg width="52" height="350" viewBox="0 0 52 350"><path d="M6 6 C 32 6, 24 166, 46 175 C 24 184, 32 344, 6 344" fill="none" stroke="#2F6B64" stroke-width="4" stroke-linecap="round"/></svg></div>
+  <p class="abs" style="left:766px;top:747px;width:260px;font:600 34px/1.25 var(--font-sans);color:var(--verde-profundo)">em plantões<br>alternados</p>
+
+  <div class="fio" style="left:72px;right:72px;top:1060px"></div>
+  <p class="txt" style="left:72px;width:900px;top:1096px;font-size:36px">Presença <b>semanal ou quinzenal</b>, conforme o porte da empresa.</p>
+</section>
+
+<!-- 5 · perto: o atrito riscado e a prova de adesão (49 de 51) -->
+<section class="slide" id="s05">
+  <img src="../estilo-de-vida/fotos/fundo-papel.jpg" class="abs" alt="" style="left:0;top:0;width:1080px;height:1350px">
+  <div class="topo">@fairhealth.br</div>
+  <p class="rotulo" style="left:72px;top:140px">Dentro da empresa</p>
+  <h2 class="tit" style="left:68px;top:186px;font-size:76px;letter-spacing:-3px">O cuidado onde</h2>
+  <img src="fotos/tx-d5a.png" class="abs" data-tx="d5a" alt="" style="left:58px;top:264px;width:662px;height:93px">
+  <p class="mk" data-mk="d5a" style="left:62px;top:268px;font-size:76px;letter-spacing:-3px"><span>&nbsp;a pessoa trabalha.&nbsp;</span></p>
+
+  <p class="sem" style="left:72px;top:450px">Sem</p>
+  <p class="risco" style="left:210px;top:450px">marcar horário fora<svg class="traco" viewBox="0 0 100 16" preserveAspectRatio="none"><path d="M1 10 C 25 4, 65 12, 99 6" fill="none" stroke="#2F6B64" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></p>
+  <p class="sem" style="left:72px;top:530px">Sem</p>
+  <p class="risco" style="left:210px;top:530px">se deslocar<svg class="traco" viewBox="0 0 100 16" preserveAspectRatio="none"><path d="M1 8 C 30 12, 65 4, 99 9" fill="none" stroke="#2F6B64" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></p>
+  <p class="sem" style="left:72px;top:610px">Sem</p>
+  <p class="risco" style="left:210px;top:610px">perder horas de trabalho<svg class="traco" viewBox="0 0 100 16" preserveAspectRatio="none"><path d="M1 9 C 28 4, 66 13, 99 6" fill="none" stroke="#2F6B64" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></p>
+
+  <div class="fio" style="left:72px;right:72px;top:740px"></div>
+  <p class="tit" style="left:62px;top:790px;font-size:176px;letter-spacing:-8px;line-height:1;color:var(--verde-profundo)">49 <span style="font-size:80px;letter-spacing:-2px">de</span> 51</p>
+  <div id="pontos" class="abs" style="left:680px;top:836px;width:328px;height:100px"></div>
+  <p class="txt" style="left:72px;width:920px;top:1010px">Numa indústria química atendida, <b>49 de 51 pessoas voltaram</b> para dois ou mais atendimentos (96,1%).</p>
+  <p class="fonte" style="left:72px;right:72px;top:1140px">Fonte: relatório do Escritório do Cuidado, janeiro a novembro de 2026.</p>
+</section>
+
+<!-- 6 · cada pessoa: a pergunta, o plano e o acompanhamento (fundo com brilho Tiffany para intercalar) -->
+<section class="slide" id="s06">
+  <img src="../estilo-de-vida/fotos/fundo-3.jpg" class="abs" alt="" style="left:0;top:0;width:1080px;height:1350px">
+  <div class="topo">@fairhealth.br</div>
+  <p class="rotulo" style="left:72px;top:140px">Cada pessoa</p>
+  <h2 class="tit" style="left:68px;top:186px;font-size:76px;letter-spacing:-3px">Um plano para</h2>
+  <img src="fotos/tx-d6a.png" class="abs" data-tx="d6a" alt="" style="left:58px;top:264px;width:490px;height:93px">
+  <p class="mk" data-mk="d6a" style="left:62px;top:268px;font-size:76px;letter-spacing:-3px"><span>&nbsp;cada pessoa.&nbsp;</span></p>
+
+  <p class="txt" style="left:72px;top:430px;font-size:32px">A primeira pergunta é:</p>
+  <p class="abs" style="left:72px;top:484px;width:930px;font:800 66px/1.12 var(--font-sans);letter-spacing:-1.5px;color:var(--verde-profundo)">“O que é importante<br>para você hoje?”</p>
+  <p class="txt" style="left:72px;width:920px;top:690px;font-size:33px">A equipe escuta, acolhe e monta com a pessoa o <b>Plano Individual do Cuidado</b>, pela Medicina do Estilo de Vida.</p>
+  <p class="txt" style="left:72px;width:920px;top:870px;font-size:33px">A <b>bioimpedância</b> e o <b>smartwatch</b> acompanham a evolução ao longo dos <b>4 meses</b> do programa, com encaminhamento quando é preciso.</p>
+  <div class="fio" style="left:72px;right:72px;top:1070px"></div>
+  <p class="txt" style="left:72px;width:920px;top:1100px;font-size:30px;opacity:.85">O Escritório complementa o plano de saúde e a medicina do trabalho da empresa.</p>
+</section>
+
+<!-- 7 · chamada -->
+<section class="slide" id="s07">
+  <img src="../estilo-de-vida/fotos/fundo-1.jpg" class="abs" alt="" style="left:0;top:0;width:1080px;height:1350px">
+  <div class="topo">@fairhealth.br</div>
+  <h2 class="tit" style="left:66px;top:400px;font-size:120px;letter-spacing:-5px;color:var(--verde-profundo)">Comente</h2>
+  <img src="fotos/tx-d7a.png" class="abs" data-tx="d7a" alt="" style="left:56px;top:518px;width:598px;height:149px">
+  <p class="mk" data-mk="d7a" style="left:60px;top:526px;font-size:120px;letter-spacing:-5px"><span>&nbsp;CUIDADO&nbsp;</span></p>
+  <p class="txt" style="left:72px;width:860px;top:720px;font-size:44px;line-height:1.3">e enviamos como funciona o <b>Escritório do Cuidado.</b></p>
+  <div class="selo" style="left:72px;top:1210px"><img src="../../marca/design-system/assets/Logos/logo-circulo.png" alt=""><span>@fairhealth.br</span></div>
+</section>
+
+<script>
+// 51 pontos: 49 em Tiffany (voltaram), 2 em cinza
+const box = document.getElementById('pontos');
+for (let i = 0; i < 51; i++) {
+  const d = document.createElement('div');
+  d.className = 'ponto';
+  const col = i % 13, lin = Math.floor(i / 13);
+  d.style.left = (col * 25.5) + 'px';
+  d.style.top = (lin * 25.5) + 'px';
+  d.style.width = d.style.height = '20px';
+  d.style.background = i < 49 ? '#9FC5BD' : '#C8C9C2';
+  box.appendChild(d);
+}
+</script>
+</body></html>

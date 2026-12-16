@@ -51,3 +51,21 @@ Substitui o D09 ("O que o RH recebe do Escritório do Cuidado?"), descartado em 
 
 - Resposta automática da palavra CUIDADO funcionando até 21/12.
 - Fotos de atendimento dentro da empresa para os slides 4 a 6.
+
+## Design v1 (16/12): em aprovação
+
+Capa B aprovada pela Nina em 16/12. Slides 2 a 7 no padrão do carrossel de 11/11 (`slides.html`, `png/`, `previa.png`), só
+com Onest (sem Instrument Serif nas anotações):
+
+| Slide | Como é |
+| --- | --- |
+| 1 | Capa B: título com "demissão?" no marca-texto, 4 silhuetas (3 cinza, 1 Tiffany), "Quase 1 em cada 4..." |
+| 2 | Papel. "9,2 milhões" grande, "recorde da série do Novo Caged." no marca-texto, os 53.692 e as três barras em cinza (não são de saúde), percentual à esquerda. |
+| 3 | Papel. "23%" grande, barras em Tiffany na mesma escala do slide 2 (23% e 29% entre as mulheres), "O estresse e o adoecimento, sim." no marca-texto. |
+| 4 | Papel. "Escritório do Cuidado", lista tipográfica de quem atende com a chave "em plantões alternados", presença semanal ou quinzenal. |
+| 5 | Papel. "O cuidado onde a pessoa trabalha.", "sem" + marcar horário fora, se deslocar e perder horas de trabalho riscados, "49 de 51" com 51 pontos (2 em cinza). |
+| 6 | Brilho Tiffany embaixo (fundo-3). A pergunta em destaque, o Plano Individual do Cuidado, bioimpedância, smartwatch e 4 meses; o Escritório complementa o plano de saúde e a medicina do trabalho. |
+| 7 | Brilho Tiffany (fundo-1). "Comente CUIDADO" e o selo com o logo. |
+
+Barras: `barras.py` (escala única, 19,4 px por ponto percentual). Marca-textos: `gerar.py`. Sem fotos: os slides 4 a 6
+ficaram tipográficos, como os de 11/11; se a Nina quiser fotos de atendimento, ainda falta a licença.
