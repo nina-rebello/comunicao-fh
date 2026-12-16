@@ -342,32 +342,42 @@ Obrigado a cada RH, líder e profissional de saúde que cuidou de pessoas em 202
 
  dict(id='D13', data=D(28), semana=5, bloco='11 · Virada do ano', eixo='Mercado + Produto', fmt=CARR,
   titulo='5 perguntas para o RH levar ao planejamento de 2027',
-  sub='Adesão, dados, prevenção, NR-01 e medição: o que perguntar antes de fechar o programa de saúde',
-  inspiracao='Post "Corporate wellness = corporate success" (declaração curta e centralizada) no fechamento, e os números oficiais em destaque, sem a igualdade do post.',
+  sub='Adesão, perto, rotina, prevenção e NR-01: o que perguntar antes de fechar o programa de saúde',
+  inspiracao='Post "Corporate wellness = corporate success" (declaração curta e centralizada) no fechamento. Padrão visual do carrossel de 21/12 (D15), que segue o de 11/11.',
   cta='Comente CUIDADO (como funciona o Escritório do Cuidado)',
-  fonte='Números oficiais (referencias.md): menos 28% de absenteísmo (Harvard Business Review, 2022) e menos 22% de custos com saúde (SHRM, 2023). NR-01: gov.br/MTE (mesma conferência do 18/11). Programa de 4 meses (Nina, 13/11).',
-  validar='Redação sobre a NR-01 e o PGR conferida no texto do MTE. Revisão do Dr. Ronald.',
+  fonte='Afastamentos: Ministério da Previdência Social, nota na Agência Gov (jan/2026), 546.254 benefícios por incapacidade temporária concedidos pelo INSS por transtornos mentais e comportamentais em 2025 (conferido no post de 18/11; conta benefícios, não pessoas). NR-01: itens 1.5.3.1.4 e 1.5.3.2, Portaria MTE nº 1.419/2024, em vigor desde 26/05/2026 (Portaria MTE nº 765/2025), conferido no PDF oficial em 04/11. Programa de 4 meses (Nina, 13/11).',
+  validar='Texto v2 (16/12): saíram "Dados" (indicadores anonimizados, regra de 15/12 do relatório para o RH), "Medição" (é o "o que o RH recebe" por outra porta) e os números -28% de absenteísmo (HBR, 2022) e -22% de custos (SHRM, 2023), sem o estudo original e contestados por ensaios randomizados (Song e Baicker, JAMA, 2019). NR-01 como "apoio na prevenção de riscos psicossociais", sem prometer conformidade (voice.md). Revisão do Dr. Ronald.',
+  status='Texto v2 em aprovação (16/12). Depois: capa e design no padrão do D15.',
   roteiro=[
-   ('Slide 1 · capa', '5 perguntas para o RH levar ao planejamento de 2027.\nAntes de fechar o programa de saúde.', '', '', ''),
-   ('Slide 2 · Adesão', 'Adesão\nQuantas pessoas usam o programa de saúde hoje? Programa que ninguém usa não chega a quem precisa.', '', '', ''),
-   ('Slide 3 · Dados', 'Dados\nO que a empresa sabe sobre a saúde do grupo, sem expor ninguém? Indicadores anonimizados dizem onde agir.', '', '', ''),
-   ('Slide 4 · Prevenção', 'Prevenção\nQuem cuida antes do afastamento? Cuidado perto do trabalho, com médico, psicólogo e assistente social, tira a barreira do tempo e do acesso.', '', '', ''),
-   ('Slide 5 · NR-01', 'NR-01\nOs riscos psicossociais estão no radar da gestão? A norma pede que sejam gerenciados.', '', '', 'Conferir a redação no texto do MTE.'),
-   ('Slide 6 · Medição + convite', 'Medição\nComo saber, no fim, se mudou alguma coisa? No programa de 4 meses, a mensuração acontece no 4º mês.\nOs estudos mostram o que vem quando a empresa cuida antes: menos 28% de absenteísmo (HBR, 2022) e menos 22% de custos com saúde (SHRM, 2023).\nQuer ver como funciona na sua empresa? Comente CUIDADO.', '', '', 'Chamada única. Fonte completa no rodapé.'),
-   (VIS, 'Fundo creme/papel, um bloco de texto por slide, a palavra-chave de cada pergunta em Raleway 800 verde-azulado escuro. Slide 6 em Tiffany claro, com os dois números grandes, e a frase de fechamento centralizada e curta, como no post de referência. Sem numeração dos slides e sem slide-resumo.', '', '', ''),
+   ('Slide 1 · capa', '5 perguntas para o RH levar ao planejamento de 2027\nAntes de fechar o programa de saúde da empresa.', '', '', ''),
+   ('Slide 2 · Adesão', 'Quantas pessoas usam o programa de saúde hoje?\nPrograma que ninguém usa não chega a quem precisa.\nNo Escritório do Cuidado: atendimento onde a pessoa trabalha · acompanhamento contínuo', '', '', ''),
+   ('Slide 3 · Perto', 'O colaborador precisa sair da empresa para ser atendido?\nMarcar horário fora, se deslocar e perder horas de trabalho afastam o cuidado de quem mais precisa.\nNo Escritório do Cuidado: dentro da empresa · presença semanal ou quinzenal', '', '', ''),
+   ('Slide 4 · Rotina', 'O programa cuida só da doença ou também da rotina?\nSono, estresse, alimentação e movimento pesam na saúde e no trabalho.\nNo Escritório do Cuidado: Medicina do Estilo de Vida · 7 pilares · bioimpedância · smartwatch', '', '', ''),
+   ('Slide 5 · Prevenção', 'Quem cuida antes do afastamento?\n546.254 benefícios por incapacidade temporária por transtornos mentais e comportamentais em 2025.\nFonte: Ministério da Previdência Social (janeiro de 2026).\nNo Escritório do Cuidado: médico · psicólogo · assistente social · felicitologista', '', '', ''),
+   ('Slide 6 · NR-01', 'Os riscos psicossociais estão no plano da gestão?\nDesde maio de 2026, a NR-01 pede que a empresa identifique e gerencie esses riscos, junto com os outros riscos ocupacionais.\nFonte: NR-01, Portaria MTE nº 1.419/2024.\nNo Escritório do Cuidado: apoio na prevenção de riscos psicossociais', '', '', 'Sem prometer conformidade.'),
+   ('Slide 7 · chamada', 'Comente CUIDADO e enviamos como funciona o Escritório do Cuidado.', '', '', 'Chamada única, com o logo.'),
+   (VIS, 'Padrão do D15 (21/12), que segue o carrossel de 11/11: Onest, creme e papel com granulado, rótulo em caixa alta com a palavra da pergunta (ADESÃO, PERTO...), a pergunta grande com o marca-texto Tiffany texturizado e, embaixo, as etiquetas "No Escritório do Cuidado" como no D07. Sem numeração dos slides.', '', '', ''),
   ],
-  legenda='''5 perguntas para o RH levar ao planejamento de 2027, antes de fechar o programa de saúde.
+  legenda='''5 perguntas para o RH levar ao planejamento de 2027, antes de fechar o programa de saúde da empresa.
 
-Adesão: quantas pessoas usam o programa de saúde hoje? Dados: o que a empresa sabe sobre a saúde do grupo, sem expor ninguém? Prevenção: quem cuida antes do afastamento? NR-01: os riscos psicossociais estão no radar da gestão? Medição: como saber, no fim, se algo mudou?
+Adesão: quantas pessoas usam o programa de saúde hoje? Programa que ninguém usa não chega a quem precisa.
 
-Os estudos mostram o que vem quando a empresa cuida antes: menos 28% de absenteísmo (Harvard Business Review, 2022) e menos 22% de custos com saúde (SHRM, 2023).
+Perto: o colaborador precisa sair da empresa para ser atendido? Marcar horário fora, se deslocar e perder horas de trabalho afastam o cuidado de quem mais precisa.
 
-No programa de quatro meses do Escritório do Cuidado, o diagnóstico vem no primeiro mês e a mensuração dos indicadores, no quarto.
+Rotina: o programa cuida só da doença ou também do sono, do estresse, da alimentação e do movimento?
 
-Quer ver como funciona na sua empresa? Comente CUIDADO.
+Prevenção: quem cuida antes do afastamento? Em 2025, o INSS concedeu 546.254 benefícios por incapacidade temporária por transtornos mentais e comportamentais.
 
-#fairhealth #saudecorporativa #gestaodepessoas #planejamento2027 #medicinadoestilodevida''',
-  palavras='planejamento de 2027,programa de saúde,absenteísmo'),
+NR-01: os riscos psicossociais estão no plano da gestão? Desde maio de 2026, a norma pede que a empresa identifique e gerencie esses riscos, junto com os outros riscos ocupacionais.
+
+No Escritório do Cuidado, médico, psicólogo, assistente social e felicitologista atendem dentro da empresa. Cada pessoa tem um plano pela Medicina do Estilo de Vida, com bioimpedância e smartwatch ao longo dos 4 meses do programa.
+
+Comente CUIDADO e enviamos como funciona o Escritório do Cuidado.
+
+Fontes: Ministério da Previdência Social (janeiro de 2026); NR-01, Portaria MTE nº 1.419/2024.
+
+#fairhealth #saudecorporativa #gestaodepessoas #nr01 #planejamento2027''',
+  palavras='planejamento de 2027,programa de saúde,NR-01'),
 ]
 POSTS.sort(key=lambda p: p['data'])
 
