@@ -71,9 +71,9 @@ Textos, roteiro e pendências: `marketing/ferramentas/conteudo_posts_linkedin_de
 | qua 25/11 | O primeiro resultado é adesão: o relatório do Escritório do Cuidado (indústria química atendida) | Imagem + texto |
 | qua 02/12 | Seminário Mirix: a felicidade no trabalho pode ser medida | Texto (matéria no primeiro comentário) |
 | qua 09/12 | Como o cuidado entra na rotina sem atrapalhar o trabalho | Texto |
-| **seg 14/12** | Como o cuidado entra na rotina (carrossel do Instagram de 11/12) | Documento PDF |
+| **seg 14/12** | Como o cuidado entra na rotina (carrossel do Instagram de 11/12). Não foi ao ar no dia; versão de 16/12 sem a frase do RH em `posts/cuidado-na-rotina/` | Documento PDF |
 | **seg 21/12** | O cansaço constante não é fraqueza (carrossel do Instagram de 14/12) | Documento PDF |
-| **seg 28/12** | O que o RH recebe do Escritório do Cuidado (carrossel do Instagram de 21/12) | Documento PDF |
+| **seg 28/12** | A definir: "O que o RH recebe" saiu em 15/12 (não entregamos relatório para o RH). O Instagram de 21/12 agora é "Por que as pessoas pedem demissão?" | Documento PDF |
 
 Histórico (quintas): 1 (29/10) Apresentando a fairhealth; 2 (12/11) O colaborador no centro; 3 (12/11) O cuidado não cabe
 na agenda; 4 (19/11) Prevenção também é investimento. Em janeiro entram os textos guardados e novos temas, sempre a partir

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Cuidado na rotina · carrossel</title>
+<!-- v2 (10/12): 6 slides, mais texto e menos elemento gráfico, capa com foto de fundo inteira.
+     Texto aprovado do LinkedIn de 09/12, condensado. Design system da fairhealth (Onest; Sniglet só no nome
+     da marca). As molduras .foto são os espaços das imagens que a Nina vai escolher; a descrição dentro
+     delas diz o que vai em cada uma. -->
+<link rel="stylesheet" href="../../../instagram/marca/design-system/tokens.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#cfcfcf;font-family:var(--font-sans);color:var(--verde-tinta)}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;margin:0 auto 40px;background:var(--creme)}
+.slide.off{background:var(--off-white)}
+.slide.verde{background:var(--verde-profundo);color:var(--branco)}
+.slide.tif{background:var(--tiffany)}
+.tif .txt{color:var(--verde-tinta)}
+.tif .rot{color:var(--verde-tinta)}
+.tif .lista,.tif .lista li{border-color:rgba(31,58,54,.32)}
+.mk{background:var(--tiffany);color:var(--verde-tinta);padding:0 12px;margin:0 -12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.abs{position:absolute}
+
+/* linha de cima: marca e perfil */
+.topo{position:absolute;left:96px;right:96px;top:64px;display:flex;justify-content:space-between;align-items:baseline;color:rgba(31,58,54,.72)}
+.topo .m{font:400 30px/1 var(--font-brand)}
+.topo .p{font:500 22px/1 var(--font-sans);letter-spacing:.01em}
+.claro .topo,.verde .topo{color:rgba(255,255,255,.82)}
+
+/* tipografia */
+.tit{font:800 84px/1.0 var(--font-sans);letter-spacing:-.035em}
+.txt{font:400 36px/1.42 var(--font-sans);color:#34504b}
+.txt b{font-weight:700;color:var(--verde-tinta)}
+.ac,.txt b.ac{color:var(--verde-profundo)}
+.verde .ac,.claro .ac{color:var(--tiffany)}
+.peq{font:500 22px/1.4 var(--font-sans);color:#5d6f6b}
+.rot{font:800 20px/1 var(--font-sans);letter-spacing:.12em;text-transform:uppercase;color:var(--verde-profundo)}
+
+/* espaço de imagem (a Nina escolhe a foto) */
+.foto{position:absolute;background:#DCE0DD;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px}
+.foto .f1{font:800 20px/1.2 var(--font-sans);letter-spacing:.12em;color:#55706a}
+.foto .f2{font:500 24px/1.4 var(--font-sans);color:#6b7b77;margin-top:12px;max-width:560px}
+
+/* lista com fios */
+.lista{list-style:none;border-bottom:1.5px solid rgba(31,58,54,.22)}
+.lista li{border-top:1.5px solid rgba(31,58,54,.22);height:100px;display:flex;align-items:center;font:700 40px/1 var(--font-sans);letter-spacing:-.02em}
+</style>
+</head>
+<body>
+
+<!-- 1 · CAPA: foto de fundo inteira -->
+<section class="slide" id="s05">
+  <div class="topo"><span class="m">fairhealth</span><span class="p">@fairhealth.br</span></div>
+  <h2 class="tit abs" style="left:96px;top:176px;width:888px">Um programa<br>de <span class="ac">4 meses.</span></h2>
+  <div class="abs" style="left:96px;top:430px;width:888px">
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);font:600 24px/1 var(--font-sans);color:var(--verde-profundo)">
+      <span>1º mês</span><span>2º mês</span><span>3º mês</span><span>4º mês</span>
+    </div>
+    <div style="position:relative;height:300px;margin-top:22px;border-top:1.5px solid rgba(31,58,54,.25)">
+      <div style="position:absolute;left:222px;top:0;bottom:0;border-left:1.5px dashed rgba(31,58,54,.14)"></div>
+      <div style="position:absolute;left:444px;top:0;bottom:0;border-left:1.5px dashed rgba(31,58,54,.14)"></div>
+      <div style="position:absolute;left:666px;top:0;bottom:0;border-left:1.5px dashed rgba(31,58,54,.14)"></div>
+      <div style="position:absolute;left:0;top:32px;width:210px;height:72px;border-radius:999px;background:var(--verde-profundo);color:var(--branco);font:700 24px/72px var(--font-sans);padding-left:28px">Diagnóstico</div>
+      <div style="position:absolute;left:0;top:120px;width:888px;height:72px;border-radius:999px;background:var(--tiffany);color:var(--verde-tinta);font:700 26px/72px var(--font-sans);padding-left:28px">Escritório do Cuidado</div>
+      <div style="position:absolute;left:678px;top:208px;width:210px;height:72px;border-radius:999px;background:var(--verde-profundo);color:var(--branco);font:700 24px/72px var(--font-sans);padding-left:28px">Mensuração</div>
+    </div>
+  </div>
+  <p class="txt abs" style="left:96px;top:880px;width:820px;color:#34504b">O diagnóstico vem no 1º mês<br>e a mensuração, no 4º.</p>
+  <p class="abs" style="left:96px;top:1030px;width:888px;font:800 52px/1.3 var(--font-sans);letter-spacing:-.03em;color:var(--verde-tinta)"><span class="mk">O cuidado de cada pessoa</span><br><span class="mk">segue o programa inteiro.</span></p>
+</section>
+
+</body>
+</html>

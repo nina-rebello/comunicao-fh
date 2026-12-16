@@ -112,7 +112,7 @@ Na sua empresa, qual indicador mostra hoje se o programa de saúde está sendo u
  dict(id='L11', data=D(12, 14), semana=3, bloco='Compreensão', fmt=DOC, eixo='Produto',
   titulo='Como o cuidado entra na rotina sem atrapalhar o trabalho',
   sub='O carrossel do Instagram de 11/12 como documento em PDF, com a legenda adaptada para o LinkedIn',
-  origem='Adaptação do carrossel "Cuidado na rotina" (Instagram, 11/12). Documento PDF: os mesmos 6 slides 4:5 (instagram/posts/cuidado-na-rotina/), título do documento "Como o cuidado entra na rotina sem atrapalhar o trabalho".',
+  origem='Adaptação do carrossel "Cuidado na rotina" (Instagram, 11/12). Documento PDF: os mesmos 6 slides 4:5 (instagram/posts/cuidado-na-rotina/), título do documento "Como o cuidado entra na rotina sem atrapalhar o trabalho". 16/12: o slide 5 do PDF é a versão do LinkedIn (linkedin/posts/cuidado-na-rotina/s05.png), sem a frase do RH (regra de 15/12).',
   validar='Aprovação do carrossel do Instagram (Nina). Gerar o PDF com instagram/ferramentas/pdf.mjs. O texto de 09/12 (L07) já falou do tema: a legenda de 14/12 é nova e curta, e o documento traz o visual. Dados de cliente liberados pelos sócios.',
   roteiro=[
    (ORIG, 'Adaptação do carrossel "Cuidado na rotina" (Instagram, 11/12). Documento PDF: os mesmos 6 slides 4:5 (instagram/posts/cuidado-na-rotina/), título do documento "Como o cuidado entra na rotina sem atrapalhar o trabalho".', '', '', 'LinkedIn não tem post novo: é o principal post do Instagram, adaptado.'),
@@ -124,11 +124,11 @@ Na sua empresa, qual indicador mostra hoje se o programa de saúde está sendo u
   ],
   legenda='''O cuidado que dura é o que entra na rotina da empresa sem atrapalhar o trabalho.
 
-No Escritório do Cuidado, tudo acontece no atendimento: dentro da empresa ou a distância, com presença semanal ou quinzenal. Médico, psicólogo, assistente social e felicitologista atendem em plantões alternados.
+No Escritório do Cuidado, tudo acontece no atendimento. Ele pode ser dentro da empresa ou a distância, com presença semanal ou quinzenal, e médico, psicólogo, assistente social e felicitologista atendem em plantões alternados.
 
 Ele começa pela escuta e pela pergunta que guia tudo: o que importa para você? Dali sai um plano individual, feito com a pessoa, com base nos 7 pilares da Medicina do Estilo de Vida. A cada retorno o acompanhamento continua, com a bioimpedância no atendimento e o smartwatch mostrando as semanas entre um atendimento e outro.
 
-No programa de 4 meses, o diagnóstico do grupo vem no 1º mês e a mensuração dos indicadores, no 4º. O RH acompanha o grupo em indicadores anonimizados, e nenhum dado individual sai do atendimento.
+O programa tem 4 meses. O diagnóstico vem no 1º mês e a mensuração, no 4º, e do começo ao fim o Escritório do Cuidado segue atendendo cada pessoa com o seu plano.
 
 Numa indústria química atendida, 96,1% das pessoas atendidas voltaram para dois ou mais atendimentos (49 de 51, relatório do Escritório do Cuidado, 01/01 a 23/11/2026).
 
@@ -165,7 +165,7 @@ Na sua empresa, o gestor sabe o que fazer ao perceber esses sinais?
   titulo='O que o RH recebe do Escritório do Cuidado',
   sub='O carrossel do Instagram de 21/12 como documento em PDF, com a pergunta sobre os indicadores do grupo',
   origem='Adaptação do carrossel "O que o RH recebe do Escritório do Cuidado?" (Instagram, 21/12), o post da semana de maior interesse para RH e CFO. Documento PDF com os mesmos slides.',
-  validar='Depende de o carrossel de 21/12 estar pronto e aprovado (hoje só tem o texto rascunho). O que o relatório do RH mostra de fato (fairdata): não mostrar indicador que ainda não existe. Última semana do ano: alcance menor.',
+  validar='15/12: o carrossel de 21/12 (D09) foi descartado ("não entregamos isso", Nina). O post de 28/12 fica a definir com a Nina; o do Instagram de 21/12 agora é "Por que as pessoas pedem demissão?" (D15). Antes: depende de o carrossel de 21/12 estar pronto e aprovado (hoje só tem o texto rascunho). O que o relatório do RH mostra de fato (fairdata): não mostrar indicador que ainda não existe. Última semana do ano: alcance menor.',
   roteiro=[
    (ORIG, 'Adaptação do carrossel "O que o RH recebe do Escritório do Cuidado?" (Instagram, 21/12), o post da semana de maior interesse para RH e CFO. Documento PDF com os mesmos slides.', '', '', 'LinkedIn não tem post novo: é o principal post do Instagram, adaptado.'),
    (PRIM, 'O RH recebe um relatório do Escritório do Cuidado. Nele não há o nome de ninguém.', '', '', ''),
