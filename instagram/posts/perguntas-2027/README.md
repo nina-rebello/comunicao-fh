@@ -11,8 +11,10 @@ em `legenda.txt`.
 - Da v1 de dezembro saíram "Dados" (indicadores anonimizados: regra de 15/12, não entregamos relatório para o RH),
   "Medição" (o "o que o RH recebe" por outra porta) e os números -28% de absenteísmo (HBR, 2022) e -22% de custos
   (SHRM, 2023), sem o estudo original.
-- **Capa em aprovação (16/12):** `capas.html`, `capas-previa.jpg`. A: "5 perguntas" grande, só texto, brilho Tiffany.
-  B: título menor e a lista de checagem com as 5 palavras em caixas em branco.
+- **Capa A aprovada em 16/12** ("5 perguntas" grande, só texto, brilho Tiffany). A B (lista de checagem) ficou em `capas.html`.
+- **Design v1 em aprovação (16/12):** `slides.html`, `png/`, `previa.png`. Um elemento desenhado por pergunta: balão (Escuta),
+  relógio (Tempo), os 7 pilares com os 4 do texto no marca-texto (Rotina, fundo com brilho Tiffany), o número grande
+  (Prevenção) e a citação da norma com "NR-01" grande em Tiffany (NR-01). Etiquetas "No Escritório do Cuidado" em pílula.
 - Legenda: caption.py só com o aviso falso de "sem chamada"; ig-human 52,8 (REVIEW pelo VOICE, como nos outros).
 
 ## Fontes
