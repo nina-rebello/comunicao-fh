@@ -61,7 +61,7 @@ com Onest (sem Instrument Serif nas anotações):
 | --- | --- |
 | 1 | Capa B: título com "demissão?" no marca-texto, 4 silhuetas (3 cinza, 1 Tiffany), "Quase 1 em cada 4..." |
 | 2 | Papel. "9,2 milhões" grande, "recorde da série do Novo Caged." no marca-texto, os 53.692 e as três barras em cinza (não são de saúde), percentual à esquerda. |
-| 3 | Papel. "23%" grande, barras em Tiffany na mesma escala do slide 2 (23% e 29% entre as mulheres), "O estresse e o adoecimento, sim." no marca-texto. |
+| 3 | Papel. "23%" grande, barras em Tiffany na mesma escala do slide 2 (23% e 29% entre as mulheres), "Do estresse e do adoecimento, a empresa pode cuidar." no marca-texto (16/12: sem a frase do salário, pedido da Nina). |
 | 4 | Papel. "Escritório do Cuidado", lista tipográfica de quem atende com a chave "em plantões alternados", presença semanal ou quinzenal. |
 | 5 | Papel. "O cuidado onde a pessoa trabalha.", "sem" + marcar horário fora, se deslocar e perder horas de trabalho riscados, "49 de 51" com 51 pontos (2 em cinza). |
 | 6 | Brilho Tiffany embaixo (fundo-3). A pergunta em destaque, o Plano Individual do Cuidado, bioimpedância, smartwatch e 4 meses; o Escritório complementa o plano de saúde e a medicina do trabalho. |
