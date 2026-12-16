@@ -52,7 +52,9 @@ Substitui o D09 ("O que o RH recebe do Escritório do Cuidado?"), descartado em 
 - Resposta automática da palavra CUIDADO funcionando até 21/12.
 - Fotos de atendimento dentro da empresa para os slides 4 a 6.
 
-## Design v1 (16/12): em aprovação
+## Design v1 (16/12): aprovado pela Nina em 16/12
+
+Para postar: `png/s01.png` a `s07.png`, nesta ordem, e `legenda.txt`. Falta a resposta automática da palavra CUIDADO funcionando até 21/12.
 
 Capa B aprovada pela Nina em 16/12. Slides 2 a 7 no padrão do carrossel de 11/11 (`slides.html`, `png/`, `previa.png`), só
 com Onest (sem Instrument Serif nas anotações):
