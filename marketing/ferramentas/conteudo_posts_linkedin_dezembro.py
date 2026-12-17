@@ -143,7 +143,7 @@ O que mais dificulta o cuidado com a saúde no dia a dia da sua empresa?
   roteiro=[
    (ORIG, 'Adaptação do carrossel "3 sinais de esgotamento no trabalho que a OMS descreve" (Instagram, 14/12), o post da semana mais ligado a RH e liderança. Documento PDF com os mesmos slides.', '', '', 'LinkedIn não tem post novo: é o principal post do Instagram, adaptado.'),
    (PRIM, 'O cansaço constante não é fraqueza. A OMS descreve 3 sinais de esgotamento ligados ao trabalho.', '', '', ''),
-   (DESE, 'A CID-11 trata o burnout como fenômeno ocupacional (estresse crônico no trabalho que não foi bem gerenciado), com três sinais: exaustão, distância mental do trabalho e eficácia profissional reduzida. Rotular não ajuda; perguntar o que está pesando ajuda. Sobrecarga, pouco controle e conflitos entram nos fatores de risco psicossocial da NR-01. O Escritório do Cuidado escuta e acompanha, ao lado do SST e do plano de saúde; o RH recebe só indicadores do grupo. CVV 188.', '', '', ''),
+   (DESE, 'A CID-11 trata o burnout como fenômeno ocupacional (estresse crônico no trabalho que não foi bem gerenciado), com três sinais: exaustão, distância mental do trabalho e eficácia profissional reduzida. Rotular não ajuda; perguntar o que está pesando ajuda. Sobrecarga, pouco controle e conflitos entram nos fatores de risco psicossocial da NR-01. O Escritório do Cuidado escuta e acompanha, ao lado do SST e do plano de saúde. CVV 188.', '', '', ''),
    (CHAM, 'Na sua empresa, o gestor sabe o que fazer ao perceber esses sinais?', '', '', 'Uma chamada só.'),
    (COM, 'Sem link neste post.', '', '', ''),
    (FONTE, 'OMS, CID-11 (burnout como fenômeno ocupacional); NR-01 (gov.br/MTE); CVV 188.', '', '', ''),
@@ -154,7 +154,7 @@ Na CID-11, a Organização Mundial da Saúde trata o burnout como um fenômeno o
 
 Para quem lidera, rotular alguém não ajuda. Perguntar o que está pesando ajuda. Sobrecarga, pouco controle sobre o próprio trabalho e conflitos estão entre os fatores de risco psicossocial que a NR-01 inclui no gerenciamento de riscos da empresa. A saúde mental no trabalho entra nessa conta.
 
-No Escritório do Cuidado, psicólogo, médico e assistente social escutam e acompanham cada pessoa, com bioimpedância e smartwatch no atendimento, ao lado do SST e do plano de saúde. O RH recebe só indicadores do grupo, anonimizados.
+No Escritório do Cuidado, psicólogo, médico e assistente social escutam e acompanham cada pessoa, com bioimpedância e smartwatch no atendimento, ao lado do SST e do plano de saúde.
 
 Se você ou alguém do seu time precisa de ajuda agora, o CVV atende 24 horas pelo 188.
 
