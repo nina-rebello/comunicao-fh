@@ -236,12 +236,12 @@ Mande este post para quem cuida das pessoas na sua empresa.
  dict(id='P02', data=D(23), semana=4, bloco='9 · Esgotamento', eixo='Notícias + Cultura', fmt=REEL,
   titulo='Podcast (corte 2): uma pessoa endividada não está bem',
   sub='Fernando Brancaccio no Seminário Internacional Mirix: bem-estar integral e a escuta do Escritório do Cuidado',
-  status='Prévia v01 em 17/12 (P02_mirix, 1min22). Tema trocado em 17/12 (Nina): o Butão é métrica, assunto da fairdata, e fica guardado para ela.', resp='Nina (cortes e edição com /editar)',
+  status='Prévia v02 em 17/12 (P02_mirix, 1min17; abertura em cartão encurtada para 2,9 s). Tema trocado em 17/12 (Nina): o Butão é métrica, assunto da fairdata, e fica guardado para ela.', resp='Nina (cortes e edição com /editar)',
   espec=ESP_REEL + ' Cortes do vídeo do seminário, recorte vertical no Fernando, nome na tela.',
   fio='Vem de: 18/12, o que influencia a felicidade dos colaboradores. Leva para: 24/12, as boas festas.',
   visual='Gancho em cartão creme (a imagem original do trecho é a vinheta da Mirix), depois recorte 9:16 no Fernando, nome sem caixa, legendas em Onest, fundo Tiffany com o logo no fim. Sem logos da Mirix na tela.',
   cta='Mande este reel para quem cuida de gente na sua empresa',
-  fonte='Vídeo do seminário (BH Ao Vivo, YouTube y72CI2hTDpg), trechos 17:35–17:43, 18:04–19:10 e 29:13–29:22.',
+  fonte='Vídeo do seminário (BH Ao Vivo, YouTube y72CI2hTDpg), trechos 17:35–17:38, 18:04–19:10 e 29:13–29:22.',
   validar='Mesmas autorizações do S01 (BH Ao Vivo, Mirix, Fernando). Nutricionista: o Fernando cita como encaminhamento; o site não lista nutricionista no time (cortar a frase se a Nina preferir).',
   arquivos='instagram/posts/podcast-p02/ (legenda); edição em _CLAUDE/P02_mirix (montagem/montar.sh).',
   legenda='''Uma pessoa endividada pode estar com a saúde em dia e, ainda assim, não estar bem. Mande este reel para quem cuida de gente na sua empresa.
@@ -254,7 +254,7 @@ Cada colaborador recebe a atenção que o problema dele pede, inclusive o que n�
 
 #fairhealth #bemestarintegral #saudefinanceira #saudecorporativa #gestaodepessoas''',
   roteiro=[
-   ('0 a 8 s', 'Uma pessoa endividada não está bem.', '17:35–17:43', 'Cartão creme com a frase, a segunda frase e a assinatura do Fernando; só a voz.', 'A imagem original é a vinheta da Mirix.'),
+   ('0 a 3 s', 'Uma pessoa endividada não está bem.', '17:35–17:38', 'Cartão creme com a frase e a assinatura do Fernando; só a voz.', 'A imagem original é a vinheta da Mirix.'),
    ('8 a 26 s', 'Padrão de vida: o endividamento está causando sofrimento?', '18:04–18:25', 'Fernando, nome na tela.', '"Uma das preocupações de uma medicina integral."'),
    ('26 a 70 s', 'Escritório do Cuidado: escutar, "eu quero te ver bem", encaminhar ao serviço social.', '18:25–19:10', 'Fernando, legendas.', '"Mas principalmente para cada indivíduo."'),
    ('70 a 79 s', 'Felicidade é fazer cada pessoa se sentir um pouquinho melhor.', '29:13–29:22', 'Fernando, legendas.', 'Fechamento da fala.'),
