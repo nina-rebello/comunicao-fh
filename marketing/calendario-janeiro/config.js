@@ -13,7 +13,7 @@ const POSTS = [
   [11, "carrossel", 2, "P", "Mercado", "NR-1: o que continua valendo", "NR-1: o que o STF suspendeu e o que continua valendo",
     "A obrigação de gerenciar os riscos psicossociais segue; a punição está em discussão. O cuidado do dia a dia ao lado do SESMT. Conferir a decisão do STF na semana", "Salve para a conversa com a liderança"],
   [13, "reel", 2, "I", "Notícias", "Podcast: o cuidado começa pela escuta", "O cuidado começa pela escuta",
-    "Podcast, corte 3: o Dr. Ronald e a passagem do Escritório do Paciente ao Escritório do Cuidado (P03, prévia v01)", "Mande para quem cuida de gente"],
+    "Podcast, corte 3: o Dr. Ronald e a passagem do Escritório do Paciente ao Escritório do Cuidado (P03, prévia v03)", "Mande para quem cuida de gente"],
   [15, "carrossel", 2, "P", "Produto", "O número do dia não conta a história toda", "O número do dia não conta a história toda",
     "A bioimpedância e o smartwatch ganham sentido no atendimento, com alguém que lê o dado com a pessoa (D05, reescrito sem relatório nem painel para o RH)", "Salve para levar ao seu time"],
   [18, "carrossel", 3, "P", "Mercado", "Engajado e estressado ao mesmo tempo", "Engajado e estressado ao mesmo tempo",
@@ -54,7 +54,7 @@ module.exports = {
   painel: { titulo: "Para janeiro", itens: [
     "Aprovar a programação; depois, conteúdo e capa de cada post na ordem de sempre",
     "Reel da Dra. Marília (06/01): confirmar se foi gravado; trocar a Raleway pela Onest",
-    "Reel do Dr. Ronald (13/01): aprovar a prévia v01",
+    "Reel do Dr. Ronald (13/01): aprovar a prévia v03",
     "Reel novo de 27/01: quem do time grava e quando",
     "NR-1 (11/01): conferir a decisão do STF na semana do post",
     "Carrossel do número do dia (15/01): reescrever o slide 7 e a legenda (sem relatório nem painel para o RH)",
