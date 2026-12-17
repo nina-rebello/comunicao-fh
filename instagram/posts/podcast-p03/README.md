@@ -34,12 +34,17 @@ Até 21:39,5 o original mostra a vinheta da Mirix: os primeiros 2,06 s do últim
   desse segundo extra está na camada de animações, porque o vídeo já mostra o Dr. Ronald. Legendas escondidas no
   cartão.
 
+## v03 (Nina, 17/12)
+
+- A frase do cartão aparece letra por letra, como digitada (49,95 a ~51,95 s); a pílula do "EU" entra inteira na
+  vez dela, com um pulso. Depois fica ~1 s parada para leitura.
+
 ## Legenda
 
 `legenda.txt` (ig-caption e ig-human 55,8; os avisos são os de sempre: chamada em português e voz B2B).
 
 ## Pendências
 
-- Aprovação da Nina (prévia v02).
+- Aprovação da Nina (prévia v03).
 - Autorizações: as mesmas do S01 (BH Ao Vivo, Mirix, Dr. Ronald).
 - Data de janeiro.
