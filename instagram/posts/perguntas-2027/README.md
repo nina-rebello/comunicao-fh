@@ -15,6 +15,11 @@ em `legenda.txt`.
 - **Design v1 em aprovação (16/12):** `slides.html`, `png/`, `previa.png`. Um elemento desenhado por pergunta: balão (Escuta),
   relógio (Tempo), os 7 pilares com os 4 do texto no marca-texto (Rotina, fundo com brilho Tiffany), o número grande
   (Prevenção) e a citação da norma com "NR-01" grande em Tiffany (NR-01). Etiquetas "No Escritório do Cuidado" em pílula.
+- **Design v2 dos slides 2 e 3 (17/12),** pedido da Nina ("quero algo mais sofisticado"): o balão e o relógio tinham cara
+  de ícone pronto. Escuta virou uma lista tipográfica entre filetes, com as quatro palavras cada vez mais claras (o que
+  não aparece no exame). Tempo virou um esquema do dia de trabalho, de ENTRADA a SAÍDA: fora da empresa, o atendimento
+  vem com a ida e a volta hachuradas; dentro da empresa, só o atendimento. É um esquema, sem horas: as larguras não
+  medem tempo real. Barras com textura: `python3 instagram/posts/perguntas-2027/barras.py`.
 - Legenda: caption.py só com o aviso falso de "sem chamada"; ig-human 52,8 (REVIEW pelo VOICE, como nos outros).
 
 ## Fontes

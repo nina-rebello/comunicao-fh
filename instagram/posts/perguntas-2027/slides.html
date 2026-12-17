@@ -24,6 +24,11 @@ body{background:#cfcfcf;font-family:var(--font-sans)}
 .tag{display:inline-block;background:var(--tiffany);color:var(--verde-tinta);font:700 26px/1 var(--font-sans);padding:15px 24px;border-radius:999px;margin:0 10px 14px 0;white-space:nowrap}
 .pilar{position:absolute;left:72px;font:800 34px/1 var(--font-sans);letter-spacing:-.3px;text-transform:uppercase;white-space:nowrap}
 .pilar.off{color:#8f9a96}
+.linha{position:absolute;left:72px;width:936px;height:2px;background:var(--verde-tinta);opacity:.16}
+.peso{position:absolute;left:68px;font:800 84px/1 var(--font-sans);letter-spacing:-3px;color:var(--verde-profundo);white-space:nowrap}
+.eixo{position:absolute;left:72px;font:800 20px/1 var(--font-sans);letter-spacing:3px;text-transform:uppercase;color:var(--verde-profundo)}
+.seg{position:absolute;width:120px;text-align:center;font:600 19px/1 var(--font-sans);color:var(--verde-tinta);opacity:.75}
+.ponta{position:absolute;font:700 17px/1 var(--font-sans);letter-spacing:2.5px;text-transform:uppercase;opacity:.55}
 .arraste{position:absolute;left:72px;top:1220px;font:700 24px/1 var(--font-sans);letter-spacing:3px;text-transform:uppercase;color:var(--verde-profundo)}
 .selo{position:absolute;width:420px;height:64px;font:700 30px/64px var(--font-sans);white-space:nowrap;color:var(--verde-tinta)}
 .selo img{position:absolute;left:0;top:0;width:64px;height:64px;border-radius:50%}
@@ -43,7 +48,7 @@ body{background:#cfcfcf;font-family:var(--font-sans)}
   <p class="arraste">Arraste para o lado →</p>
 </section>
 
-<!-- 2 · Escuta: o balão com o que pesa -->
+<!-- 2 · Escuta: o que pesa, cada vez menos visível (como no exame) -->
 <section class="slide" id="s02">
   <img src="../estilo-de-vida/fotos/fundo-papel.jpg" class="abs" alt="" style="left:0;top:0;width:1080px;height:1350px">
   <div class="topo">@fairhealth.br</div>
@@ -52,14 +57,21 @@ body{background:#cfcfcf;font-family:var(--font-sans)}
   <p class="q" style="top:268px">com quem falar sobre</p>
   <img src="fotos/tx-e1.png" class="abs" data-tx="e1" alt="" style="left:58px;top:339px;width:421px;height:85px">
   <p class="mk" data-mk="e1" style="left:62px;top:342px;font-size:70px;letter-spacing:-2.5px"><span>&nbsp;o que pesa?&nbsp;</span></p>
-  <div class="abs" style="left:66px;top:480px;width:950px;height:330px"><svg width="950" height="330" viewBox="0 0 950 330"><path d="M44 8 C 300 4, 650 12, 906 7 C 936 8, 942 24, 941 46 C 943 120, 938 190, 940 236 C 940 258, 928 268, 904 268 C 600 271, 330 266, 168 268 L 104 322 L 116 268 C 90 268, 64 269, 44 267 C 18 266, 9 252, 10 228 C 8 160, 12 90, 9 44 C 10 20, 22 9, 44 8 Z" fill="none" stroke="#2F6B64" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
-  <p class="abs" style="left:116px;top:540px;width:860px;font:800 56px/1.25 var(--font-sans);letter-spacing:-1.5px;color:var(--verde-profundo)">Estresse, sono,<br>dinheiro, família.</p>
-  <p class="txt" style="left:72px;width:900px;top:860px">O que pesa na saúde nem sempre aparece num exame.</p>
+  <div class="linha" style="top:468px"></div>
+  <p class="peso" style="top:484px">Estresse</p>
+  <div class="linha" style="top:572px"></div>
+  <p class="peso" style="top:588px;opacity:.58">Sono</p>
+  <div class="linha" style="top:676px"></div>
+  <p class="peso" style="top:692px;opacity:.34">Dinheiro</p>
+  <div class="linha" style="top:780px"></div>
+  <p class="peso" style="top:796px;opacity:.18">Família</p>
+  <div class="linha" style="top:884px"></div>
+  <p class="txt" style="left:72px;width:900px;top:916px">O que pesa na saúde nem sempre aparece num exame.</p>
   <p class="tagrot" style="top:1036px">No Escritório do Cuidado</p>
   <div class="tags" style="top:1074px"><span class="tag">psicólogo</span><span class="tag">assistente social</span><span class="tag">escuta individual</span></div>
 </section>
 
-<!-- 3 · Tempo: o relógio -->
+<!-- 3 · Tempo: o dia de trabalho, com o atendimento fora e dentro da empresa (esquema, sem horas) -->
 <section class="slide" id="s03">
   <img src="../estilo-de-vida/fotos/fundo-papel.jpg" class="abs" alt="" style="left:0;top:0;width:1080px;height:1350px">
   <div class="topo">@fairhealth.br</div>
@@ -68,17 +80,28 @@ body{background:#cfcfcf;font-family:var(--font-sans)}
   <p class="mk" data-mk="t1" style="left:62px;top:186px;font-size:70px;letter-spacing:-2.5px"><span>&nbsp;Quantas horas de trabalho&nbsp;</span></p>
   <p class="q" style="top:268px">custa um atendimento</p>
   <p class="q" style="top:346px">de saúde?</p>
-  <div class="abs" style="left:72px;top:490px;width:360px;height:360px"><svg width="360" height="360" viewBox="0 0 300 300">
-    <path d="M150 12 C 230 10, 290 72, 288 152 C 286 232, 228 290, 148 288 C 70 286, 12 228, 13 148 C 14 70, 74 14, 150 12 Z" fill="none" stroke="#2F6B64" stroke-width="5" stroke-linejoin="round"/>
-    <path d="M150 34 L150 50 M266 150 L250 150 M150 266 L150 250 M34 150 L50 150" stroke="#2F6B64" stroke-width="5" stroke-linecap="round"/>
-    <path d="M150 150 L150 78" stroke="#1F3A36" stroke-width="7" stroke-linecap="round"/>
-    <path d="M150 150 L212 186" stroke="#1F3A36" stroke-width="7" stroke-linecap="round"/>
-    <circle cx="150" cy="150" r="9" fill="#1F3A36"/>
-    <path d="M150 34 C 214 34, 264 84, 266 148" fill="none" stroke="#9FC5BD" stroke-width="16" stroke-linecap="round" opacity=".85"/>
-  </svg></div>
-  <p class="txt" style="left:480px;width:540px;top:570px;font-size:38px">Quando cuidar exige <b>marcar horário fora e se deslocar</b>, o cuidado fica para depois.</p>
-  <p class="tagrot" style="top:1036px">No Escritório do Cuidado</p>
-  <div class="tags" style="top:1074px"><span class="tag">dentro da empresa</span><span class="tag">presença semanal ou quinzenal</span></div>
+  <p class="eixo" style="top:498px">Fora da empresa</p>
+  <img src="fotos/tx-dia-fora-a.png" class="abs" alt="" style="left:72px;top:536px;width:360px;height:56px">
+  <div class="abs" style="left:440px;top:536px;width:120px;height:56px"><svg width="120" height="56" viewBox="0 0 120 56"><defs><pattern id="hc1" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="11" stroke="#2F6B64" stroke-width="2.2" stroke-opacity=".42"/></pattern></defs><rect x="1" y="1" width="118" height="54" fill="url(#hc1)" stroke="#2F6B64" stroke-opacity=".45" stroke-width="2" stroke-dasharray="6 5"/></svg></div>
+  <img src="fotos/tx-dia-fora-at.png" class="abs" alt="" style="left:568px;top:536px;width:120px;height:56px">
+  <div class="abs" style="left:696px;top:536px;width:120px;height:56px"><svg width="120" height="56" viewBox="0 0 120 56"><defs><pattern id="hc2" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="11" stroke="#2F6B64" stroke-width="2.2" stroke-opacity=".42"/></pattern></defs><rect x="1" y="1" width="118" height="54" fill="url(#hc2)" stroke="#2F6B64" stroke-opacity=".45" stroke-width="2" stroke-dasharray="6 5"/></svg></div>
+  <img src="fotos/tx-dia-fora-b.png" class="abs" alt="" style="left:824px;top:536px;width:184px;height:56px">
+  <p class="seg" style="left:440px;top:606px">ida</p>
+  <p class="seg" style="left:568px;top:606px">atendimento</p>
+  <p class="seg" style="left:696px;top:606px">volta</p>
+  <p class="eixo" style="top:682px">Dentro da empresa</p>
+  <img src="fotos/tx-dia-dentro-a.png" class="abs" alt="" style="left:72px;top:720px;width:488px;height:56px">
+  <img src="fotos/tx-dia-dentro-at.png" class="abs" alt="" style="left:568px;top:720px;width:120px;height:56px">
+  <img src="fotos/tx-dia-dentro-b.png" class="abs" alt="" style="left:696px;top:720px;width:312px;height:56px">
+  <p class="seg" style="left:568px;top:790px">atendimento</p>
+  <div class="abs" style="left:72px;top:836px;width:936px;height:2px;background:var(--verde-tinta);opacity:.22"></div>
+  <div class="abs" style="left:72px;top:830px;width:2px;height:14px;background:var(--verde-tinta);opacity:.4"></div>
+  <div class="abs" style="left:1006px;top:830px;width:2px;height:14px;background:var(--verde-tinta);opacity:.4"></div>
+  <p class="ponta" style="left:72px;top:856px">Entrada</p>
+  <p class="ponta" style="right:72px;top:856px">Saída</p>
+  <p class="txt" style="left:72px;width:900px;top:916px">Quando cuidar exige <b>marcar horário fora e se deslocar</b>, o cuidado fica para depois.</p>
+  <p class="tagrot" style="top:1092px">No Escritório do Cuidado</p>
+  <div class="tags" style="top:1130px"><span class="tag">dentro da empresa</span><span class="tag">presença semanal ou quinzenal</span></div>
 </section>
 
 <!-- 4 · Rotina: os 7 pilares, com os 4 do texto no marca-texto (fundo com brilho Tiffany para intercalar) -->
