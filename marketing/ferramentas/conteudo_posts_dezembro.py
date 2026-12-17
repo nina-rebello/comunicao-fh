@@ -1,9 +1,10 @@
+# 17/12 (Nina): novo corte do seminário em 30/12, "do Escritório do Paciente ao Escritório do Cuidado" (P04), em edição.
 # 17/12 (Nina): o vídeo da Dra. Marília "Janeiro está aí" (D10) foi para o banco de janeiro; o 30/12 fica sem reel.
 # O título das boas festas passa a "Boas festas do time fair" (Nina, 17/12).
 # 17/12 (Nina): o 23/12 fica só com as boas festas (D11, que era 24/12). O corte 2 do podcast (P02, endividamento), pronto e
 # entregue, foi para o banco de janeiro (marketing/ferramentas/banco_janeiro.py), sem data.
 # 15/12 (Nina): o D09 (o que o RH recebe) foi descartado; o 21/12 fica com o carrossel guardado sobre pedido de demissão (D15).
-# Detalhamento dos 10 posts de dezembro de 2026 (02/12 a 30/12; reels sempre na quarta, desde 23/11), usado por gerar_cronograma_simples.py (modelo padrão).
+# Detalhamento dos 11 posts de dezembro de 2026 (02/12 a 30/12; reels sempre na quarta, desde 23/11), usado por gerar_cronograma_simples.py (modelo padrão).
 # 14/12 (Nina): o reel do sono (D04) não saiu em 09/12 e entra na quarta, 16/12. Os reels seguintes andam uma quarta: o corte 2 do
 # podcast (P02) vai para 23/12, o vídeo "Janeiro está aí" (D10) para 30/12, e o corte 3 (P03) foi para o banco de janeiro. Carrosséis iguais.
 # 10/12 (Nina): o carrossel "Cuidado na rotina" (D14) entra em 11/12; o carrossel "O número do dia" (D05) foi para o banco de janeiro
@@ -339,6 +340,25 @@ Fontes: Ministério da Previdência Social (janeiro de 2026); NR-01, Portaria MT
 
 #fairhealth #saudecorporativa #gestaodepessoas #nr01 #planejamento2027''',
   palavras='planejamento de 2027,programa de saúde,NR-01'),
+ dict(id='P04', data=D(30), semana=5, bloco='11 · Virada do ano', eixo='Institucional + Produto', fmt=REEL,
+  titulo='Podcast: do Escritório do Paciente ao Escritório do Cuidado',
+  sub='Corte do vídeo do Seminário Internacional Mirix: a passagem do Escritório do Paciente ao Escritório do Cuidado',
+  status='Em edição pela Nina (17/12), na sessão local com /editar. Entra em 30/12, a quarta que ficou livre quando o vídeo da Marília foi para janeiro.',
+  resp='Nina (cortes e edição com /editar)',
+  espec=ESP_REEL + ' Cortes do vídeo do seminário, recorte vertical em quem fala, nome na tela.',
+  fio='Vem de: 28/12, as 5 perguntas para o RH. Fecha o ano com a história do Escritório do Cuidado.',
+  visual='Mesmo formato dos outros cortes do seminário (S01 e P02): recorte 9:16 em quem fala, nome sem caixa, legendas em Onest, fechamento em Tiffany com o logo.',
+  cta='Mande este reel para quem cuida de gente na sua empresa (a confirmar com o corte)',
+  fonte='Vídeo do seminário (BH Ao Vivo, YouTube y72CI2hTDpg); minutos dos trechos a anotar depois da edição.',
+  validar='Mesmas autorizações do S01 (BH Ao Vivo, Mirix, Fernando, Dr. Ronald); se o Dr. Ronald aparecer, nome e CRM 87401 na tela. Conferir de quem é o nome "Escritório do Paciente" antes de escrever a legenda. O Escritório do Cuidado só como no site: a Medicina do Estilo de Vida acontece dentro dele, programa de 4 meses, sem relatório para o RH (regra de 15/12).',
+  arquivos='Edição em _CLAUDE (Mac da Nina). Pasta sugerida: instagram/posts/podcast-p04/.',
+  legenda='''{{legenda depois dos cortes, com a ig-caption e a ig-human}}''',
+  roteiro=[
+   ('Abertura', '{{frase de gancho do corte}}', '{{trecho com minutos}}', 'Recorte 9:16 em quem fala, nome na tela.', 'Tema: do Escritório do Paciente ao Escritório do Cuidado.'),
+   ('Meio', '{{2 ou 3 frases-chave na tela}}', '{{trechos com minutos}}', 'Mesmo recorte, legendas.', 'Trechos em edição (Nina, 17/12).'),
+   ('Fechamento', 'Mande para quem cuida de gente na sua empresa.', '', 'Fundo Tiffany com o logo e o crédito dos trechos.', 'Chamada única.'),
+  ],
+  palavras='Escritório do Cuidado,Seminário Internacional Mirix,cuidado no trabalho'),
 ]
 POSTS.sort(key=lambda p: p['data'])
 
@@ -387,6 +407,7 @@ PENDENCIAS = [
  ('P03', 'Corte 3 do podcast (banco de janeiro; o corte 2, P02, ficou pronto em 17/12 e também foi para o banco): escolher os trechos na transcrição de 23/11 (sem repetir o S01 nem o P02). Mesmas autorizações do S01 e o CRM do Dr. Ronald no corte 3.', 'Nina', 'Aberta'),
  ('D15', 'Fotos de atendimento dentro da empresa para os slides 4 a 6 (banco com licença ou da Nina).', 'Nina', 'Aberta'),
  ('D15, D10', 'Resposta automática da palavra CUIDADO funcionando até 21/12 (D15; o D10 foi para janeiro).', 'Comunicação', 'Aberta'),
+ ('P04', 'Corte do seminário em edição (Nina, 17/12): trechos com minutos, legenda (ig-caption e ig-human) e as autorizações do S01.', 'Nina', 'Aberta'),
  ('D13', 'Redação da NR-01 e do PGR conferida no texto do MTE. Revisão do Dr. Ronald.', 'Comunicação e Dr. Ronald', 'Aberta'),
 ]
 
