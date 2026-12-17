@@ -14,6 +14,7 @@ H3 = '#fairhealth #saudecorporativa #gestaodepessoas'
 # data=None: sem data ainda.
 # 17/12 (Nina): o corte 2 do podcast (P02, endividamento) está pronto e entregue; saiu de 23/12, que fica só com as boas festas.
 # 17/12 (Nina): o vídeo da Dra. Marília "Janeiro está aí" (D10) também foi para janeiro; o 30/12 fica sem reel.
+# 17/12 (Nina): o texto do LinkedIn sobre o Seminário Mirix (L06, de 02/12) também fica guardado para janeiro.
 INSTAGRAM = [
  dict(id='D05', data=None, semana=2, bloco='8 · Sono e dados', eixo='Produto', fmt=CARR,
   titulo='O número do dia não conta a história toda',
@@ -174,5 +175,34 @@ O programa dura quatro meses: diagnóstico do grupo no primeiro mês, Escritóri
 Se a saúde do seu time está nos planos de 2027, o link para falar com a gente está no primeiro comentário.
 
 #fairhealth #saudecorporativa #RH'''),
+
+ dict(id='L06', data=None, semana=2, bloco='Atualidade', fmt=TXT, eixo='Notícias + Institucional',
+  titulo='Seminário Mirix: a felicidade no trabalho pode ser medida',
+  status='Guardado para janeiro (Nina, 17/12). Na programação de dezembro, era o LinkedIn de 02/12. Cópia: o texto original continua em conteudo_posts_linkedin_dezembro.py.',
+  sub='O que Fernando Brancaccio e Dr. Ronald Maia Filho apresentaram em Belo Horizonte, com a matéria do BH Ao Vivo',
+  validar='Ok de Fernando e Dr. Ronald para o texto. Autorização da Mirix para citar o seminário. Conferir as 9 dimensões da Felicidade Interna Bruta na fonte original. Sem os 73,9 pontos da Clínica Mirix (dado de terceiro) e sem a história de burnout do Fernando. Combina com o reel do podcast (Instagram, 30/11 e 16/12).',
+  roteiro=[
+   (PRIM, 'Felicidade no trabalho não é sorte nem clima de festa. Dá para medir e dá para agir.', '', '', ''),
+   (DESE, 'No Seminário Internacional Mirix (Belo Horizonte, 5 de novembro), Fernando Brancaccio mostrou como a percepção das pessoas vira indicador e o indicador vira decisão, com um questionário anônimo inspirado na Felicidade Interna Bruta do Butão (9 dimensões). O Dr. Ronald Maia Filho mostrou o outro lado: o cuidado começa por entender o que importa para a pessoa. Para o RH, a conclusão prática é medir o que importa e cuidar com a pessoa no centro, com indicadores do grupo, anonimizados, no lugar de opinião.', '', '', ''),
+   (CHAM, 'Na sua empresa, a felicidade do time é medida ou só presumida?', '', '', 'Uma chamada só.'),
+   (COM, 'Matéria completa do BH Ao Vivo (21/11/2026): https://bhaovivo.com.br/saude/mirix/especialistas-apresentam-metodologia-que-mede-a-felicidade/', '', '', 'Sem UTM (link de terceiro).'),
+   (TIME, 'Fernando: "Percepção vira indicador, indicador vira decisão. Foi isso que levei ao seminário." Dr. Ronald: "Às vezes uma conversa resolve."', '', '', 'Conferir as frases com eles antes.'),
+   (FONTE, 'BH Ao Vivo, 21/11/2026, sobre o Seminário Internacional Mirix (05/11/2026). Falas e conceitos parafraseados da matéria.', '', '', ''),
+  ],
+  legenda='''Felicidade no trabalho não é sorte nem clima de festa. Dá para medir e dá para agir.
+
+No Seminário Internacional Mirix, em Belo Horizonte, no dia 5 de novembro, o Fernando Brancaccio e o Dr. Ronald Maia Filho apresentaram dois lados do mesmo caminho.
+
+O Fernando mostrou como a percepção das pessoas pode virar indicador, e o indicador, decisão. A metodologia se inspira na Felicidade Interna Bruta do Butão, que olha o bem-estar além da renda, em nove dimensões, e inspirou um questionário anônimo para o ambiente corporativo. Ele não pergunta só se a pessoa está satisfeita com a empresa: procura saúde emocional, relações, condições financeiras, segurança e qualidade da gestão.
+
+O Dr. Ronald mostrou o outro lado: o cuidado começa por entender o que importa para a pessoa, em vez de decidir sozinho o que é melhor para ela. É a pergunta que abre cada atendimento no Escritório do Cuidado, onde o plano é feito com a pessoa, pela Medicina do Estilo de Vida, com bioimpedância e smartwatch na rotina.
+
+Para o RH, a conclusão prática é a mesma: medir o que importa e cuidar com a pessoa no centro. Indicadores do grupo, anonimizados, no lugar de opinião.
+
+A matéria completa do BH Ao Vivo está no primeiro comentário.
+
+Na sua empresa, a felicidade do time é medida ou só presumida?
+
+#fairhealth #felicidadenotrabalho #gestaodepessoas'''),
 
 ]
