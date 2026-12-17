@@ -13,6 +13,7 @@ H3 = '#fairhealth #saudecorporativa #gestaodepessoas'
 
 # data=None: sem data ainda.
 # 17/12 (Nina): o corte 2 do podcast (P02, endividamento) está pronto e entregue; saiu de 23/12, que fica só com as boas festas.
+# 17/12 (Nina): o vídeo da Dra. Marília "Janeiro está aí" (D10) também foi para janeiro; o 30/12 fica sem reel.
 INSTAGRAM = [
  dict(id='D05', data=None, semana=2, bloco='8 · Sono e dados', eixo='Produto', fmt=CARR,
   titulo='O número do dia não conta a história toda',
@@ -93,6 +94,31 @@ Cada colaborador recebe a atenção que o problema dele pede, inclusive o que n�
    ('79 a 82 s', 'Mande para quem cuida de gente na sua empresa.', '', 'Fundo Tiffany com o logo e o crédito dos trechos.', 'Chamada única.'),
   ],
   palavras='bem-estar integral,endividamento,Escritório do Cuidado'),
+ dict(id='D10', data=None, semana=5, bloco='10 · Começar', eixo='Produto', fmt=REEL,
+  titulo='Janeiro está aí: por onde o cuidado começa na empresa',
+  sub='Vídeo da Dra. Marília: conversa, proposta personalizada e implementação, num programa de 4 meses',
+  status='Guardado para janeiro (Nina, 17/12): o 30/12 fica sem reel. Vídeo da Marília (reels intercalam o podcast e a Marília, decisão de 23/11). Remarcado de 23/12 para 30/12 (Nina, 14/12): fecha o ano apontando para janeiro', resp='Dra. Marília (gravação) · Nina (edição com /editar)',
+  espec=ESP_REEL + ' Dra. Marília para a câmera, num take; título, legendas e logo pelo fluxo /editar.',
+  inspiracao='Fechamento do mês no mesmo estilo de motion de 04/11 (fio contínuo com pontos), mais a frase de apoio do post "Corporate wellness" (declaração curta, centralizada).',
+  cta='Comente CUIDADO (como funciona o Escritório do Cuidado)',
+  fonte='Executive Summary (entrada comercial: conversa, proposta, implementação) e site da fairjob (proposta personalizada, onboarding e primeiros atendimentos). Programa de 4 meses (Nina, 13/11). Sem diagnóstico gratuito, sem preço, sem prazo além do que está no site.',
+  validar='A Marília grava: nome e CRM dela na tela (regras do CFM). Nada além do que está no site e em referencias.md. Resposta automática da palavra CUIDADO funcionando até 21/12 (o carrossel D09 já usa a palavra).',
+  roteiro=[
+   ('0 a 3 s', 'Janeiro está aí. Por onde o cuidado começa?', 'Janeiro está aí. Por onde o cuidado começa na sua empresa?', 'Dra. Marília para a câmera, título na tela.', 'Gancho.'),
+   ('3 a 12 s', 'Uma conversa · uma proposta personalizada · implementação', 'Começa com uma conversa com o time. Depois vem uma proposta personalizada, sob medida para a empresa. E a implementação, com onboarding e os primeiros atendimentos.', 'Os três passos entram na tela, um por vez.', 'Texto do site.'),
+   ('12 a 24 s', 'Programa de 4 meses\nDiagnóstico no 1º mês · Escritório do Cuidado do 1º ao 4º · Mensuração no 4º', 'O programa dura quatro meses: diagnóstico no primeiro mês, o Escritório do Cuidado do primeiro ao quarto, com Medicina do Estilo de Vida, bioimpedância e smartwatch, e a mensuração no quarto mês.', 'Linha do tempo de 4 marcos no rodapé.', ''),
+   ('24 a 30 s', 'Comente CUIDADO e enviamos como funciona.', 'Comente CUIDADO e a gente envia como funciona.', 'Logo no fim.', 'Chamada única.'),
+   (VIS, 'Reel 9:16, 25 a 30 s, Dra. Marília para a câmera, legendas sempre; título, textos de apoio e logo pelo fluxo /editar. Raleway, o Tiffany nos destaques.', '', '', ''),
+  ],
+  legenda='''Janeiro está aí. Começar o cuidado na empresa tem três passos. Comente CUIDADO e enviamos como funciona.
+
+Primeiro, uma conversa com o time. Depois, uma proposta personalizada, sob medida para a realidade da empresa. Em seguida, a implementação, com onboarding e os primeiros atendimentos do Escritório do Cuidado.
+
+O programa dura quatro meses: diagnóstico integrado da população no primeiro mês, Escritório do Cuidado do primeiro ao quarto mês, com Medicina do Estilo de Vida, bioimpedância e smartwatch, e mensuração dos indicadores no quarto mês.
+
+#fairhealth #saudecorporativa #escritoriodocuidado #medicinadoestilodevida #gestaodepessoas''',
+  palavras='proposta personalizada,Escritório do Cuidado,programa dura quatro meses'),
+
 ]
 
 LINKEDIN = [

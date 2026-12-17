@@ -1,7 +1,9 @@
+# 17/12 (Nina): o vídeo da Dra. Marília "Janeiro está aí" (D10) foi para o banco de janeiro; o 30/12 fica sem reel.
+# O título das boas festas passa a "Boas festas do time fair" (Nina, 17/12).
 # 17/12 (Nina): o 23/12 fica só com as boas festas (D11, que era 24/12). O corte 2 do podcast (P02, endividamento), pronto e
 # entregue, foi para o banco de janeiro (marketing/ferramentas/banco_janeiro.py), sem data.
 # 15/12 (Nina): o D09 (o que o RH recebe) foi descartado; o 21/12 fica com o carrossel guardado sobre pedido de demissão (D15).
-# Detalhamento dos 11 posts de dezembro de 2026 (02/12 a 30/12; reels sempre na quarta, desde 23/11), usado por gerar_cronograma_simples.py (modelo padrão).
+# Detalhamento dos 10 posts de dezembro de 2026 (02/12 a 30/12; reels sempre na quarta, desde 23/11), usado por gerar_cronograma_simples.py (modelo padrão).
 # 14/12 (Nina): o reel do sono (D04) não saiu em 09/12 e entra na quarta, 16/12. Os reels seguintes andam uma quarta: o corte 2 do
 # podcast (P02) vai para 23/12, o vídeo "Janeiro está aí" (D10) para 30/12, e o corte 3 (P03) foi para o banco de janeiro. Carrosséis iguais.
 # 10/12 (Nina): o carrossel "Cuidado na rotina" (D14) entra em 11/12; o carrossel "O número do dia" (D05) foi para o banco de janeiro
@@ -280,33 +282,8 @@ Fontes: sondagem do Ministério do Trabalho e Emprego (agosto de 2024); Novo Cag
 #fairhealth #saudecorporativa #escritoriodocuidado #saudemental #gestaodepessoas''',
   palavras='pedido de demissão,Escritório do Cuidado,dentro da empresa'),
 
- dict(id='D10', data=D(30), semana=5, bloco='10 · Começar', eixo='Produto', fmt=REEL,
-  titulo='Janeiro está aí: por onde o cuidado começa na empresa',
-  sub='Vídeo da Dra. Marília: conversa, proposta personalizada e implementação, num programa de 4 meses',
-  status='Vídeo da Marília (reels intercalam o podcast e a Marília, decisão de 23/11). Remarcado de 23/12 para 30/12 (Nina, 14/12): fecha o ano apontando para janeiro', resp='Dra. Marília (gravação) · Nina (edição com /editar)',
-  espec=ESP_REEL + ' Dra. Marília para a câmera, num take; título, legendas e logo pelo fluxo /editar.',
-  inspiracao='Fechamento do mês no mesmo estilo de motion de 04/11 (fio contínuo com pontos), mais a frase de apoio do post "Corporate wellness" (declaração curta, centralizada).',
-  cta='Comente CUIDADO (como funciona o Escritório do Cuidado)',
-  fonte='Executive Summary (entrada comercial: conversa, proposta, implementação) e site da fairjob (proposta personalizada, onboarding e primeiros atendimentos). Programa de 4 meses (Nina, 13/11). Sem diagnóstico gratuito, sem preço, sem prazo além do que está no site.',
-  validar='A Marília grava: nome e CRM dela na tela (regras do CFM). Nada além do que está no site e em referencias.md. Resposta automática da palavra CUIDADO funcionando até 21/12 (o carrossel D09 já usa a palavra).',
-  roteiro=[
-   ('0 a 3 s', 'Janeiro está aí. Por onde o cuidado começa?', 'Janeiro está aí. Por onde o cuidado começa na sua empresa?', 'Dra. Marília para a câmera, título na tela.', 'Gancho.'),
-   ('3 a 12 s', 'Uma conversa · uma proposta personalizada · implementação', 'Começa com uma conversa com o time. Depois vem uma proposta personalizada, sob medida para a empresa. E a implementação, com onboarding e os primeiros atendimentos.', 'Os três passos entram na tela, um por vez.', 'Texto do site.'),
-   ('12 a 24 s', 'Programa de 4 meses\nDiagnóstico no 1º mês · Escritório do Cuidado do 1º ao 4º · Mensuração no 4º', 'O programa dura quatro meses: diagnóstico no primeiro mês, o Escritório do Cuidado do primeiro ao quarto, com Medicina do Estilo de Vida, bioimpedância e smartwatch, e a mensuração no quarto mês.', 'Linha do tempo de 4 marcos no rodapé.', ''),
-   ('24 a 30 s', 'Comente CUIDADO e enviamos como funciona.', 'Comente CUIDADO e a gente envia como funciona.', 'Logo no fim.', 'Chamada única.'),
-   (VIS, 'Reel 9:16, 25 a 30 s, Dra. Marília para a câmera, legendas sempre; título, textos de apoio e logo pelo fluxo /editar. Raleway, o Tiffany nos destaques.', '', '', ''),
-  ],
-  legenda='''Janeiro está aí. Começar o cuidado na empresa tem três passos. Comente CUIDADO e enviamos como funciona.
-
-Primeiro, uma conversa com o time. Depois, uma proposta personalizada, sob medida para a realidade da empresa. Em seguida, a implementação, com onboarding e os primeiros atendimentos do Escritório do Cuidado.
-
-O programa dura quatro meses: diagnóstico integrado da população no primeiro mês, Escritório do Cuidado do primeiro ao quarto mês, com Medicina do Estilo de Vida, bioimpedância e smartwatch, e mensuração dos indicadores no quarto mês.
-
-#fairhealth #saudecorporativa #escritoriodocuidado #medicinadoestilodevida #gestaodepessoas''',
-  palavras='proposta personalizada,Escritório do Cuidado,programa dura quatro meses'),
-
  dict(id='D11', data=D(23), semana=4, bloco='10 · Começar', eixo='Institucional', fmt=FOTO,
-  titulo='Boas festas do time fairhealth',
+  titulo='Boas festas do time fair',
   status='Remarcado de 24/12 para 23/12 (Nina, 17/12: o dia 23 fica só com as boas festas). Arte: a Nina fez duas versões no Canva (17/12, árvore e guirlanda em aquarela); a recomendação foi a 2 (guirlanda, "Feliz Natal"), com a moldura no verde-profundo e mais respiro nos logos. Ela vê depois. A legenda (instagram/posts/boas-festas/legenda.txt) será reescrita para a versão escolhida.',
   sub='Uma pausa de fim de ano para quem cuida de gente',
   inspiracao='Post "Your health impacts how you feel" (rosto de perfil olhando para o céu, frase curta no alto) e a simplicidade do "Corporate wellness".',
@@ -409,7 +386,7 @@ PENDENCIAS = [
  ('D07', 'Texto v4 (14/12): números do Mapa da Felicidade 2026 conferidos no relatório original. A pesquisa da SalaryFits (dívidas) ficou de fora: sem o release original.', 'Comunicação', 'Aberta'),
  ('P03', 'Corte 3 do podcast (banco de janeiro; o corte 2, P02, ficou pronto em 17/12 e também foi para o banco): escolher os trechos na transcrição de 23/11 (sem repetir o S01 nem o P02). Mesmas autorizações do S01 e o CRM do Dr. Ronald no corte 3.', 'Nina', 'Aberta'),
  ('D15', 'Fotos de atendimento dentro da empresa para os slides 4 a 6 (banco com licença ou da Nina).', 'Nina', 'Aberta'),
- ('D15, D10', 'Resposta automática da palavra CUIDADO funcionando até 21/12 (D15; o D10 passou para 30/12).', 'Comunicação', 'Aberta'),
+ ('D15, D10', 'Resposta automática da palavra CUIDADO funcionando até 21/12 (D15; o D10 foi para janeiro).', 'Comunicação', 'Aberta'),
  ('D13', 'Redação da NR-01 e do PGR conferida no texto do MTE. Revisão do Dr. Ronald.', 'Comunicação e Dr. Ronald', 'Aberta'),
 ]
 
