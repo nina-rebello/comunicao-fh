@@ -51,22 +51,31 @@ Mande este post para quem cuida do time na sua empresa.
  dict(id='P03', data=None, semana=5, bloco='11 · Virada do ano', eixo='Notícias + Cultura', fmt=REEL,
   titulo='Podcast (corte 3): o cuidado começa pela escuta',
   sub='Terceiro corte do vídeo do Seminário Internacional Mirix, com o Dr. Ronald Maia Filho',
-  status='Guardado para janeiro (Nina, 14/12: o reel do sono entrou em 16/12 e os reels andaram uma quarta). Pauta; o tema de fim de ano vira começo de ano', resp='Nina (cortes e edição com /editar)',
-  espec=ESP_REEL + ' Cortes do vídeo do seminário, recorte vertical em quem fala, nome na tela.',
+  status='Editado: prévia v01 em 17/12 (P03_mirix, 1min03), para aprovação da Nina. Guardado para janeiro (Nina, 14/12); trechos aprovados em 17/12', resp='Nina (cortes e edição com /editar)',
+  espec=ESP_REEL + ' Cortes do vídeo do seminário, recorte vertical em quem fala, nome na tela com o CRM.',
   fio='Era o reel que fechava dezembro; em janeiro, combinar com o primeiro carrossel do mês.',
-  visual='Mesmo formato do reel de 02/12: recorte 9:16 em quem fala, nome em Tiffany, legendas sempre, fundo Tiffany com o logo no fim. Sem logos da Mirix.',
+  visual='Mesmo formato do S01 e do P02: recorte 9:16 em quem fala, capa sobre o vídeo, nome com o CRM, legendas sempre, fundo Tiffany com o logo no fim. Sem telas e vinhetas da Mirix.',
   cta='Mande este reel para quem cuida de gente na sua empresa',
-  fonte='Vídeo do seminário (BH Ao Vivo, YouTube y72CI2hTDpg, 29:54), transcrito palavra por palavra em 23/11. Matéria de 21/11/2026.',
-  validar='Escolher os trechos na transcrição sem repetir os do reel de 02/12. Mesmas autorizações do S01 (BH Ao Vivo, Mirix, Dr. Ronald, e o número do CRM dele na tela). Não usar: burnout de 2012 (08:34–09:02), índice 73,9 (13:13–13:58), telas e vinhetas da Mirix.',
-  arquivos='Ainda sem pasta. Sugestão: instagram/posts/podcast-p03/',
-  legenda='{{legenda depois de escolher os cortes, com a ig-caption e a ig-human}}',
+  fonte='Vídeo do seminário (BH Ao Vivo, YouTube y72CI2hTDpg, 29:54): 07:52–08:06, 15:55–16:27, 16:34–16:42, 21:37–21:47.',
+  validar='Mesmas autorizações do S01 (BH Ao Vivo, Mirix, Dr. Ronald, e o número do CRM dele na tela). Ficaram fora as falas de desfecho clínico sem fonte (07:30 e 16:43).',
+  arquivos='instagram/posts/podcast-p03/ (README e legenda); edição em _CLAUDE/P03_mirix',
+  legenda='''Ninguém conta o que importa para quem não confia. Por isso o cuidado na empresa começa pela escuta. Mande este reel para quem cuida de gente na sua empresa.
+
+No Seminário Internacional Mirix, em Belo Horizonte, o Dr. Ronald Maia Filho contou como o Escritório do Paciente, criado para melhorar a experiência do paciente nas instituições de saúde, chegou às empresas com outro nome: Escritório do Cuidado.
+
+A base é o cuidado centrado na pessoa. O atendimento começa pela pergunta "o que é importante para você hoje?" e segue a Medicina do Estilo de Vida, com um plano de cuidado individual para cada colaborador.
+
+No programa da fairhealth, de 4 meses, o time tem médico, psicólogo, assistente social e felicitologista. As medições incluem a bioimpedância e os smartwatches.
+
+#fairhealth #escritoriodocuidado #cuidadocentradonapessoa #saudecorporativa #gestaodepessoas''',
   roteiro=[
-   ('0 a 3 s', '{{frase de gancho do corte}}', '{{trecho com minutos}}', 'Recorte 9:16 em quem fala, nome na tela.', 'Tema sugerido: do Escritório do Paciente ao Escritório do Cuidado, e a pergunta "o que importa para você?" no fim de ano.'),
-   ('3 a 30 s', '{{2 ou 3 frases-chave na tela}}', '{{trechos com minutos}}', 'Mesmo recorte, texto na tela.', 'Escolher na transcrição de 23/11.'),
-   ('30 a 36 s', 'Mande para quem cuida de gente na sua empresa.', '', 'Fundo Tiffany com o logo.', 'Chamada única.'),
-   (VIS, 'Reel 9:16, 30 a 40 s, legendas sempre, áudio limpo a -14 LUFS, como o reel de 02/12.', '', '', ''),
+   ('0 a 4 s', 'Capa: "Você se abre com quem não confia?"', '"Você vai contar alguma coisa importante para alguém que você não confia? Não vai." (07:52)', 'Recorte 9:16 no Dr. Ronald, título sobre o vídeo.', 'Gancho é a própria pergunta dele.'),
+   ('4 a 14 s', 'Nome: Dr. Ronald Maia Filho · Médico · CRM 87401', '"Muitas dessas informações são importantíssimas (...) plano de cuidado individualizado." (07:57)', 'Mesmo recorte, legendas.', ''),
+   ('14 a 50 s', 'Legendas com Escritório do Paciente, Escritório do Cuidado, estilo de vida, olho no olho', '"surgiu um projeto que é o Escritório do Paciente (...) cuidado centrado na pessoa." (15:55–16:42)', 'Recorte 9:16 no Dr. Ronald.', 'Corta "e aí, de acordo com a sua pergunta".'),
+   ('50 a 60 s', 'Cartão: "Nem sempre o que é importante para você…"', '"E nem sempre o que é importante para você (...) cada indivíduo tem sua cadeia de valores." (21:37)', 'Cartão creme nos 2 s em que o original mostra a vinheta da Mirix; depois o recorte.', ''),
+   ('60 a 63 s', 'Mande para quem cuida de gente na sua empresa.', '', 'Fundo Tiffany com o logo.', 'Chamada única.'),
   ],
-  palavras='o que importa para você,Escritório do Cuidado,decisão compartilhada'),
+  palavras='Escritório do Cuidado,cuidado centrado na pessoa,plano de cuidado'),
  dict(id='P02', data=None, semana=4, bloco='9 · Esgotamento', eixo='Notícias + Cultura', fmt=REEL,
   titulo='Podcast (corte 2): uma pessoa endividada não está bem',
   sub='Fernando Brancaccio no Seminário Internacional Mirix: bem-estar integral e a escuta do Escritório do Cuidado',
