@@ -1,4 +1,4 @@
-# LinkedIn: página fairhealth · 1 post por semana (segunda, a partir de 14/12), adaptado do Instagram
+# LinkedIn: página fairhealth · 1 post por semana, no mesmo dia do post do Instagram que adapta (desde 28/12)
 
 Os textos prontos ficam em `posts.md`. A voz é a mesma do Instagram
 (`instagram/voice.md`): calma, segura, acolhedora, sem emoji e sem travessão.
@@ -44,7 +44,7 @@ Quem lê: RH, líderes, gestores e quem vive o dia a dia de uma empresa.
 
 ## A primeira hora decide o alcance
 
-Post de página alcança pouco sozinho. Toda segunda:
+Post de página alcança pouco sozinho. Em todo dia de LinkedIn:
 
 - **8:00** a página publica (e comenta o link, quando houver).
 - **Até 9:00** pelo menos 3 pessoas do time compartilham **com um comentário
@@ -55,7 +55,8 @@ Post de página alcança pouco sozinho. Toda segunda:
 
 ## Regra de conteúdo (Nina, 10/12): o LinkedIn não tem post novo
 
-O LinkedIn não é uma produção à parte. **Toda segunda a página publica a adaptação do principal post do Instagram** (o que tiver
+O LinkedIn não é uma produção à parte. **A página publica a adaptação do principal post do Instagram no mesmo dia em que
+ele sai no Instagram** (Nina, 17/12; até 21/12 era toda segunda) (o que tiver
 mais a ver com RH e liderança, normalmente o carrossel da semana), como **documento em PDF** (os mesmos slides 4:5, gerados com
 `instagram/ferramentas/pdf.mjs`) e com a legenda adaptada às regras abaixo: primeira frase que se sustenta sozinha, uma pergunta
 aberta no fim, 3 hashtags e sem link no texto. Sem post próprio, sem tema que só exista no LinkedIn.
@@ -73,7 +74,11 @@ Textos, roteiro e pendências: `marketing/ferramentas/conteudo_posts_linkedin_de
 | qua 09/12 | Como o cuidado entra na rotina sem atrapalhar o trabalho | Texto |
 | **seg 14/12** | Como o cuidado entra na rotina (carrossel do Instagram de 11/12). Não foi ao ar no dia; versão de 16/12 sem a frase do RH em `posts/cuidado-na-rotina/` | Documento PDF |
 | **seg 21/12** | O cansaço constante não é fraqueza (carrossel do Instagram de 14/12; versão de 17/12 sem a frase do RH, em `linkedin/posts/sinais-esgotamento/`) | Documento PDF |
-| **seg 28/12** | A definir: "O que o RH recebe" saiu em 15/12 (não entregamos relatório para o RH). O Instagram de 21/12 agora é "Por que as pessoas pedem demissão?" | Documento PDF |
+| **seg 28/12** | 5 perguntas para o RH levar ao planejamento de 2027 (carrossel do Instagram do mesmo dia). Desde 28/12, o LinkedIn sai no dia do post que adapta | Documento PDF |
+| **seg 04/01** | Saúde mental não é tarefa para uma pessoa só (Instagram do mesmo dia) | Documento PDF |
+| **seg 11/01** | NR-1: o que o STF suspendeu e o que continua valendo (Instagram do mesmo dia) | Documento PDF |
+| **sex 22/01** | Engajado e estressado ao mesmo tempo (Instagram do mesmo dia) | Documento PDF |
+| **sex 29/01** | O que o número do INSS não mostra (Instagram do mesmo dia) | Documento PDF |
 
 Histórico (quintas): 1 (29/10) Apresentando a fairhealth; 2 (12/11) O colaborador no centro; 3 (12/11) O cuidado não cabe
 na agenda; 4 (19/11) Prevenção também é investimento. Em janeiro entram os textos guardados e novos temas, sempre a partir

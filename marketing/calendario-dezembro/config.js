@@ -33,8 +33,8 @@ const LINKEDIN = [
     "O carrossel de 11/12 do Instagram, adaptado: documento em PDF e legenda do LinkedIn", "Pergunta: o que mais dificulta o cuidado na sua empresa?"],
   [21, "documento", "Atualidade", "Notícias", "O cansaço constante não é fraqueza", "O cansaço constante não é fraqueza: 3 sinais de esgotamento que a OMS descreve",
     "O carrossel de 14/12 do Instagram, adaptado: documento em PDF e o olhar do gestor", "Pergunta: o gestor sabe o que fazer ao ver esses sinais?"],
-  [28, "documento", "Confiança", "Produto", "A definir", "A definir",
-    "O principal post do Instagram da semana de 21/12, adaptado em documento PDF", "A definir"],
+  [28, "documento", "Planejamento", "Mercado", "5 perguntas para o RH (Insta, mesmo dia)", "5 perguntas para o RH levar ao planejamento de 2027",
+    "O carrossel do Instagram do mesmo dia, adaptado: documento em PDF e legenda do LinkedIn", "Pergunta: o que entra primeiro no planejamento de 2027?"],
 ];
 const DATAS = { 1: "Dezembro começa", 24: "Véspera de Natal", 25: "Natal (feriado)", 31: "Réveillon" };
 const SEMANAS = [
@@ -42,7 +42,7 @@ const SEMANAS = [
   { n: 2, ini: 7, fim: 11, rotulo: "07 a 11/12", desc: "Sono e cuidado na rotina. A nota do relógio e, na sexta, como o cuidado entra na rotina da empresa. O vídeo da Dra. Marília sobre o sono passou para 16/12. O LinkedIn de 14/12 adapta o carrossel de sexta." },
   { n: 3, ini: 14, fim: 18, rotulo: "14 a 18/12", desc: "Esgotamento, sono e felicidade. O que a OMS descreve, o sono que não descansa (vídeo da Dra. Marília) e o que influencia a felicidade dos colaboradores. O LinkedIn de segunda adapta o carrossel do cuidado na rotina." },
   { n: 4, ini: 21, fim: 25, rotulo: "21 a 23/12", desc: "Começar. Por que as pessoas pedem demissão e, na quarta, as boas festas do time fair. O LinkedIn de segunda adapta o carrossel do esgotamento. Quinta, 24/12, sem post; sexta, 25/12, é feriado." },
-  { n: 5, ini: 28, fim: 31, rotulo: "28/12", desc: "Virada do ano. O RH leva 5 perguntas para o planejamento de 2027. O vídeo da Dra. Marília (por onde o cuidado começa), os cortes 2 e 3 do podcast (o 3 é o do Escritório do Paciente ao Escritório do Cuidado) ficaram para janeiro. O LinkedIn de segunda está a definir." },
+  { n: 5, ini: 28, fim: 31, rotulo: "28/12", desc: "Virada do ano. O RH leva 5 perguntas para o planejamento de 2027. O vídeo da Dra. Marília (por onde o cuidado começa), os cortes 2 e 3 do podcast (o 3 é o do Escritório do Paciente ao Escritório do Cuidado) ficaram para janeiro. O LinkedIn adapta as 5 perguntas no mesmo dia." },
 ];
 module.exports = {
   mes: 11, nomeMes: "Dezembro", periodo: "02/12 a 28/12", sub: "Instagram: reels na quarta  ·  LinkedIn: segundas",
@@ -52,7 +52,7 @@ module.exports = {
   painel: { titulo: "Para o fim de dezembro", itens: [
     "Até 21/12: resposta automática da palavra CUIDADO (o carrossel de 21/12 usa a palavra)",
     "Boas festas (23/12): escolher a arte e reescrever a legenda",
-    "LinkedIn de 28/12: escolher o post do Instagram que vai ser adaptado",
+    "LinkedIn de 28/12: as 5 perguntas, no mesmo dia do Instagram (a partir de 28/12, o LinkedIn sai no dia do post que adapta)",
     "Licenças das fotos: capa do esgotamento (14/12) e foto do grupo da Stocksy (18/12)",
     "Revisão do Dr. Ronald: esgotamento (14/12) e 5 perguntas (28/12)",
     "Janeiro (banco): vídeo da Dra. Marília \"Janeiro está aí\" e os cortes 2 (endividamento, pronto) e 3 (do Escritório do Paciente ao Escritório do Cuidado) do podcast",

@@ -94,8 +94,9 @@ Dezembro está em `marketing/Cronograma_Reels_02-12_a_30-12.xlsx`. A planilha do
 
 ## LinkedIn (pedido da Nina, 10/12)
 
-O LinkedIn não tem post novo. Toda segunda a página publica a adaptação do **principal post do Instagram** (o que mais tiver a
-ver com RH e liderança), em documento PDF e com a legenda adaptada (`linkedin/README.md`). Não escreva conteúdo que exista só no
+O LinkedIn não tem post novo. A página publica a adaptação do **principal post do Instagram** (o que mais tiver a
+ver com RH e liderança), em documento PDF e com a legenda adaptada (`linkedin/README.md`). **Desde 28/12 o LinkedIn sai no mesmo
+dia do post do Instagram que ele adapta** (Nina, 17/12), e não mais toda segunda; em geral, um por semana. Não escreva conteúdo que exista só no
 LinkedIn. Texto que sobrar vai para `marketing/ferramentas/banco_janeiro.py` (conteúdo guardado para o mês seguinte).
 
 ## Carrosséis (pedido da Nina, 20/10)

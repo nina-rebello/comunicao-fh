@@ -161,29 +161,18 @@ Se você ou alguém do seu time precisa de ajuda agora, o CVV atende 24 horas pe
 Na sua empresa, o gestor sabe o que fazer ao perceber esses sinais?
 
 #fairhealth #saudementalnotrabalho #gestaodepessoas'''),
- dict(id='L09', data=D(12, 28), semana=5, bloco='Confiança', fmt=DOC, eixo='Produto',
-  titulo='O que o RH recebe do Escritório do Cuidado',
-  sub='O carrossel do Instagram de 21/12 como documento em PDF, com a pergunta sobre os indicadores do grupo',
-  origem='Adaptação do carrossel "O que o RH recebe do Escritório do Cuidado?" (Instagram, 21/12), o post da semana de maior interesse para RH e CFO. Documento PDF com os mesmos slides.',
-  validar='15/12: o carrossel de 21/12 (D09) foi descartado ("não entregamos isso", Nina). O post de 28/12 fica a definir com a Nina; o do Instagram de 21/12 agora é "Por que as pessoas pedem demissão?" (D15). Antes: depende de o carrossel de 21/12 estar pronto e aprovado (hoje só tem o texto rascunho). O que o relatório do RH mostra de fato (fairdata): não mostrar indicador que ainda não existe. Última semana do ano: alcance menor.',
+ dict(id='L12', data=D(12, 28), semana=5, bloco='Planejamento', fmt=DOC, eixo='Mercado',
+  titulo='5 perguntas para o RH levar ao planejamento de 2027',
+  sub='O carrossel do Instagram de 28/12 (D13) como documento em PDF, no mesmo dia',
+  origem='Adaptação do carrossel "5 perguntas para o RH levar ao planejamento de 2027" (Instagram, 28/12, aprovado em 17/12). Documento PDF com os mesmos slides.',
+  validar='17/12 (Nina): o LinkedIn sai no mesmo dia do post do Instagram que adapta. O antigo L09 ("O que o RH recebe") foi descartado em 15/12 e está no banco de janeiro só como registro. Revisão do Dr. Ronald, como no Instagram.',
   roteiro=[
-   (ORIG, 'Adaptação do carrossel "O que o RH recebe do Escritório do Cuidado?" (Instagram, 21/12), o post da semana de maior interesse para RH e CFO. Documento PDF com os mesmos slides.', '', '', 'LinkedIn não tem post novo: é o principal post do Instagram, adaptado.'),
-   (PRIM, 'O RH recebe um relatório do Escritório do Cuidado. Nele não há o nome de ninguém.', '', '', ''),
-   (DESE, 'São indicadores do grupo, anonimizados e agregados, no painel fairdata; o que cada pessoa conta fica no atendimento. No programa de 4 meses, o diagnóstico integrado do grupo acontece no 1º mês, o Escritório do Cuidado atende do 1º ao 4º, com MEV, bioimpedância e smartwatch, e no 4º mês os indicadores são medidos de novo. O objetivo é o RH escolher onde agir com base em evidência, e não em suposição.', '', '', ''),
-   (CHAM, 'Que indicadores do grupo o RH da sua empresa recebe hoje?', '', '', 'Uma chamada só.'),
+   (ORIG, 'Adaptação do carrossel "5 perguntas para o RH levar ao planejamento de 2027" (Instagram, 28/12). Documento PDF com os mesmos slides.', '', '', 'LinkedIn não tem post novo: é o principal post do Instagram, adaptado.'),
+   (PRIM, '{{primeira frase, a partir da legenda do Instagram}}', '', '', ''),
+   (CHAM, 'O que entra primeiro no planejamento de 2027 da sua empresa?', '', '', 'Uma chamada só.'),
    (COM, 'Sem link neste post.', '', '', ''),
-   (FONTE, 'Site da fairjob (relatórios anonimizados e agregados, painel fairdata); programa de 4 meses (Nina, 13/11).', '', '', ''),
   ],
-  legenda='''O RH recebe um relatório do Escritório do Cuidado. Nele não há o nome de ninguém.
-
-São indicadores do grupo, anonimizados e agregados, no painel fairdata. O que cada pessoa conta fica no atendimento.
-
-No programa de quatro meses, o diagnóstico integrado do grupo acontece no primeiro mês. Do primeiro ao quarto mês, o Escritório do Cuidado atende, com a Medicina do Estilo de Vida, a bioimpedância e o smartwatch. No quarto mês, os indicadores são medidos de novo.
-
-O objetivo é o RH escolher onde agir com base em evidência, e não em suposição.
-
-Que indicadores do grupo o RH da sua empresa recebe hoje?
-
-#fairhealth #saudecorporativa #fairdata'''),
+  legenda='{{legenda adaptada da legenda do D13, com a ig-caption e a ig-human: 3 hashtags, pergunta no fim, sem link}}',
+  palavras='planejamento de RH,saúde corporativa,NR-1'),
 ]
 POSTS.sort(key=lambda p: p['data'])
