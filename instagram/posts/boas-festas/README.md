@@ -18,6 +18,14 @@ Duas opções em aprovação (11/12), em `opcoes.html` e `png/`:
 Desejamos a você dias leves, abraços demorados e **momentos felizes** neste Natal.
 Um brinde à saúde e aos novos começos!
 
+## Legenda v2 (17/12, em aprovação)
+
+Em `legenda.txt`. Substitui a do planejamento, que dizia "Voltamos em janeiro com o mesmo cuidado" (ainda saem posts em
+28/12 e 30/12) e repetia a frase antiga da foto do céu. A nova segue a frase da arte e explica a árvore: o ecossistema
+fairjob, com a fairjob no topo e a fairdata, a fairhealth, a fairedu e a fairtrust nos galhos. Sem chamada (post de
+agradecimento). caption.py: só o aviso de "sem chamada", que aqui é de propósito. ig-human 50,0 (VOICE baixo, como nas
+outras legendas em português; o "hashtag wall" é a regra da marca de 5 hashtags).
+
 ## Pendências
 
 - Escolher a opção (A ou B).
