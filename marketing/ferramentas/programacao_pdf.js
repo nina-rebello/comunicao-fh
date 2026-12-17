@@ -33,13 +33,14 @@ async function build(cfg) {
   const { POSTS, DATAS, SEMANAS, mes } = cfg; // mes: índice do mês (0 a 11)
   const LI = cfg.LINKEDIN || [];
   const mm = f2(mes + 1);
+  const ANO = cfg.ano || 2026; // janeiro de 2027 passa ano: 2027
 
   const ICON = { reel: await icone(MdOutlineSmartDisplay), carrossel: await icone(MdOutlineFilterNone), foto: await icone(MdOutlineImage) };
   const ICON_LI = await icone(FaLinkedinIn, K.branco);
   const pres = new pptxgen();
   pres.layout = "LAYOUT_WIDE"; // 13.33 x 7.5
   pres.theme = { headFontFace: FONT, bodyFontFace: FONT };
-  pres.title = `Programação do Instagram e do LinkedIn · ${cfg.nomeMes} 2026`;
+  pres.title = `Programação do Instagram e do LinkedIn · ${cfg.nomeMes} ${ANO}`;
   pres.author = "fairhealth";
   const T = (s, txt, o) => s.addText(txt, Object.assign({ fontFace: FONT, margin: 0, isTextBox: true }, o));
 
@@ -157,7 +158,7 @@ async function build(cfg) {
         rotulo = `Instagram  ·  ${FORM[fmt]}  ·  bloco ${bloco}`; titulo = tit; desc = ds; cta = `Chamada: ${ct}`; eixoTxt = TIPO[tipo] === eixo ? TIPO[tipo] : `${TIPO[tipo]}  ·  ${eixo}`;
       }
       T(s, rotulo, { x: x + pad + ib + 0.15, y: cy + pad, w: cw - pad * 2 - ib - 0.15, h: ib, fontSize: estreito ? 10.5 : 12, color: K.verde, valign: "middle", fit: "shrink" });
-      const data = new Date(2026, mes, c.dia);
+      const data = new Date(ANO, mes, c.dia);
       T(s, `${DIAS[data.getDay()]}, ${f2(c.dia)}/${mm}`, { x: x + pad, y: cy + 1.05, w: cw - pad * 2, h: 0.3, fontSize: estreito ? 13 : 14, bold: true, color: K.escuro });
       T(s, titulo, { x: x + pad, y: cy + 1.38, w: cw - pad * 2, h: 1.0, fontSize: estreito ? 14 : 17, bold: true, color: K.escuro, valign: "top", fit: "shrink" });
       T(s, desc, { x: x + pad, y: cy + 2.42, w: cw - pad * 2, h: 0.9, fontSize: estreito ? 10.5 : 12, color: K.escuro, valign: "top", fit: "shrink" });

@@ -1,5 +1,8 @@
 # Pautas guardadas para janeiro de 2027
 
+> 17/12/2026: a proposta de programação de janeiro está em `marketing/calendario-janeiro/` (config.js e PDF), com os temas
+> da pesquisa `marketing/reports/Tendências de janeiro 2027.md`. As pautas abaixo são anteriores a ela.
+
 ## Resultados do ano do Escritório do Cuidado: turnover, absenteísmo e e-NPS (Instagram e LinkedIn)
 
 **Origem (24/11):** retorno do Dr. Ronald e do Fernando ao post do relatório do case (27/11 no Instagram, 25/11 no LinkedIn).
