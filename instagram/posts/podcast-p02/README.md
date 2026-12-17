@@ -33,6 +33,11 @@ para o fechamento Tiffany (como o S01).
 Em `legenda.txt` (ig-caption: REVIEW só pelos avisos falsos de chamada em português e primeira linha; 3/3 termos de
 busca; ig-human 51,4).
 
+## Entrega (aprovada pela Nina em 17/12)
+
+`Vídeos Prontos/P02_mirix/final_v02/`: `P02_mirix_final_v02.mp4` (1080x1920, 30 fps, 2322 frames, 1min17,
+-21,5 LUFS), `apresentadora_v02.mp4` e `legenda.txt`.
+
 ## Pendências
 
 - Nutricionista: o Fernando cita como encaminhamento; o site não lista nutricionista no time. Cortar a frase se a

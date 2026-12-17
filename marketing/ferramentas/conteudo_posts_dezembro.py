@@ -236,7 +236,7 @@ Mande este post para quem cuida das pessoas na sua empresa.
  dict(id='P02', data=D(23), semana=4, bloco='9 · Esgotamento', eixo='Notícias + Cultura', fmt=REEL,
   titulo='Podcast (corte 2): uma pessoa endividada não está bem',
   sub='Fernando Brancaccio no Seminário Internacional Mirix: bem-estar integral e a escuta do Escritório do Cuidado',
-  status='Prévia v02 em 17/12 (P02_mirix, 1min17; abertura em cartão encurtada para 2,9 s). Tema trocado em 17/12 (Nina): o Butão é métrica, assunto da fairdata, e fica guardado para ela.', resp='Nina (cortes e edição com /editar)',
+  status='Aprovado e entregue em 17/12 (P02_mirix final_v02, 1min17). Tema trocado em 17/12 (Nina): o Butão é métrica, assunto da fairdata, e fica guardado para ela.', resp='Nina (cortes e edição com /editar)',
   espec=ESP_REEL + ' Cortes do vídeo do seminário, recorte vertical no Fernando, nome na tela.',
   fio='Vem de: 18/12, o que influencia a felicidade dos colaboradores. Leva para: 24/12, as boas festas.',
   visual='Gancho em cartão creme (a imagem original do trecho é a vinheta da Mirix), depois recorte 9:16 no Fernando, nome sem caixa, legendas em Onest, fundo Tiffany com o logo no fim. Sem logos da Mirix na tela.',
