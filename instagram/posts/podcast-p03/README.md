@@ -27,12 +27,19 @@ Até 21:39,5 o original mostra a vinheta da Mirix: os primeiros 2,06 s do últim
   "Trechos: BH Ao Vivo · Seminário Internacional Mirix".
 - 1min03, 1080x1920, 30 fps. Áudio original, sem tratamento.
 
+## v02 (Nina, 17/12)
+
+- Cartão do 0:50: sem o nome do Dr. Ronald, só o texto, agora a frase inteira ("Nem sempre o que é importante para
+  você é o que EU acho que é importante."), com "EU" na pílula. Fica 1 s a mais (49,84 a 52,90 s); o fundo creme
+  desse segundo extra está na camada de animações, porque o vídeo já mostra o Dr. Ronald. Legendas escondidas no
+  cartão.
+
 ## Legenda
 
 `legenda.txt` (ig-caption e ig-human 55,8; os avisos são os de sempre: chamada em português e voz B2B).
 
 ## Pendências
 
-- Aprovação da Nina (prévia v01).
+- Aprovação da Nina (prévia v02).
 - Autorizações: as mesmas do S01 (BH Ao Vivo, Mirix, Dr. Ronald).
 - Data de janeiro.
