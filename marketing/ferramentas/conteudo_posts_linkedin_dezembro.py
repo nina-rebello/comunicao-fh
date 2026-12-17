@@ -165,7 +165,7 @@ Na sua empresa, o gestor sabe o que fazer ao perceber esses sinais?
   titulo='5 perguntas para o RH levar ao planejamento de 2027',
   sub='O carrossel do Instagram de 28/12 (D13) como documento em PDF, no mesmo dia',
   origem='Adaptação do carrossel "5 perguntas para o RH levar ao planejamento de 2027" (Instagram, 28/12, aprovado em 17/12). Documento PDF com os mesmos slides.',
-  validar='17/12 (Nina): o LinkedIn sai no mesmo dia do post do Instagram que adapta. O antigo L09 ("O que o RH recebe") foi descartado em 15/12 e está no banco de janeiro só como registro. Revisão do Dr. Ronald, como no Instagram.',
+  validar='17/12 (Nina): o LinkedIn sai sempre na segunda; o carrossel de 28/12 é de segunda, então sai no mesmo dia. O antigo L09 ("O que o RH recebe") foi descartado em 15/12 e está no banco de janeiro só como registro. Revisão do Dr. Ronald, como no Instagram.',
   roteiro=[
    (ORIG, 'Adaptação do carrossel "5 perguntas para o RH levar ao planejamento de 2027" (Instagram, 28/12). Documento PDF com os mesmos slides.', '', '', 'LinkedIn não tem post novo: é o principal post do Instagram, adaptado.'),
    (PRIM, '{{primeira frase, a partir da legenda do Instagram}}', '', '', ''),

@@ -52,7 +52,7 @@ module.exports = {
   painel: { titulo: "Para o fim de dezembro", itens: [
     "Até 21/12: resposta automática da palavra CUIDADO (o carrossel de 21/12 usa a palavra)",
     "Boas festas (23/12): escolher a arte e reescrever a legenda",
-    "LinkedIn de 28/12: as 5 perguntas, no mesmo dia do Instagram (a partir de 28/12, o LinkedIn sai no dia do post que adapta)",
+    "LinkedIn de 28/12: as 5 perguntas, no mesmo dia do Instagram",
     "Licenças das fotos: capa do esgotamento (14/12) e foto do grupo da Stocksy (18/12)",
     "Revisão do Dr. Ronald: esgotamento (14/12) e 5 perguntas (28/12)",
     "Janeiro (banco): vídeo da Dra. Marília \"Janeiro está aí\" e os cortes 2 (endividamento, pronto) e 3 (do Escritório do Paciente ao Escritório do Cuidado) do podcast",
