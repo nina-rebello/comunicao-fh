@@ -234,24 +234,33 @@ Mande este post para quem cuida das pessoas na sua empresa.
 #fairhealth #felicidadenotrabalho #saudecorporativa #gestaodepessoas #medicinadoestilodevida''',
   palavras='felicidade no trabalho,Medicina do Estilo de Vida,colaboradores'),
  dict(id='P02', data=D(23), semana=4, bloco='9 · Esgotamento', eixo='Notícias + Cultura', fmt=REEL,
-  titulo='Podcast (corte 2): o que o Butão ensina sobre felicidade no trabalho',
-  sub='Segundo corte do vídeo do Seminário Internacional Mirix, com o Fernando Brancaccio',
-  status='Pauta (10/12): falta a transcrição de 23/11, que fica no computador da Nina, para escolher os trechos do Butão. Trechos do Fernando já anotados e ainda não usados: 23:30–24:02 e 10:14–10:28. Remarcado de 16/12 para 23/12 (Nina, 14/12)', resp='Nina (cortes e edição com /editar)',
-  espec=ESP_REEL + ' Cortes do vídeo do seminário, recorte vertical em quem fala, nome na tela.',
-  fio='Vem de: 18/12, o que influencia a felicidade dos colaboradores (o Butão aprofunda o tema). Leva para: 24/12, as boas festas.',
-  visual='Mesmo formato do reel de 02/12: recorte 9:16 em quem fala, nome em Tiffany, legendas sempre, fundo Tiffany com o logo no fim. Sem logos da Mirix.',
+  titulo='Podcast (corte 2): uma pessoa endividada não está bem',
+  sub='Fernando Brancaccio no Seminário Internacional Mirix: bem-estar integral e a escuta do Escritório do Cuidado',
+  status='Prévia v01 em 17/12 (P02_mirix, 1min22). Tema trocado em 17/12 (Nina): o Butão é métrica, assunto da fairdata, e fica guardado para ela.', resp='Nina (cortes e edição com /editar)',
+  espec=ESP_REEL + ' Cortes do vídeo do seminário, recorte vertical no Fernando, nome na tela.',
+  fio='Vem de: 18/12, o que influencia a felicidade dos colaboradores. Leva para: 24/12, as boas festas.',
+  visual='Gancho em cartão creme (a imagem original do trecho é a vinheta da Mirix), depois recorte 9:16 no Fernando, nome sem caixa, legendas em Onest, fundo Tiffany com o logo no fim. Sem logos da Mirix na tela.',
   cta='Mande este reel para quem cuida de gente na sua empresa',
-  fonte='Vídeo do seminário (BH Ao Vivo, YouTube y72CI2hTDpg, 29:54), transcrito palavra por palavra em 23/11. Matéria de 21/11/2026.',
-  validar='Escolher os trechos na transcrição sem repetir os do reel de 02/12. Mesmas autorizações do S01 (BH Ao Vivo, Mirix, Fernando). Não usar: burnout de 2012 (08:34–09:02), índice 73,9 (13:13–13:58), telas e vinhetas da Mirix.',
-  arquivos='Ainda sem pasta. Sugestão: instagram/posts/podcast-p02/',
-  legenda='{{legenda depois de escolher os cortes, com a ig-caption e a ig-human}}',
+  fonte='Vídeo do seminário (BH Ao Vivo, YouTube y72CI2hTDpg), trechos 17:35–17:43, 18:04–19:10 e 29:13–29:22.',
+  validar='Mesmas autorizações do S01 (BH Ao Vivo, Mirix, Fernando). Nutricionista: o Fernando cita como encaminhamento; o site não lista nutricionista no time (cortar a frase se a Nina preferir).',
+  arquivos='instagram/posts/podcast-p02/ (legenda); edição em _CLAUDE/P02_mirix (montagem/montar.sh).',
+  legenda='''Uma pessoa endividada pode estar com a saúde em dia e, ainda assim, não estar bem. Mande este reel para quem cuida de gente na sua empresa.
+
+No Seminário Internacional Mirix, em Belo Horizonte, Fernando Brancaccio falou de bem-estar integral: físico, mental, social e financeiro. A pergunta não é quanto a pessoa ganha. É se o endividamento está causando sofrimento.
+
+No Escritório do Cuidado, essa escuta vira encaminhamento. Quem fala de dívida chega ao serviço social para renegociar. O time tem médico, psicólogo e assistente social, e as medições do programa incluem a bioimpedância e os smartwatches.
+
+Cada colaborador recebe a atenção que o problema dele pede, inclusive o que não aparece em exame.
+
+#fairhealth #bemestarintegral #saudefinanceira #saudecorporativa #gestaodepessoas''',
   roteiro=[
-   ('0 a 3 s', '{{frase de gancho do corte}}', '{{trecho com minutos}}', 'Recorte 9:16 em quem fala, nome na tela.', 'Tema sugerido: a Felicidade Interna Bruta do Butão e as 9 dimensões (o Fernando foi estudar a metodologia lá), ligando ao carrossel de 18/12.'),
-   ('3 a 30 s', '{{2 ou 3 frases-chave na tela}}', '{{trechos com minutos}}', 'Mesmo recorte, texto na tela.', 'Escolher na transcrição de 23/11.'),
-   ('30 a 36 s', 'Mande para quem cuida de gente na sua empresa.', '', 'Fundo Tiffany com o logo.', 'Chamada única.'),
-   (VIS, 'Reel 9:16, 30 a 40 s, legendas sempre, áudio limpo a -14 LUFS, como o reel de 02/12.', '', '', ''),
+   ('0 a 8 s', 'Uma pessoa endividada não está bem.', '17:35–17:43', 'Cartão creme com a frase, a segunda frase e a assinatura do Fernando; só a voz.', 'A imagem original é a vinheta da Mirix.'),
+   ('8 a 26 s', 'Padrão de vida: o endividamento está causando sofrimento?', '18:04–18:25', 'Fernando, nome na tela.', '"Uma das preocupações de uma medicina integral."'),
+   ('26 a 70 s', 'Escritório do Cuidado: escutar, "eu quero te ver bem", encaminhar ao serviço social.', '18:25–19:10', 'Fernando, legendas.', '"Mas principalmente para cada indivíduo."'),
+   ('70 a 79 s', 'Felicidade é fazer cada pessoa se sentir um pouquinho melhor.', '29:13–29:22', 'Fernando, legendas.', 'Fechamento da fala.'),
+   ('79 a 82 s', 'Mande para quem cuida de gente na sua empresa.', '', 'Fundo Tiffany com o logo e o crédito dos trechos.', 'Chamada única.'),
   ],
-  palavras='felicidade no trabalho,Felicidade Interna Bruta,Seminário Internacional Mirix'),
+  palavras='bem-estar integral,endividamento,Escritório do Cuidado'),
  dict(id='D15', data=D(21), semana=4, bloco='10 · Começar', eixo='Mercado + Produto', fmt=CARR,
   titulo='Por que as pessoas pedem demissão?',
   sub='O que 53.692 pessoas que pediram demissão contaram ao Ministério do Trabalho, e o que costuma faltar antes da saída',
