@@ -43,8 +43,12 @@ Até 21:39,5 o original mostra a vinheta da Mirix: os primeiros 2,06 s do últim
 
 `legenda.txt` (ig-caption e ig-human 55,8; os avisos são os de sempre: chamada em português e voz B2B).
 
+## Entrega (aprovada pela Nina em 17/12)
+
+`Vídeos Prontos/P03_mirix/final_v03/`: `P03_mirix_final_v03.mp4` (1080x1920, 30 fps, 1895 frames, 1min03,
+-23,4 LUFS), `apresentadora_v03.mp4` e `legenda.txt`.
+
 ## Pendências
 
-- Aprovação da Nina (prévia v03).
 - Autorizações: as mesmas do S01 (BH Ao Vivo, Mirix, Dr. Ronald).
 - Data de janeiro.

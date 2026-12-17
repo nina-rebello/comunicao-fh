@@ -52,7 +52,7 @@ Mande este post para quem cuida do time na sua empresa.
  dict(id='P03', data=None, semana=5, bloco='11 · Virada do ano', eixo='Notícias + Cultura', fmt=REEL,
   titulo='Podcast (corte 3): o cuidado começa pela escuta',
   sub='Terceiro corte do vídeo do Seminário Internacional Mirix, com o Dr. Ronald Maia Filho',
-  status='Editado: prévia v03 em 17/12 (P03_mirix, 1min03; cartão do 0:50 só com a frase inteira, digitada letra por letra), para aprovação da Nina. Guardado para janeiro (Nina, 14/12); trechos aprovados em 17/12', resp='Nina (cortes e edição com /editar)',
+  status='Pronto: aprovado e entregue em 17/12 (P03_mirix final_v03, 1min03). Guardado para janeiro (Nina, 14/12); falta a data', resp='Nina (cortes e edição com /editar)',
   espec=ESP_REEL + ' Cortes do vídeo do seminário, recorte vertical em quem fala, nome na tela com o CRM.',
   fio='Era o reel que fechava dezembro; em janeiro, combinar com o primeiro carrossel do mês.',
   visual='Mesmo formato do S01 e do P02: recorte 9:16 em quem fala, capa sobre o vídeo, nome com o CRM, legendas sempre, fundo Tiffany com o logo no fim. Sem telas e vinhetas da Mirix.',
