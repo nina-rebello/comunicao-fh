@@ -5,6 +5,7 @@ em `legenda.txt`.
 
 ## Status
 
+- **Aprovado pela Nina em 17/12** (texto, capa e design, com os slides 2 e 3 na v2). PNGs finais em `png/`.
 - **Texto v3 aprovado pela Nina em 16/12.** As 5 perguntas: Escuta, Tempo, Rotina, Prevenção e NR-01, cada uma com as
   etiquetas "No Escritório do Cuidado". Escuta e Tempo entraram no lugar de Adesão e Perto, que a Nina não entendeu
   (Adesão era vaga e podia soar como crítica ao plano de saúde; Perto era uma pergunta de sim ou não).
