@@ -1,4 +1,7 @@
-# P02 · Podcast (corte 2): uma pessoa endividada não está bem (23/12)
+# P02 · Podcast (corte 2): uma pessoa endividada não está bem (guardado, sem data)
+
+**17/12 (Nina): saiu de 23/12, que fica só com as boas festas.** O reel está pronto e entregue (final_v02, abaixo) e foi
+para o banco de janeiro (`marketing/ferramentas/banco_janeiro.py`), sem data.
 
 Reel com trechos do Fernando Brancaccio no Seminário Internacional Mirix (BH Ao Vivo, YouTube y72CI2hTDpg).
 Edição em `_CLAUDE/P02_mirix` (fora do git): `montagem/montar.sh` monta o vídeo 9:16 a partir do seminário.

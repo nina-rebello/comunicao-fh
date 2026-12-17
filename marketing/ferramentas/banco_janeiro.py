@@ -12,6 +12,7 @@ PRIM, DESE, CHAM, COM, TIME, FONTE = ('Primeira linha (antes do "ver mais")', 'D
 H3 = '#fairhealth #saudecorporativa #gestaodepessoas'
 
 # data=None: sem data ainda.
+# 17/12 (Nina): o corte 2 do podcast (P02, endividamento) está pronto e entregue; saiu de 23/12, que fica só com as boas festas.
 INSTAGRAM = [
  dict(id='D05', data=None, semana=2, bloco='8 · Sono e dados', eixo='Produto', fmt=CARR,
   titulo='O número do dia não conta a história toda',
@@ -64,6 +65,34 @@ Mande este post para quem cuida do time na sua empresa.
    (VIS, 'Reel 9:16, 30 a 40 s, legendas sempre, áudio limpo a -14 LUFS, como o reel de 02/12.', '', '', ''),
   ],
   palavras='o que importa para você,Escritório do Cuidado,decisão compartilhada'),
+ dict(id='P02', data=None, semana=4, bloco='9 · Esgotamento', eixo='Notícias + Cultura', fmt=REEL,
+  titulo='Podcast (corte 2): uma pessoa endividada não está bem',
+  sub='Fernando Brancaccio no Seminário Internacional Mirix: bem-estar integral e a escuta do Escritório do Cuidado',
+  status='Pronto: aprovado e entregue em 17/12 (P02_mirix final_v02, 1min17). Guardado para outra data (Nina, 17/12): o 23/12 fica só com as boas festas. Tema trocado em 17/12 (Nina): o Butão é métrica, assunto da fairdata, e fica guardado para ela.', resp='Nina (cortes e edição com /editar)',
+  espec=ESP_REEL + ' Cortes do vídeo do seminário, recorte vertical no Fernando, nome na tela.',
+  fio='Sem data. Em 23/12 viria depois do carrossel de 18/12 (felicidade dos colaboradores).',
+  visual='Gancho em cartão creme (a imagem original do trecho é a vinheta da Mirix), depois recorte 9:16 no Fernando, nome sem caixa, legendas em Onest, fundo Tiffany com o logo no fim. Sem logos da Mirix na tela.',
+  cta='Mande este reel para quem cuida de gente na sua empresa',
+  fonte='Vídeo do seminário (BH Ao Vivo, YouTube y72CI2hTDpg), trechos 17:35–17:38, 18:04–19:10 e 29:13–29:22.',
+  validar='Mesmas autorizações do S01 (BH Ao Vivo, Mirix, Fernando). Nutricionista: o Fernando cita como encaminhamento; o site não lista nutricionista no time (cortar a frase se a Nina preferir).',
+  arquivos='instagram/posts/podcast-p02/ (legenda); edição em _CLAUDE/P02_mirix (montagem/montar.sh).',
+  legenda='''Uma pessoa endividada pode estar com a saúde em dia e, ainda assim, não estar bem. Mande este reel para quem cuida de gente na sua empresa.
+
+No Seminário Internacional Mirix, em Belo Horizonte, Fernando Brancaccio falou de bem-estar integral: físico, mental, social e financeiro. A pergunta não é quanto a pessoa ganha. É se o endividamento está causando sofrimento.
+
+No Escritório do Cuidado, essa escuta vira encaminhamento. Quem fala de dívida chega ao serviço social para renegociar. O time tem médico, psicólogo e assistente social, e as medições do programa incluem a bioimpedância e os smartwatches.
+
+Cada colaborador recebe a atenção que o problema dele pede, inclusive o que não aparece em exame.
+
+#fairhealth #bemestarintegral #saudefinanceira #saudecorporativa #gestaodepessoas''',
+  roteiro=[
+   ('0 a 3 s', 'Uma pessoa endividada não está bem.', '17:35–17:38', 'Cartão creme com a frase e a assinatura do Fernando; só a voz.', 'A imagem original é a vinheta da Mirix.'),
+   ('8 a 26 s', 'Padrão de vida: o endividamento está causando sofrimento?', '18:04–18:25', 'Fernando, nome na tela.', '"Uma das preocupações de uma medicina integral."'),
+   ('26 a 70 s', 'Escritório do Cuidado: escutar, "eu quero te ver bem", encaminhar ao serviço social.', '18:25–19:10', 'Fernando, legendas.', '"Mas principalmente para cada indivíduo."'),
+   ('70 a 79 s', 'Felicidade é fazer cada pessoa se sentir um pouquinho melhor.', '29:13–29:22', 'Fernando, legendas.', 'Fechamento da fala.'),
+   ('79 a 82 s', 'Mande para quem cuida de gente na sua empresa.', '', 'Fundo Tiffany com o logo e o crédito dos trechos.', 'Chamada única.'),
+  ],
+  palavras='bem-estar integral,endividamento,Escritório do Cuidado'),
 ]
 
 LINKEDIN = [

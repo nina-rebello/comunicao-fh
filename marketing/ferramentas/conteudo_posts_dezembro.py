@@ -1,5 +1,7 @@
+# 17/12 (Nina): o 23/12 fica só com as boas festas (D11, que era 24/12). O corte 2 do podcast (P02, endividamento), pronto e
+# entregue, foi para o banco de janeiro (marketing/ferramentas/banco_janeiro.py), sem data.
 # 15/12 (Nina): o D09 (o que o RH recebe) foi descartado; o 21/12 fica com o carrossel guardado sobre pedido de demissão (D15).
-# Detalhamento dos 12 posts de dezembro de 2026 (02/12 a 30/12; reels sempre na quarta, desde 23/11), usado por gerar_cronograma_simples.py (modelo padrão).
+# Detalhamento dos 11 posts de dezembro de 2026 (02/12 a 30/12; reels sempre na quarta, desde 23/11), usado por gerar_cronograma_simples.py (modelo padrão).
 # 14/12 (Nina): o reel do sono (D04) não saiu em 09/12 e entra na quarta, 16/12. Os reels seguintes andam uma quarta: o corte 2 do
 # podcast (P02) vai para 23/12, o vídeo "Janeiro está aí" (D10) para 30/12, e o corte 3 (P03) foi para o banco de janeiro. Carrosséis iguais.
 # 10/12 (Nina): o carrossel "Cuidado na rotina" (D14) entra em 11/12; o carrossel "O número do dia" (D05) foi para o banco de janeiro
@@ -233,34 +235,6 @@ Mande este post para quem cuida das pessoas na sua empresa.
 
 #fairhealth #felicidadenotrabalho #saudecorporativa #gestaodepessoas #medicinadoestilodevida''',
   palavras='felicidade no trabalho,Medicina do Estilo de Vida,colaboradores'),
- dict(id='P02', data=D(23), semana=4, bloco='9 · Esgotamento', eixo='Notícias + Cultura', fmt=REEL,
-  titulo='Podcast (corte 2): uma pessoa endividada não está bem',
-  sub='Fernando Brancaccio no Seminário Internacional Mirix: bem-estar integral e a escuta do Escritório do Cuidado',
-  status='Aprovado e entregue em 17/12 (P02_mirix final_v02, 1min17). Tema trocado em 17/12 (Nina): o Butão é métrica, assunto da fairdata, e fica guardado para ela.', resp='Nina (cortes e edição com /editar)',
-  espec=ESP_REEL + ' Cortes do vídeo do seminário, recorte vertical no Fernando, nome na tela.',
-  fio='Vem de: 18/12, o que influencia a felicidade dos colaboradores. Leva para: 24/12, as boas festas.',
-  visual='Gancho em cartão creme (a imagem original do trecho é a vinheta da Mirix), depois recorte 9:16 no Fernando, nome sem caixa, legendas em Onest, fundo Tiffany com o logo no fim. Sem logos da Mirix na tela.',
-  cta='Mande este reel para quem cuida de gente na sua empresa',
-  fonte='Vídeo do seminário (BH Ao Vivo, YouTube y72CI2hTDpg), trechos 17:35–17:38, 18:04–19:10 e 29:13–29:22.',
-  validar='Mesmas autorizações do S01 (BH Ao Vivo, Mirix, Fernando). Nutricionista: o Fernando cita como encaminhamento; o site não lista nutricionista no time (cortar a frase se a Nina preferir).',
-  arquivos='instagram/posts/podcast-p02/ (legenda); edição em _CLAUDE/P02_mirix (montagem/montar.sh).',
-  legenda='''Uma pessoa endividada pode estar com a saúde em dia e, ainda assim, não estar bem. Mande este reel para quem cuida de gente na sua empresa.
-
-No Seminário Internacional Mirix, em Belo Horizonte, Fernando Brancaccio falou de bem-estar integral: físico, mental, social e financeiro. A pergunta não é quanto a pessoa ganha. É se o endividamento está causando sofrimento.
-
-No Escritório do Cuidado, essa escuta vira encaminhamento. Quem fala de dívida chega ao serviço social para renegociar. O time tem médico, psicólogo e assistente social, e as medições do programa incluem a bioimpedância e os smartwatches.
-
-Cada colaborador recebe a atenção que o problema dele pede, inclusive o que não aparece em exame.
-
-#fairhealth #bemestarintegral #saudefinanceira #saudecorporativa #gestaodepessoas''',
-  roteiro=[
-   ('0 a 3 s', 'Uma pessoa endividada não está bem.', '17:35–17:38', 'Cartão creme com a frase e a assinatura do Fernando; só a voz.', 'A imagem original é a vinheta da Mirix.'),
-   ('8 a 26 s', 'Padrão de vida: o endividamento está causando sofrimento?', '18:04–18:25', 'Fernando, nome na tela.', '"Uma das preocupações de uma medicina integral."'),
-   ('26 a 70 s', 'Escritório do Cuidado: escutar, "eu quero te ver bem", encaminhar ao serviço social.', '18:25–19:10', 'Fernando, legendas.', '"Mas principalmente para cada indivíduo."'),
-   ('70 a 79 s', 'Felicidade é fazer cada pessoa se sentir um pouquinho melhor.', '29:13–29:22', 'Fernando, legendas.', 'Fechamento da fala.'),
-   ('79 a 82 s', 'Mande para quem cuida de gente na sua empresa.', '', 'Fundo Tiffany com o logo e o crédito dos trechos.', 'Chamada única.'),
-  ],
-  palavras='bem-estar integral,endividamento,Escritório do Cuidado'),
  dict(id='D15', data=D(21), semana=4, bloco='10 · Começar', eixo='Mercado + Produto', fmt=CARR,
   titulo='Por que as pessoas pedem demissão?',
   sub='O que 53.692 pessoas que pediram demissão contaram ao Ministério do Trabalho, e o que costuma faltar antes da saída',
@@ -331,8 +305,9 @@ O programa dura quatro meses: diagnóstico integrado da população no primeiro 
 #fairhealth #saudecorporativa #escritoriodocuidado #medicinadoestilodevida #gestaodepessoas''',
   palavras='proposta personalizada,Escritório do Cuidado,programa dura quatro meses'),
 
- dict(id='D11', data=D(24), semana=4, bloco='10 · Começar', eixo='Institucional', fmt=FOTO,
+ dict(id='D11', data=D(23), semana=4, bloco='10 · Começar', eixo='Institucional', fmt=FOTO,
   titulo='Boas festas do time fairhealth',
+  status='Remarcado de 24/12 para 23/12 (Nina, 17/12: o dia 23 fica só com as boas festas). Arte: a Nina fez duas versões no Canva (17/12, árvore e guirlanda em aquarela); a recomendação foi a 2 (guirlanda, "Feliz Natal"), com a moldura no verde-profundo e mais respiro nos logos. Ela vê depois. A legenda (instagram/posts/boas-festas/legenda.txt) será reescrita para a versão escolhida.',
   sub='Uma pausa de fim de ano para quem cuida de gente',
   inspiracao='Post "Your health impacts how you feel" (rosto de perfil olhando para o céu, frase curta no alto) e a simplicidade do "Corporate wellness".',
   cta='Sem chamada (post de agradecimento)',
@@ -432,7 +407,7 @@ PENDENCIAS = [
  ('D04, D10', 'Vídeos da Marília: data de gravação, nome e CRM dela na tela (CFM). Revisão do roteiro do sono pelo Dr. Ronald.', 'Dra. Marília, Dr. Ronald e Nina', 'Aberta'),
  ('D06', 'Texto da OMS conferido (10/12). Falta conferir os fatores no Guia do MTE e a revisão médica ou da psicóloga.', 'Comunicação e Dr. Ronald', 'Aberta'),
  ('D07', 'Texto v4 (14/12): números do Mapa da Felicidade 2026 conferidos no relatório original. A pesquisa da SalaryFits (dívidas) ficou de fora: sem o release original.', 'Comunicação', 'Aberta'),
- ('P02, P03', 'Cortes 2 e 3 do podcast: escolher os trechos na transcrição de 23/11 (sem repetir o S01). Mesmas autorizações do S01 e o CRM do Dr. Ronald no corte 3.', 'Nina', 'Aberta'),
+ ('P03', 'Corte 3 do podcast (banco de janeiro; o corte 2, P02, ficou pronto em 17/12 e também foi para o banco): escolher os trechos na transcrição de 23/11 (sem repetir o S01 nem o P02). Mesmas autorizações do S01 e o CRM do Dr. Ronald no corte 3.', 'Nina', 'Aberta'),
  ('D15', 'Fotos de atendimento dentro da empresa para os slides 4 a 6 (banco com licença ou da Nina).', 'Nina', 'Aberta'),
  ('D15, D10', 'Resposta automática da palavra CUIDADO funcionando até 21/12 (D15; o D10 passou para 30/12).', 'Comunicação', 'Aberta'),
  ('D13', 'Redação da NR-01 e do PGR conferida no texto do MTE. Revisão do Dr. Ronald.', 'Comunicação e Dr. Ronald', 'Aberta'),
@@ -440,7 +415,8 @@ PENDENCIAS = [
 
 DATAS = [
  (D(1), 'Dezembro começa; o corte 1 do podcast sai na quarta, 02/12 (o reel "Dezembro chegou" saiu na segunda, 30/11)'),
- (D(24), 'Véspera de Natal: post leve de agradecimento, sem promoção'),
+ (D(23), 'Boas festas (D11): post leve de agradecimento, sem promoção'),
+ (D(24), 'Véspera de Natal (sem post)'),
  (D(25), 'Natal (feriado, sem post)'),
  (D(31), 'Réveillon (sem post, a menos que a Nina queira um agradecimento extra)'),
 ]

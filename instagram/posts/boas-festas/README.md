@@ -1,4 +1,6 @@
-# Boas festas (D11, Instagram 24/12)
+# Boas festas (D11, Instagram 23/12)
+
+**17/12 (Nina): remarcado de 24/12 para 23/12.** O dia 23 fica só com este post (o reel P02 foi para o banco de janeiro).
 
 Foto única. Feito a partir da base da Nina no Canva (selo, árvore com os logos da família fairjob como bolas,
 "Boas festas" e a frase) e da referência de pôster com a árvore de pílulas que ela mandou em 11/12.
@@ -6,6 +8,12 @@ Fontes do design system: Onest em tudo e Sniglet só nos nomes de marca.
 
 ## Status
 
+- **17/12: a Nina fez duas versões no Canva** (1: árvore com os logos como bolas e a fairjob de estrela; 2: guirlanda em
+  aquarela e "Feliz Natal" em letra cursiva, com os logos em fila embaixo), com texto novo ("2026 foi um ano desafiador...
+  cinco marcas cuidando das pessoas no trabalho... comece 2027 com mais leveza"). Recomendação: a 2, com a moldura no
+  verde-profundo (a da arte é um verde de Natal, fora da marca), mais respiro entre o texto e os logos, a origem da
+  guirlanda confirmada e, se ela quiser, "Chegamos ao fim de 2026 com um motivo a mais..." no lugar de "foi um ano
+  desafiador". As artes dela ficam fora do repositório. A Nina vê depois; a legenda será reescrita para a versão escolhida.
 - **17/12 (Nina): modelo B, com uma guirlanda no lugar da árvore.** Em `slides.html` e `png/s01.png` (também em
   `previa.png`). A guirlanda é desenhada por `guirlanda.py` (gera `guirlanda.svg`): folhas em verde-tinta,
   verde-profundo e Tiffany, frutinhas e laço dourados, e os 5 logos ao redor, com a fairjob no topo. Selo, filete
