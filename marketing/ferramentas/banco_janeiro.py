@@ -15,6 +15,7 @@ H3 = '#fairhealth #saudecorporativa #gestaodepessoas'
 # 17/12 (Nina): o corte 2 do podcast (P02, endividamento) está pronto e entregue; saiu de 23/12, que fica só com as boas festas.
 # 17/12 (Nina): o vídeo da Dra. Marília "Janeiro está aí" (D10) também foi para janeiro; o 30/12 fica sem reel.
 # 17/12 (Nina): o texto do LinkedIn sobre o Seminário Mirix (L06, de 02/12) também fica guardado para janeiro.
+# 17/12 (Nina): o corte do seminário "do Escritório do Paciente ao Escritório do Cuidado" é o corte 3 (P03), editado na sessão local (prévia v01).
 INSTAGRAM = [
  dict(id='D05', data=None, semana=2, bloco='8 · Sono e dados', eixo='Produto', fmt=CARR,
   titulo='O número do dia não conta a história toda',
