@@ -294,11 +294,15 @@ Fontes: sondagem do Ministério do Trabalho e Emprego (agosto de 2024); Novo Cag
    ('Imagem única 4:5', 'Boas festas.\nQue a pausa de fim de ano chegue para todo mundo que cuida de gente.\nTime fairhealth', '', '', 'Sem preço, sem promoção.'),
    (VIS, 'Foto de perfil olhando para o céu (como no post de referência), com o céu em tons claros ou do entardecer; evitar o azul escuro do post, usar céu claro ou neutro. Texto curto no alto em Raleway, assinatura pequena em verde-azulado escuro. Logo fairhealth no canto.', '', '', ''),
   ],
-  legenda='''Boas festas do time fairhealth. Que a pausa de fim de ano chegue para todo mundo que cuida de gente.
+  legenda='''Boas festas do time fairhealth. Fechamos 2026 com um motivo a mais para comemorar.
 
-Obrigado a cada RH, líder e profissional de saúde que cuidou de pessoas em 2026. Voltamos em janeiro com o mesmo cuidado.
+Foi um ano desafiador. E hoje somos cinco marcas cuidando das pessoas no trabalho: fairjob, fairdata, fairhealth, fairedu e fairtrust.
 
-#fairhealth #boasfestas #saudecorporativa #gestaodepessoas #cuidado''',
+A cada RH, liderança e profissional de saúde que cuidou de gente ao nosso lado em 2026, obrigado.
+
+Que estes dias tragam descanso, tempo perto de quem importa e um 2027 mais leve.
+
+#fairhealth #boasfestas #natal #saudecorporativa #gestaodepessoas''',
   palavras='boas festas,fim de ano,cuida de gente'),
 
  dict(id='D13', data=D(28), semana=5, bloco='11 · Virada do ano', eixo='Mercado + Produto', fmt=CARR,

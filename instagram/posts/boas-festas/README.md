@@ -6,6 +6,12 @@ Foto única. Feito a partir da base da Nina no Canva (selo, árvore com os logos
 "Boas festas" e a frase) e da referência de pôster com a árvore de pílulas que ela mandou em 11/12.
 Fontes do design system: Onest em tudo e Sniglet só nos nomes de marca.
 
+## 17/12: legenda para as versões da Nina
+
+`legenda-versoes-nina.txt` serve às duas artes que a Nina fez no Canva (árvore e guirlanda, "cinco marcas cuidando das pessoas
+no trabalho"). ig-caption: só o aviso de "sem chamada" (post de agradecimento, sem chamada de propósito); ig-human 52,2 (VOICE e
+hashtags, os avisos de sempre). O `legenda.txt` é da arte do selo com a guirlanda feita aqui.
+
 ## Status
 
 - **17/12: a Nina fez duas versões no Canva** (1: árvore com os logos como bolas e a fairjob de estrela; 2: guirlanda em
