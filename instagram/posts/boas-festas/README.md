@@ -6,6 +6,11 @@ Fontes do design system: Onest em tudo e Sniglet só nos nomes de marca.
 
 ## Status
 
+- **17/12 (Nina): modelo B, com uma guirlanda no lugar da árvore.** Em `slides.html` e `png/s01.png` (também em
+  `previa.png`). A guirlanda é desenhada por `guirlanda.py` (gera `guirlanda.svg`): folhas em verde-tinta,
+  verde-profundo e Tiffany, frutinhas e laço dourados, e os 5 logos ao redor, com a fairjob no topo. Selo, filete
+  dourado, título, frase e assinatura seguem o B. Em aprovação. As opções de 11/12 ficam em `opcoes.html`.
+
 Duas opções em aprovação (11/12), em `opcoes.html` e `png/`:
 
 | Opção | Ideia |
@@ -21,14 +26,14 @@ Um brinde à saúde e aos novos começos!
 ## Legenda v2 (17/12, em aprovação)
 
 Em `legenda.txt`. Substitui a do planejamento, que dizia "Voltamos em janeiro com o mesmo cuidado" (ainda saem posts em
-28/12 e 30/12) e repetia a frase antiga da foto do céu. A nova segue a frase da arte e explica a árvore: o ecossistema
+28/12 e 30/12) e repetia a frase antiga da foto do céu. A nova segue a frase da arte e explica a guirlanda (antes, a árvore): o ecossistema
 fairjob, com a fairjob no topo e a fairdata, a fairhealth, a fairedu e a fairtrust nos galhos. Sem chamada (post de
 agradecimento). caption.py: só o aviso de "sem chamada", que aqui é de propósito. ig-human 50,0 (VOICE baixo, como nas
 outras legendas em português; o "hashtag wall" é a regra da marca de 5 hashtags).
 
 ## Pendências
 
-- Escolher a opção (A ou B).
+- ~~Escolher a opção (A ou B).~~ B, com guirlanda (17/12).
 - Confirmar a frase. A alternativa com a missão de cada empresa (felicidade, saúde, aprendizado e confiança) ainda está em aberto.
 - Atualizar o roteiro e a legenda do D11 em `marketing/ferramentas/conteudo_posts_dezembro.py` depois da aprovação.
 - O logo da fairjob (`logo-fairjob.png`) veio do Canva da Nina em 200 px: serve para o post, mas peça o vetor para usos maiores.

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>24/12 · Boas festas</title>
+<!-- D11, Instagram 24/12. Feito a partir da base da Nina no Canva (selo, árvore com os logos da família fairjob
+     como bolas, "Boas festas" e a frase) e da referência de pôster com a árvore de pílulas que ela mandou em 11/12.
+     Fontes do design system: Onest em tudo e Sniglet só nos nomes de marca. Frase em aprovação.
+     17/12 (Nina): modelo B (selo) com uma guirlanda no lugar da árvore. Guirlanda: python3 instagram/posts/boas-festas/guirlanda.py -->
+<link rel="stylesheet" href="../../marca/design-system/tokens.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#cfcfcf;font-family:var(--font-sans);color:var(--verde-tinta)}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;margin:0 auto 40px;background:var(--creme)}
+.abs{position:absolute}
+.topo{position:absolute;left:96px;right:96px;top:64px;display:flex;justify-content:space-between;align-items:baseline;color:rgba(31,58,54,.72)}
+.topo .m{font:400 30px/1 var(--font-brand)}
+.topo .p{font:500 22px/1 var(--font-sans);letter-spacing:.01em}
+.rot{font:800 20px/1 var(--font-sans);letter-spacing:.2em;text-transform:uppercase;color:var(--verde-profundo)}
+.frase{font:400 34px/1.45 var(--font-sans);color:#34504b}
+.frase b{font-weight:700;color:var(--verde-tinta)}
+.bola{position:absolute;display:block}
+.fundo-bola{position:absolute;border-radius:50%;background:#fff}
+
+/* A · pôster: árvore de pílulas, título à esquerda */
+#natal-a .tit{font:800 132px/.94 var(--font-sans);letter-spacing:-.045em}
+.pil{position:absolute;height:88px;border-radius:44px;background:var(--verde-profundo)}
+
+/* B · selo: a base da Nina, limpa */
+#s01{background:var(--verde-profundo)}
+.selo{position:absolute;left:45px;top:45px;width:990px;height:1260px;background:var(--creme)}
+.furo{position:absolute;background-image:radial-gradient(circle at 22.5px 22.5px,var(--verde-profundo) 14.5px,transparent 15.5px);background-size:45px 45px}
+.furo.h{left:45px;width:990px;height:45px}
+.furo.v{top:45px;width:45px;height:1260px}
+.linha-ouro{position:absolute;left:89px;top:89px;width:902px;height:1172px;border:2px solid #C49A45}
+#s01 .tit{font:800 104px/1 var(--font-sans);letter-spacing:-.04em;text-align:center;left:0;width:1080px}
+#s01 .rot{text-align:center;left:0;width:1080px}
+#s01 .frase{text-align:center;left:0;width:1080px}
+#s01 .ass{font:400 34px/1 var(--font-brand);color:var(--verde-profundo);text-align:center;left:0;width:1080px}
+</style>
+</head>
+<body>
+
+<!-- 1 · selo (modelo B) com a guirlanda -->
+<section class="slide" id="s01">
+  <div class="selo"></div>
+  <div class="furo h" style="top:22.5px"></div>
+  <div class="furo h" style="top:1282.5px"></div>
+  <div class="furo v" style="left:22.5px"></div>
+  <div class="furo v" style="left:1012.5px"></div>
+  <div class="linha-ouro"></div>
+
+  <p class="rot abs" style="top:156px">Natal 2026</p>
+  <h1 class="tit abs" style="top:194px">Boas festas</h1>
+
+  <img class="abs" src="guirlanda.svg" alt="" style="left:240px;top:340px;width:600px;height:640px">
+  <svg class="abs" style="left:196px;top:392px" width="44" height="44" viewBox="-1 -1 2 2"><path fill="#C49A45" d="M0,-1 C.1,-.1 .1,-.1 1,0 C.1,.1 .1,.1 0,1 C-.1,.1 -.1,.1 -1,0 C-.1,-.1 -.1,-.1 0,-1Z"/></svg>
+  <svg class="abs" style="left:840px;top:380px" width="32" height="32" viewBox="-1 -1 2 2"><path fill="#C49A45" d="M0,-1 C.1,-.1 .1,-.1 1,0 C.1,.1 .1,.1 0,1 C-.1,.1 -.1,.1 -1,0 C-.1,-.1 -.1,-.1 0,-1Z"/></svg>
+  <svg class="abs" style="left:170px;top:786px" width="30" height="30" viewBox="-1 -1 2 2"><path fill="#C49A45" d="M0,-1 C.1,-.1 .1,-.1 1,0 C.1,.1 .1,.1 0,1 C-.1,.1 -.1,.1 -1,0 C-.1,-.1 -.1,-.1 0,-1Z"/></svg>
+  <svg class="abs" style="left:866px;top:742px" width="42" height="42" viewBox="-1 -1 2 2"><path fill="#C49A45" d="M0,-1 C.1,-.1 .1,-.1 1,0 C.1,.1 .1,.1 0,1 C-.1,.1 -.1,.1 -1,0 C-.1,-.1 -.1,-.1 0,-1Z"/></svg>
+
+  <img class="bola" src="../../marca/design-system/assets/Logos/logo-fairjob.png" style="left:484px;top:379px;width:112px;height:112px" alt="fairjob">
+  <img class="bola" src="../../marca/design-system/assets/Logos/logo-circulo.png" style="left:301px;top:507px;width:112px;height:112px" alt="fairhealth">
+  <div class="fundo-bola" style="left:676px;top:516px;width:94px;height:94px"></div>
+  <img class="bola" src="../../marca/design-system/assets/Logos/logo-fairedu.png" style="left:667px;top:507px;width:112px;height:112px" alt="fairedu">
+  <img class="bola" src="../../marca/design-system/assets/Logos/logo-fairtrust.png" style="left:335px;top:699px;width:112px;height:112px" alt="fairtrust">
+  <img class="bola" src="../../marca/design-system/assets/Logos/logo-fairdata.png" style="left:633px;top:699px;width:112px;height:112px" alt="fairdata">
+
+  <p class="frase abs" style="top:1004px">Desejamos a você dias leves, abraços demorados<br>e <b>momentos felizes</b> neste Natal.<br>Um brinde à saúde e aos novos começos!</p>
+  <p class="ass abs" style="top:1190px">fairhealth</p>
+</section>
+
+</body>
+</html>
